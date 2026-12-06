@@ -53,3 +53,14 @@ Selected Simple versus Strong at the same monitor model before the diagnostic ru
 ## Revised verdict
 
 Changed current verdict from NO-GO to CONDITIONAL GO for narrowed Design B. The original report is preserved as feasibility_report_initial.md and the earlier BCB result remains correct. New data remove the earlier local dominance/availability blockers and produce two conditional reversal witnesses. A full paper remains outside this feasibility task: confirm novelty, defend nuisance constraints/bounds and establish task-cluster uncertainty before the paper. No paid services, model calls, participant recruitment or outreach.
+
+
+## Research phase: post-feasibility specification
+
+- Authorized extension replaces the historical feasibility-only limit; original outputs remain hash protected.
+- Foundation rerun found no discrepancy. All17 configs are eligible as conditional board comparisons; equal total operating-cost comparisons are unsupported.
+- Full-text targeted novelty review supports adapting established robust ROC/deferral/breakdown methods. No claim of generic mathematical invention.
+- Cost breakdown uses proved marginal certificates plus shared witness upper bounds; no heuristic is called minimal. Recognition preserves the source's failed-attempt denominator and uses globally bracketed fractional optimization.
+- Shared task q is an explicit stable-auditability abstraction; prefix-floor alternatives expose the evidence-prefix limitation. Human effects are not identified.
+- Primary statistical target is the finite corpus. Resampling is stability analysis; no nonregular percentile-root confidence claims.
+- This committed specification is post-feasibility and exploratory, not a preregistration. No held-out task has escaped earlier feasibility access.
