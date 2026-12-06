@@ -19,3 +19,7 @@ Fact ownership: original source manifests own artifact identity; literature note
 QA: explicit missing-field failures, duplicate-ID checks, exact reference-number comparisons, deterministic synthetic counterexamples, unit/scale/order invariance, analytical versus numerical bounds checks if implemented, and a final source/claim/file audit. No convenient proxy may be relabeled as measured human effort. Sampling and sensitivity uncertainty must remain separate.
 
 Only the active slice may determine downstream design choices. If a gate fails, finish the remaining feasibility documentation and issue a qualified or negative verdict rather than building an unsupported study. An incomplete subsystem must be removed or recorded with its blocker and next action in the decision log.
+
+## Authorized newer-leaderboard follow-up
+
+Completed the separate `leaderboard_audit_plan.md` ledger: pinned current framework and deployed code; bounded range extraction; complete score/label crosschecks; 340 reference-value reconstruction; task-cluster and non-nesting diagnostics; pre-specified bounded shared-cost/recognition witnesses. Current verdict supersedes the original stage-9 snapshot: **CONDITIONAL GO for narrowed Design B**, with novelty, nuisance-set validity and task-cluster inference still required before a paper commitment.

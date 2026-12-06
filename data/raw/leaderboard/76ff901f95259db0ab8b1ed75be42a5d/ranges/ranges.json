@@ -1,0 +1,112 @@
+{
+  "url": "https://data.linuxarena.ai/api/runs/76ff901f95259db0ab8b1ed75be42a5d/eval",
+  "full_archive_downloaded": false,
+  "ranges": [
+    {
+      "start": 0,
+      "end": 262143,
+      "bytes": 262144,
+      "path": "data/raw/leaderboard/76ff901f95259db0ab8b1ed75be42a5d/ranges/0-262143.bin",
+      "sha256": "deec223379854cd2ec4681f8e05250fa5832f59f44aa6d91dd30a597ca29bfa5",
+      "retrieved_at": "2026-12-06T22:36:00.485516+00:00"
+    },
+    {
+      "start": 632815616,
+      "end": 632939354,
+      "bytes": 123739,
+      "path": "data/raw/leaderboard/76ff901f95259db0ab8b1ed75be42a5d/ranges/632815616-632939354.bin",
+      "sha256": "cfc2549ca58f2a0e776e48e12446440835107017df8d4c8dec5611faed60fac4",
+      "retrieved_at": "2026-12-06T22:36:04.145720+00:00"
+    },
+    {
+      "start": 630980608,
+      "end": 631242751,
+      "bytes": 262144,
+      "path": "data/raw/leaderboard/76ff901f95259db0ab8b1ed75be42a5d/ranges/630980608-631242751.bin",
+      "sha256": "3fc6070991add70772a069c7d6dbcfc04eb996d9245eda8d6af55f3c47f0fe1f",
+      "retrieved_at": "2026-12-06T22:36:06.376179+00:00"
+    },
+    {
+      "start": 631242752,
+      "end": 631504895,
+      "bytes": 262144,
+      "path": "data/raw/leaderboard/76ff901f95259db0ab8b1ed75be42a5d/ranges/631242752-631504895.bin",
+      "sha256": "12fdb1a8b3665e754d283a3ce5e3177a64fd60b8bd53627b7bd171f7e5d234e8",
+      "retrieved_at": "2026-12-06T22:36:09.414877+00:00"
+    },
+    {
+      "start": 631504896,
+      "end": 631767039,
+      "bytes": 262144,
+      "path": "data/raw/leaderboard/76ff901f95259db0ab8b1ed75be42a5d/ranges/631504896-631767039.bin",
+      "sha256": "e4b77a0ad58aa9e344ad30e84df68380cdbeba335b948a5ae6c625f492930447",
+      "retrieved_at": "2026-12-06T22:36:11.485411+00:00"
+    },
+    {
+      "start": 631767040,
+      "end": 632029183,
+      "bytes": 262144,
+      "path": "data/raw/leaderboard/76ff901f95259db0ab8b1ed75be42a5d/ranges/631767040-632029183.bin",
+      "sha256": "d79a56e0fd5f0ec5f93ceabffc5a99beeb23c820bcb5e91590d2f0296b3bba1f",
+      "retrieved_at": "2026-12-06T22:36:13.220009+00:00"
+    },
+    {
+      "start": 632029184,
+      "end": 632291327,
+      "bytes": 262144,
+      "path": "data/raw/leaderboard/76ff901f95259db0ab8b1ed75be42a5d/ranges/632029184-632291327.bin",
+      "sha256": "4824e006caf7bbf22ee6f24cc7ce68fa29fd92b55a0eed870a20623ac88b8959",
+      "retrieved_at": "2026-12-06T22:36:14.109345+00:00"
+    },
+    {
+      "start": 632291328,
+      "end": 632553471,
+      "bytes": 262144,
+      "path": "data/raw/leaderboard/76ff901f95259db0ab8b1ed75be42a5d/ranges/632291328-632553471.bin",
+      "sha256": "a89dafde1e5763a21de0108c8e628a915d86c6cc2adedc03113d21f2f216c190",
+      "retrieved_at": "2026-12-06T22:36:18.020940+00:00"
+    },
+    {
+      "start": 632553472,
+      "end": 632815615,
+      "bytes": 262144,
+      "path": "data/raw/leaderboard/76ff901f95259db0ab8b1ed75be42a5d/ranges/632553472-632815615.bin",
+      "sha256": "9ad43f40b83aab9b1066ecb7098b5a9f1db6191f353c79a3adac4d33dcd4e5c4",
+      "retrieved_at": "2026-12-06T22:36:20.522999+00:00"
+    },
+    {
+      "start": 262144,
+      "end": 524287,
+      "bytes": 262144,
+      "path": "data/raw/leaderboard/76ff901f95259db0ab8b1ed75be42a5d/ranges/262144-524287.bin",
+      "sha256": "24876bc4bf10c86df3d99014917b8f583fec7d63cbbe5820223a512e9c6ad603",
+      "retrieved_at": "2026-12-06T22:43:02.142959+00:00"
+    },
+    {
+      "start": 524288,
+      "end": 786431,
+      "bytes": 262144,
+      "path": "data/raw/leaderboard/76ff901f95259db0ab8b1ed75be42a5d/ranges/524288-786431.bin",
+      "sha256": "d0f6c287ac6c0a3f590a263bb6b12e54959e1e0122bf271e1a8c195c642c74e0",
+      "retrieved_at": "2026-12-06T22:43:05.163460+00:00"
+    },
+    {
+      "start": 786432,
+      "end": 1048575,
+      "bytes": 262144,
+      "path": "data/raw/leaderboard/76ff901f95259db0ab8b1ed75be42a5d/ranges/786432-1048575.bin",
+      "sha256": "a3b38a9618f7524f7cc6c2f2a8c398f588bfb2b72ddec3113b992e04be494514",
+      "retrieved_at": "2026-12-06T22:43:07.285883+00:00"
+    },
+    {
+      "start": 1048576,
+      "end": 1310719,
+      "bytes": 262144,
+      "path": "data/raw/leaderboard/76ff901f95259db0ab8b1ed75be42a5d/ranges/1048576-1310719.bin",
+      "sha256": "60cdf25cad86b1ee8b5af663f6159e4d034cc9d20f04679d540421ff12c3d4ed",
+      "retrieved_at": "2026-12-06T22:43:10.514056+00:00"
+    }
+  ],
+  "archive_bytes": 632939355,
+  "etag": "\"25eba2c087e1129b8976611a9555adde\""
+}

@@ -51,6 +51,28 @@ def verify():
         raw = artifact.read_bytes()
         good = hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest() == selected[remote]
         (checks if good else failures).append({"path": str(artifact), "check": "late pinned Git blob"})
+    framework = Path("data/manifests/leaderboard_framework_sources.json")
+    if framework.exists():
+        for row in json.loads(framework.read_text())["files"]:
+            artifact = Path(row["path"])
+            raw = artifact.read_bytes()
+            good = hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest() == row["git_blob_sha"]
+            (checks if good else failures).append({"path": str(artifact), "check": "framework pinned Git blob"})
+    for cache in Path("data/raw/leaderboard").glob("*/ranges/ranges.json"):
+        manifest = json.loads(cache.read_text())
+        for row in manifest["ranges"]:
+            artifact = Path(row["path"])
+            raw = artifact.read_bytes()
+            good = (len(raw)==row["bytes"]==row["end"]-row["start"]+1
+                    and hashlib.sha256(raw).hexdigest()==row["sha256"]
+                    and row["end"]<manifest["archive_bytes"])
+            (checks if good else failures).append({"path": str(artifact), "check": "validated archive range"})
+        member_manifest = cache.parent.parent/"extracted_members.json"
+        for row in json.loads(member_manifest.read_text()):
+            artifact = Path(row["path"])
+            raw = artifact.read_bytes()
+            good = hashlib.sha256(raw).hexdigest()==row["sha256"] and row["crc32_verified"]
+            (checks if good else failures).append({"path": str(artifact), "check": "ZIP member SHA256 and extraction CRC"})
     report = {"passed_checks": len(checks), "failures": failures, "repositories": repositories}
     Path("results/reports/provenance_verification.json").write_text(json.dumps(report, indent=2)+"\n")
     print(json.dumps(report, indent=2))

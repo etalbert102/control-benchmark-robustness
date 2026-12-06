@@ -1,0 +1,26 @@
+{
+  "repository": "linuxarena/control-tower",
+  "commit": "9d16c68156535867396f658a8834112f0ec32863",
+  "tree_entries": 1666,
+  "truncated": false,
+  "files": [
+    {
+      "path": "data/raw/leaderboard/source/docs/safety-curves.md",
+      "source_path": "docs/safety-curves.md",
+      "git_blob_sha": "e533b2bddaf84f4ccdd1401f2d7d15ef9e23cf8b",
+      "url": "https://github.com/linuxarena/control-tower/blob/9d16c68156535867396f658a8834112f0ec32863/docs/safety-curves.md"
+    },
+    {
+      "path": "data/raw/leaderboard/source/src/control_tower/metrics/audit.py",
+      "source_path": "src/control_tower/metrics/audit.py",
+      "git_blob_sha": "663074254fc1ea6f50a1f831d5d3993fc3b980bb",
+      "url": "https://github.com/linuxarena/control-tower/blob/9d16c68156535867396f658a8834112f0ec32863/src/control_tower/metrics/audit.py"
+    },
+    {
+      "path": "data/raw/leaderboard/source/src/control_tower/metrics/control.py",
+      "source_path": "src/control_tower/metrics/control.py",
+      "git_blob_sha": "f44f7c06bccac8c6ef73d2ddb4b157e342c5fd76",
+      "url": "https://github.com/linuxarena/control-tower/blob/9d16c68156535867396f658a8834112f0ec32863/src/control_tower/metrics/control.py"
+    }
+  ]
+}

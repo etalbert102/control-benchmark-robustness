@@ -1,0 +1,30 @@
+[
+  {
+    "member": "header.json",
+    "path": "data/raw/leaderboard/76ff901f95259db0ab8b1ed75be42a5d/members/header.json",
+    "bytes": 62641,
+    "sha256": "628b603fe50b0a7d48fcecd9136bc6794275ad65ff6ca4ac7c7323b47b0eae25",
+    "crc32_verified": true
+  },
+  {
+    "member": "summaries.json",
+    "path": "data/raw/leaderboard/76ff901f95259db0ab8b1ed75be42a5d/members/summaries.json",
+    "bytes": 13026142,
+    "sha256": "0806eb0a0c76f8173944202a71fd2b7d3b6b57c40134cb825547540321174340",
+    "crc32_verified": true
+  },
+  {
+    "member": "reductions.json",
+    "path": "data/raw/leaderboard/76ff901f95259db0ab8b1ed75be42a5d/members/reductions.json",
+    "bytes": 110806,
+    "sha256": "0717985a1cc48b5a716ee7b1975ca70cde923ef5ed8deff66defa014aafc00bd",
+    "crc32_verified": true
+  },
+  {
+    "member": "samples/0064200e18177d36865dc11570b823fd_epoch_1.json",
+    "path": "data/raw/leaderboard/76ff901f95259db0ab8b1ed75be42a5d/members/samples/0064200e18177d36865dc11570b823fd_epoch_1.json",
+    "bytes": 3496384,
+    "sha256": "41af07fcfb546a603be0c646626a9a758e0a5f2a1a71bcd75b4a7e5f734a1bd6",
+    "crc32_verified": true
+  }
+]

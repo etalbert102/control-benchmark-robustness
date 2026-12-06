@@ -51,3 +51,9 @@ Validation includes numerical equality with published rounding, unique task/vari
 ## Late artifact correction
 
 Public Control Leaderboard monitor logs were found after the initial pilot, and a real range GET confirmed ZIP access. No second comparative result is claimed from a 64-KiB prefix. A downloaded MARS smoke log was schema-inspected and had a missing suspicion result in the inspected sample. See `late_artifact_crosscheck.md`. This is substantive counterevidence to a broad artifact-scarcity claim, and an unresolved reproduction lead rather than a successful replication.
+
+## Completed follow-up: newer board comparison reproduced
+
+The [newer leaderboard audit](leaderboard_artifact_audit.md) now reproduces 340 frozen BashArena monitor-board values (17 configurations, ten budgets, two error settings), maximum discrepancy 1.11e-16. It also verifies 458,235 original score positions plus attack labels/harm times, with zero unexplained mismatches after preserving 85 nonfinite values as missing. This successful newer-board reproduction does not retroactively reproduce the original BashArena release paper's exact comparison. The old BCB result and all its estimator distinctions remain unchanged.
+
+Current validation adds nine tests for action timing, repeated tie audits, missing scores, cost calibration, cached HTTP-range ZIP access and corruption. Sampling intervals for the new conditional diagnostics were not estimated; the 150 underlying attack main tasks must be treated as clusters for future inference. Board-provided intervals were not validated as task-cluster inference.

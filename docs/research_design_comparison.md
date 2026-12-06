@@ -1,3 +1,5 @@
+> **Follow-up update:** the original recommendation below is historical. The completed [leaderboard artifact audit](leaderboard_artifact_audit.md) establishes reusable BashArena scores and two conditional reversal witnesses. The current verdict is CONDITIONAL GO for narrowed Design B, gated on novelty, defensible nuisance classes and task-cluster inference.
+
 # Competing designs and recommendation
 
 Compared after completing the literature, artifact and identification audits. Estimates below concern the remaining eventual paper, excluding publication revisions. They are planning estimates, not measured researcher times. None authorizes new paid inference or a full study.
@@ -35,3 +37,11 @@ If that follow-up succeeds, a conditional Design B could use:
 - **Potential outlets:** a relevant AI-safety/evaluation workshop or technical report first; [TMLR](https://jmlr.org/tmlr/editorial-policies.html), [IEEE Transactions on Artificial Intelligence](https://ai.ieee.org/research/), or an ML conference only if a substantive methods contribution and stronger empirical comparison emerge. TMLR explicitly includes analytical frameworks and new evaluation tasks in its scope; correctness alone does not make a routine reanalysis a useful paper. These are scope suggestions, not verified current calls, deadlines, acceptance estimates or a promise of publication. Venue selection must be checked when a manuscript exists.
 
 Retain D and E as limitations and data requirements, not nominal experimental conditions. A more descriptive title would be **“Conditional Robustness of Static AI Control Evaluations to Audit Effort and Recognition”**. This explicitly changes the original agent-operations ambition and must not be presented as if it answered all five operational questions.
+
+## Revised design after the newer-artifact audit
+
+Prefer the same-model Simple/Strong monitor comparison on the frozen BashArena export, supplemented by the 17-configuration diagnostics to avoid overfitting a single pair. Fit audit thresholds on honest **actions**, account for harm timing, retain failed malicious attempts in the source game, and preserve missing-score/error handling. The target is conditional robustness of fixed recorded traces, not estimation of human operating characteristics.
+
+A bounded remaining-paper plan is: 6–8 hours for the exact novelty check; 8–12 for shared nuisance classes and bounds; 8–12 for task-cluster uncertainty; 4–8 for negative controls and alternate comparisons; 8–12 for analysis/figures; 12–18 for writing and review. Total **46–70 hours plus a 6–8-hour buffer** (about 52–78). These are planning estimates, not evidence that a publishable result is guaranteed. Stop if a credible contribution requires recruitment, new trajectories or major unplanned theory.
+
+The cost family is an implementable witness, not a measured effort model. The recognition scenario is an adverse shared allocation, not a uniform 13% failure effect or an identified human-difficulty correlation. Derive actual feasible regions before using partial-identification language. For uncertainty, resample the 150 attacked main-task clusters with all four side tasks together and respect the 450 honest-only calibration tasks. Use paired monitor differences and refit thresholds, rather than bootstrap individual action scores or treat all 600 attacks as independent.

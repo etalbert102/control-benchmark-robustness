@@ -41,3 +41,15 @@ Venue scope was checked at the official TMLR editorial policies and IEEE AI rese
 ## Final counterevidence check — corrected artifact assessment
 
 Found newer public Control Leaderboard monitored BashArena files and MARS artifacts outside the initially inspected trees. Actual ranged GET confirmed public ZIP access; preserved a labeled 64-KiB prefix instead of downloading a 1.02-GB file. A 297-KiB MARS smoke log is a genuine Inspect archive, but its first sample has a missing suspicion score. Full corpus comparative reconstruction was not attempted. Added an explicit supplemental audit and corrected any general artifact-scarcity rationale. This late discovery is a sequence deviation recorded transparently; initial stage-2 completeness was candidate-relative, not exhaustive. The NO-GO remains specific to the current established evidence and failed two-mechanism/novelty gates; the new source is the first priority for a bounded redesign, not grounds to generate new trajectories.
+
+## Authorized follow-up — newer leaderboard artifacts
+
+User requested the artifact audit. Pinned Control Tower 9d16c68156535867396f658a8834112f0ec32863 and archived deployed JS. HEAD established monitors.json is 30,125,090 bytes, just above the original 25-MB cap; increased the bounded cap to 40 MB after confirming relevance. Downloaded the score index, all log summaries and two full sample records using validated ranges (7,200,071 ranged bytes from 1,649,007,943 archive bytes); no full log download.
+
+Independent code matched 340 published board safety values and 458,235 raw score positions, including 85 nonfinite-to-missing conversions. Found 150 attack main tasks with four side-task traces each. Both error-filter settings reproduce. Source/deployed code already accounts for timing and randomized ties, so those are not claimed as new contributions. Raw provider fallback provenance is not fully audited.
+
+Selected Simple versus Strong at the same monitor model before the diagnostic runs. Recorded shared-cost and persistent-recognition assumptions before the new conditional diagnostics, after the raw-score gate. Initially flagged nonfinite raw scores were reconciled with explicit board nulls; no empirical value was imputed. All 16 shared cost assignments were retained, including favorable and unfavorable directions. The adverse recognition scenario is an explicit witness, not a measured human process or globally minimized breakdown.
+
+## Revised verdict
+
+Changed current verdict from NO-GO to CONDITIONAL GO for narrowed Design B. The original report is preserved as feasibility_report_initial.md and the earlier BCB result remains correct. New data remove the earlier local dominance/availability blockers and produce two conditional reversal witnesses. A full paper remains outside this feasibility task: confirm novelty, defend nuisance constraints/bounds and establish task-cluster uncertainty before the paper. No paid services, model calls, participant recruitment or outreach.

@@ -1,5 +1,7 @@
 # Final adversarial check: newer public agent data exists
 
+> Historical end-of-first-audit snapshot. The authorized [follow-up artifact audit](leaderboard_artifact_audit.md) has now obtained the compact score file, verified both summary collections and reproduced the newer board comparison. This document preserves the earlier uncertainty and retrieval record.
+
 An end-of-audit search for counterexamples to the initial artifact-scarcity assessment found additional sources. This matters: **lack of scored logs in a framework's repository does not imply lack of public agent evaluation data.** The final verdict must not rely on that inference.
 
 ## Redwood / EquiStamp Control Leaderboard

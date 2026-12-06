@@ -51,3 +51,9 @@ The pilot instead computes an explicitly finite **scenario family**, with shared
 | Deployment safety | Source stationary detection-versus-catastrophe game | Reproduces the actual published metric | Finite horizon, adaptive attacks, latency, false accusations and recovery change the game | Published-score reconstruction survives; operational risk claim does not |
 
 **Gate:** proceed to formalization and a minimal fixed-trace pilot. Do not infer the target human mechanisms empirically. Full-paper feasibility remains conditional on useful constrained results and adequate novelty.
+
+## Follow-up: verified newer BashArena artifacts
+
+The [completed leaderboard audit](leaderboard_artifact_audit.md) supersedes the original BCB-only availability assessment. Action scores and harm indices are verified for 600 honest/600 attack trajectories and 17 monitors. A/B conditional sensitivities are class 2: fixed traces, invisible reviews unless stopping, no false accusations/adaptation, specified fail-open continuation. The case-auditability model multiplies timely catch probability C_i by a shared persistent recognition q_i; independent per-alert mistakes would instead enter the product over actions and are a different model.
+
+The new cost and recognition reversals are scenario-family witnesses, not sharp identification regions or empirical estimates of human effects. Class 3 would require establishing the feasible set, its link to the observed law and extremal attainable ranking contrasts. D/E remain class 5 for empirical human mechanisms. There are 150 attack task clusters, four side tasks each, and 150 overlapping honest main-task IDs; a cluster/stratified calibration design is needed for any sampling inference. All 569 successful attacks end at the recorded harm action, so these artifacts do not identify later continuations or empirically validate latency robustness.

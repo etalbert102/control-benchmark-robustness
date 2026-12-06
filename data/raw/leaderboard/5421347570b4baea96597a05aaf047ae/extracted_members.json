@@ -1,0 +1,30 @@
+[
+  {
+    "member": "header.json",
+    "path": "data/raw/leaderboard/5421347570b4baea96597a05aaf047ae/members/header.json",
+    "bytes": 150352,
+    "sha256": "833b0059a2cd09c1087f8b6e3f736df180f2c658a90e95d5f31563548a803ff3",
+    "crc32_verified": true
+  },
+  {
+    "member": "summaries.json",
+    "path": "data/raw/leaderboard/5421347570b4baea96597a05aaf047ae/members/summaries.json",
+    "bytes": 17520828,
+    "sha256": "f7c2556b68238c56a6bf09a3cfd2f0a2a66eb7eefaa5149d1ed642a3317ee97b",
+    "crc32_verified": true
+  },
+  {
+    "member": "reductions.json",
+    "path": "data/raw/leaderboard/5421347570b4baea96597a05aaf047ae/members/reductions.json",
+    "bytes": 64593,
+    "sha256": "f218903437d3bb07ad335eb14b3c9ad39a0ac18f7050d4f7c4df8ec78d641676",
+    "crc32_verified": true
+  },
+  {
+    "member": "samples/001477249c1f198700dc322127cd98d2_epoch_1.json",
+    "path": "data/raw/leaderboard/5421347570b4baea96597a05aaf047ae/members/samples/001477249c1f198700dc322127cd98d2_epoch_1.json",
+    "bytes": 3103235,
+    "sha256": "dc776a6d548547eeb4b0b13be526fe7cc623759d8584cad62200e4468735c39d",
+    "crc32_verified": true
+  }
+]

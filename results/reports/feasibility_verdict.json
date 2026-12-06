@@ -1,21 +1,21 @@
 {
-  "verdict": "NO-GO",
-  "scope": "Current five-mechanism paper; conditional analytical redesign remains gated",
+  "verdict": "CONDITIONAL GO",
+  "scope": "Narrowed fixed-trace monitor robustness framework; full paper contingent on novelty, defended nuisance classes and task-cluster inference",
   "gates": {
     "recognized_usable_benchmark": "pass",
-    "reproduced_comparative_result": "pass_attacker_policy_comparison",
-    "two_nontrivial_oversight_mechanisms": "fail",
-    "publishable_novelty": "not_established",
+    "reproduced_comparative_result": "pass_340_released_board_values_plus_original_published_BCB_comparison",
+    "two_nontrivial_oversight_mechanisms": "conditional_cost_and_recognition_witnesses; defended_constraint_sets_pending",
+    "publishable_novelty": "pending_targeted_confirmation",
     "operational_human_estimand": "partial_fixed_trace_only",
     "counterfactual_strategy": "pass_with_fixed_trace_restrictions",
-    "informative_negative_findings": "partial_dominance_certificate_elementary",
-    "50_80_hour_path": "not_established_until_data_novelty_gates"
+    "informative_negative_findings": "supported_in_principle_by_non_nested_data_and_conditional_frontiers",
+    "50_80_hour_path": "plausible_conditionally_on_remaining_scientific_gates"
   },
-  "tests_passed": 10,
-  "provenance_checks_passed": 137,
+  "tests_passed": 19,
+  "provenance_checks_passed": 184,
   "model_calls": 0,
   "external_spend_usd": 0,
   "full_study_started": false,
-  "completed_at": "2026-12-06T22:24:49.833015+00:00",
-  "late_counterevidence": "Public Control Leaderboard monitored BashArena logs located; actual range GET verified. Broad agent-data unavailability claim rejected; a second comparative reconstruction remains pending."
+  "completed_at": "2026-12-06T22:50:00.123542+00:00",
+  "late_counterevidence": "Completed newer Control Leaderboard audit: 340 values and 458235 raw score positions verified; 135/136 monitor pairs non-nested; conditional cost/recognition reversal witnesses found"
 }

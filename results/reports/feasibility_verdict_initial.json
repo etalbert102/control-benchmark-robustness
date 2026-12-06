@@ -1,0 +1,21 @@
+{
+  "verdict": "NO-GO",
+  "scope": "Current five-mechanism paper; conditional analytical redesign remains gated",
+  "gates": {
+    "recognized_usable_benchmark": "pass",
+    "reproduced_comparative_result": "pass_attacker_policy_comparison",
+    "two_nontrivial_oversight_mechanisms": "fail",
+    "publishable_novelty": "not_established",
+    "operational_human_estimand": "partial_fixed_trace_only",
+    "counterfactual_strategy": "pass_with_fixed_trace_restrictions",
+    "informative_negative_findings": "partial_dominance_certificate_elementary",
+    "50_80_hour_path": "not_established_until_data_novelty_gates"
+  },
+  "tests_passed": 10,
+  "provenance_checks_passed": 137,
+  "model_calls": 0,
+  "external_spend_usd": 0,
+  "full_study_started": false,
+  "completed_at": "2026-12-06T22:24:49.833015+00:00",
+  "late_counterevidence": "Public Control Leaderboard monitored BashArena logs located; actual range GET verified. Broad agent-data unavailability claim rejected; a second comparative reconstruction remains pending."
+}

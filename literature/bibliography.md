@@ -89,3 +89,9 @@ Question/environment: online assignment between a fixed ML model and a limited h
 ## Verified gap conclusion after the pilot
 
 The local novelty gate is not passed. One accessible comparative control result is reproducible, but its main axis is attacker selection. The new monitor illustration has nested attack audit probabilities, making shared-recognition rank robustness an elementary dominance implication. Heterogeneous-cost scenarios are computable but uncalibrated, and variable-cost deferral is established prior work. No conclusion depends on a claim that all AI control benchmarks use perfect auditors. Twenty-one records/accounts are retained; publisher access restrictions and unresolved artifact questions remain explicit.
+
+## Follow-up artifact evidence and current novelty gate
+
+The [current Control Tower safety documentation](https://github.com/linuxarena/control-tower/blob/9d16c68156535867396f658a8834112f0ec32863/docs/safety-curves.md) explicitly describes randomized boundary audits, honest-action budgets, pre-harm interception and limitations of post-hoc editing/deferral/resampling analyses. Those features are acknowledged and implemented, not new discoveries of this project. The new [monitor board snapshot](https://control-leaderboard.redwoodresearch.org/monitors.json) supplies a genuinely usable non-nested monitor comparison; it does not supply human audit outcomes or effort measurements.
+
+The initial BCB-specific novelty conclusion above is historical. The newer witness calculations support the computational feasibility of a narrower application, while novelty beyond existing variable-cost deferral, noisy oversight and breakdown methodology remains unconfirmed. No new paper citation or authorship is invented for the continuously updated board. Its source snapshot and generation time, not a presumed publication date, identify the reproduced result.
