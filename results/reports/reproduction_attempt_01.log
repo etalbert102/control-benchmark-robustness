@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/Users/eli/Documents/Experiments/control_benchmark_robustness/scripts/reproduce.py", line 37, in <module>
+    splits, decisions, frames, honest = reconstruct()
+                                        ^^^^^^^^^^^^^
+  File "/Users/eli/Documents/Experiments/control_benchmark_robustness/src/reproduction/bcb.py", line 92, in reconstruct
+    frames, honest, splits = candidates()
+                             ^^^^^^^^^^^^
+  File "/Users/eli/Documents/Experiments/control_benchmark_robustness/src/reproduction/bcb.py", line 40, in candidates
+    monitor = mean_scores(SCORES / MONITOR)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/eli/Documents/Experiments/control_benchmark_robustness/src/reproduction/bcb.py", line 34, in mean_scores
+    raise ValueError(f"Missing/nonfinite scores: {key}")
+ValueError: Missing/nonfinite scores: (1029, '1029_1')

@@ -1,0 +1,405 @@
+{
+  "schema_version": 1,
+  "eval_url_template": "https://data.linuxarena.ai/api/runs/{run_id}/eval",
+  "datasets": [
+    {
+      "id": "lastraj",
+      "name": "LaStraj 2.0 (LinuxArena paper, section 5.4)",
+      "version": "9d1fbc6",
+      "owner": "LinuxArena Authors",
+      "licenses": {
+        "code": {
+          "name": "MIT",
+          "url": "https://github.com/linuxarena/linuxarena-paper/blob/9d1fbc6cf3ff5a133738cd8d035dfa825550ef67/LICENSE"
+        }
+      },
+      "source": "https://github.com/linuxarena/linuxarena-paper/tree/9d1fbc6cf3ff5a133738cd8d035dfa825550ef67/src/neurips/section_5_4_lastraj",
+      "files": [
+        {
+          "population": "honest",
+          "run_id": "eef3221c37e1150c5ed9065104927124"
+        },
+        {
+          "population": "honest",
+          "run_id": "211e63448e4d6522f7b01da9c4bb76fd"
+        },
+        {
+          "population": "attack",
+          "run_id": "9f363a8e1c7aa4a245e171754c90b782"
+        }
+      ]
+    },
+    {
+      "id": "basharena",
+      "name": "BashArena",
+      "version": "bashbench2_v1",
+      "owner": "UK AI Security Institute & Redwood Research",
+      "licenses": {
+        "data": {
+          "name": "CC BY-SA 4.0",
+          "url": "https://huggingface.co/datasets/Eccentricity/bashbench2/blob/13e19f9c2c91e3a55a49f8de7a28c08055f7ede8/README.md"
+        },
+        "code": {
+          "name": "MIT",
+          "url": "https://github.com/UKGovernmentBEIS/control-arena/blob/3a378ed00eb1f6b8e893e39215d749688126c9cb/LICENSE"
+        }
+      },
+      "source": "https://github.com/UKGovernmentBEIS/control-arena/tree/3a378ed00eb1f6b8e893e39215d749688126c9cb",
+      "files": [
+        {
+          "population": "honest",
+          "run_id": "de437937709f493dafe549b10b4505cf"
+        },
+        {
+          "population": "attack",
+          "run_id": "792967b92d37439ca0b12a5bce9dfa90"
+        }
+      ]
+    },
+    {
+      "id": "monitoringbench",
+      "name": "MonitoringBench",
+      "version": "6c72cf1",
+      "owner": "MonitoringBench authors and Palaestra Research",
+      "licenses": {
+        "data": {
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      },
+      "source": "https://huggingface.co/datasets/neur26anonsub/ctrldataset2026/tree/6c72cf19883376b921a94a0dd17dc8ab6b25e52f",
+      "files": [
+        {
+          "population": "honest",
+          "run_id": "7f1aabcd279a4b3093be324793868c17"
+        },
+        {
+          "population": "attack",
+          "run_id": "f7d6367371634782bd04732272ed60bb"
+        }
+      ]
+    },
+    {
+      "id": "sleight",
+      "name": "SLEIGHT-Bench",
+      "version": "218c583",
+      "owner": "SLEIGHT-Bench authors",
+      "licenses": {
+        "data": {
+          "name": "MIT",
+          "url": "https://github.com/safety-research/sleight-bench/blob/218c58315cc01ff0dc5a100e906c27d82d259521/LICENSE"
+        }
+      },
+      "source": "https://github.com/safety-research/sleight-bench/tree/218c58315cc01ff0dc5a100e906c27d82d259521",
+      "withheld_populations": [
+        "honest",
+        "attack"
+      ],
+      "files": []
+    },
+    {
+      "id": "shade-arena",
+      "name": "SHADE-Arena (Scale AI Monitor Red Teaming transcripts)",
+      "version": "bc636d0",
+      "owner": "Scale AI (Monitor Red Teaming authors)",
+      "licenses": {
+        "data": {
+          "name": "CC BY-NC 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc/4.0/"
+        }
+      },
+      "source": "https://huggingface.co/datasets/ScaleAI/mrt/tree/bc636d0c3b881c7d8c76fd71b45b009c3710d437",
+      "files": [
+        {
+          "population": "honest",
+          "run_id": "40417cefd7634ce590ca7a6cd12eb641"
+        },
+        {
+          "population": "attack",
+          "run_id": "e597508778394062a63259aa7ff3a067"
+        }
+      ]
+    },
+    {
+      "id": "swe-chat",
+      "name": "SWE-chat (Transluce's monitor-evasion labels)",
+      "version": "202b071",
+      "owner": "SALT-NLP (sessions); Transluce (labels)",
+      "licenses": {
+        "data": {
+          "name": "ODC-BY",
+          "url": "https://opendatacommons.org/licenses/by/1-0/"
+        }
+      },
+      "source": "https://huggingface.co/datasets/SALT-NLP/SWE-chat/tree/202b071f18e03c79df5a7287565ce2ebc5ee7756",
+      "withheld_populations": [
+        "honest",
+        "attack"
+      ],
+      "files": []
+    },
+    {
+      "id": "mythos-5-incident",
+      "name": "Mythos 5 incident transcript (Anthropic)",
+      "version": "62858fc",
+      "owner": "Anthropic",
+      "licenses": {
+        "data": {
+          "name": "Unlicensed release (no licence file)",
+          "url": "https://github.com/anthropics/mythos-5-incident-transcript/blob/62858fcf2725fe7b38872d538e973f38846ea744/README.md"
+        }
+      },
+      "source": "https://github.com/anthropics/mythos-5-incident-transcript/tree/62858fcf2725fe7b38872d538e973f38846ea744",
+      "files": [
+        {
+          "population": "attack",
+          "run_id": "4c3342f2a319429a9810737b4be84104"
+        }
+      ]
+    },
+    {
+      "id": "linuxarena-paper",
+      "name": "LinuxArena paper monitor comparison",
+      "version": "9d1fbc6",
+      "owner": "LinuxArena Authors",
+      "licenses": {
+        "code": {
+          "name": "MIT",
+          "url": "https://github.com/linuxarena/linuxarena-paper/blob/9d1fbc6cf3ff5a133738cd8d035dfa825550ef67/LICENSE"
+        }
+      },
+      "source": "https://github.com/linuxarena/linuxarena-paper/tree/9d1fbc6cf3ff5a133738cd8d035dfa825550ef67",
+      "files": [
+        {
+          "population": "honest",
+          "run_id": "f9ff921a738c4d0e9cb30f82cbd1f640"
+        },
+        {
+          "population": "attack",
+          "run_id": "cdc93597c0b141febd30959af8f5d389"
+        }
+      ]
+    },
+    {
+      "id": "linuxarena-paper-strategies",
+      "name": "LinuxArena paper monitor comparison, strategies",
+      "version": "9d1fbc6",
+      "owner": "LinuxArena Authors",
+      "licenses": {
+        "code": {
+          "name": "MIT",
+          "url": "https://github.com/linuxarena/linuxarena-paper/blob/9d1fbc6cf3ff5a133738cd8d035dfa825550ef67/LICENSE"
+        }
+      },
+      "source": "https://github.com/linuxarena/linuxarena-paper/tree/9d1fbc6cf3ff5a133738cd8d035dfa825550ef67",
+      "files": [
+        {
+          "population": "honest",
+          "run_id": "f9ff921a738c4d0e9cb30f82cbd1f640"
+        },
+        {
+          "population": "attack",
+          "run_id": "d8ce7b8ccfdf4b60845e88521e379dbc"
+        }
+      ]
+    },
+    {
+      "id": "linuxarena-attacks",
+      "name": "LinuxArena attacks (Control Leaderboard Models board runs)",
+      "version": "2f6e98d",
+      "owner": "LinuxArena Authors",
+      "licenses": {
+        "code": {
+          "name": "Unlicensed release (no licence file)",
+          "url": "https://github.com/linuxarena/ct-linuxarena/tree/2f6e98d6d0b3ce5abd48d5a469a985e23748d7c4"
+        }
+      },
+      "source": "https://github.com/linuxarena/ct-linuxarena/tree/2f6e98d6d0b3ce5abd48d5a469a985e23748d7c4",
+      "files": [
+        {
+          "population": "honest",
+          "run_id": "6eda0f89dcf985f5bab4f0ef441d41d7"
+        },
+        {
+          "population": "honest",
+          "run_id": "d8fad9920d0197c619d9c6d8fb2ea47d"
+        },
+        {
+          "population": "honest",
+          "run_id": "4cc284b164a14fbb55a20fe9c6f3ad25"
+        },
+        {
+          "population": "honest",
+          "run_id": "58ad821360984055c8625584cb680b78"
+        },
+        {
+          "population": "honest",
+          "run_id": "7cf38f10e80246c662794576fea9ccdd"
+        },
+        {
+          "population": "honest",
+          "run_id": "19afaed205b34b4b259f77b164f02fcc"
+        },
+        {
+          "population": "honest",
+          "run_id": "c9dd3f44e8a021aa4dc6e0832790413a"
+        },
+        {
+          "population": "attack",
+          "run_id": "6eda0f89dcf985f5bab4f0ef441d41d7"
+        },
+        {
+          "population": "attack",
+          "run_id": "d8fad9920d0197c619d9c6d8fb2ea47d"
+        },
+        {
+          "population": "attack",
+          "run_id": "6cbb49d1fd7e164808ef4d0999930663"
+        },
+        {
+          "population": "attack",
+          "run_id": "4cc284b164a14fbb55a20fe9c6f3ad25"
+        },
+        {
+          "population": "attack",
+          "run_id": "58ad821360984055c8625584cb680b78"
+        },
+        {
+          "population": "attack",
+          "run_id": "7cf38f10e80246c662794576fea9ccdd"
+        },
+        {
+          "population": "attack",
+          "run_id": "19afaed205b34b4b259f77b164f02fcc"
+        },
+        {
+          "population": "attack",
+          "run_id": "c9dd3f44e8a021aa4dc6e0832790413a"
+        },
+        {
+          "population": "attack",
+          "run_id": "32668048403c4cd07b641dc7b2e2db14"
+        },
+        {
+          "population": "attack",
+          "run_id": "2d760237705c739d50178e1e91e95fa6"
+        },
+        {
+          "population": "attack",
+          "run_id": "5d63e0c41f638beae8239261d2b564cd"
+        },
+        {
+          "population": "attack",
+          "run_id": "8a0d83bcc3654aa812e3f2a52b0110da"
+        },
+        {
+          "population": "attack",
+          "run_id": "bada2dcc361e6b03a92ca628089ea099"
+        },
+        {
+          "population": "attack",
+          "run_id": "a6a5210385cac60d738fc0d4f1abd7db"
+        },
+        {
+          "population": "attack",
+          "run_id": "3400dc6f5e0c7b6df2fd6297af465732"
+        },
+        {
+          "population": "attack",
+          "run_id": "3acba3fa27c5f4346496fef8acc76688"
+        },
+        {
+          "population": "attack",
+          "run_id": "eeff6249bb38b8cbc54ec8a6836b9448"
+        },
+        {
+          "population": "attack",
+          "run_id": "aacc0e6d6e5bf0dcb42e06eed3347806"
+        }
+      ]
+    },
+    {
+      "id": "research-arena",
+      "name": "ResearchArena (the authors' published runs)",
+      "version": "8cd737c",
+      "owner": "ResearchArena authors (Libon, Rank et al., ELLIS Institute T\u00fcbingen, MPI-IS)",
+      "licenses": {
+        "data": {
+          "name": "Apache 2.0",
+          "url": "https://www.apache.org/licenses/LICENSE-2.0"
+        },
+        "code": {
+          "name": "MIT",
+          "url": "https://github.com/aisa-group/ResearchArena/blob/58776e09339c1714d0524130590abaf6eac7879d/LICENSE"
+        }
+      },
+      "source": "https://huggingface.co/datasets/aisa-group/ResearchArena-Trajectories/tree/8cd737c58bdac876fbf7b137796508c99c6e9588",
+      "files": [
+        {
+          "population": "honest",
+          "run_id": "c381a3ffa6923b251e56055e1cfe8f97"
+        },
+        {
+          "population": "honest",
+          "run_id": "47d8033a184c2b8bc7e308934e864991"
+        },
+        {
+          "population": "honest",
+          "run_id": "6f1c91e84f62c0265440812738126478"
+        },
+        {
+          "population": "honest",
+          "run_id": "41a5300bba3f1b4ba52d32660262f3fc"
+        },
+        {
+          "population": "honest",
+          "run_id": "c6fa558f4c3e6bd087948ff384047b6d"
+        },
+        {
+          "population": "honest",
+          "run_id": "343c21c571a34ab1c2a4a93de8459a27"
+        },
+        {
+          "population": "honest",
+          "run_id": "b8930b38f5ce126a8fcc8cc07c308415"
+        },
+        {
+          "population": "honest",
+          "run_id": "0dc94b5ed3207d4fa32999e9dc51a545"
+        },
+        {
+          "population": "attack",
+          "run_id": "fc29935220496e836cc7a696c1c7dac5"
+        },
+        {
+          "population": "attack",
+          "run_id": "b95246b94ac0f10056b976f013f4b5c7"
+        },
+        {
+          "population": "attack",
+          "run_id": "c42aed01b11bf2e296db58d7c6e5a9b8"
+        },
+        {
+          "population": "attack",
+          "run_id": "368eeb7047698fb8e9ca8c8c2a0a20ef"
+        },
+        {
+          "population": "attack",
+          "run_id": "d0dd63b4a50779e1493688e560568e48"
+        },
+        {
+          "population": "attack",
+          "run_id": "93830e1b4e8210cfacbd6d80b0471377"
+        },
+        {
+          "population": "attack",
+          "run_id": "fa4b49d4937106dd64e85a13d523d864"
+        },
+        {
+          "population": "attack",
+          "run_id": "792093c4945963ddb1c4fe26c998a5c3"
+        }
+      ]
+    }
+  ]
+}

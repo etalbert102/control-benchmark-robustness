@@ -1,0 +1,34 @@
+[
+  {
+    "repository": "JoachimSchaeffer/AttackSelection",
+    "sha": "1a0b4c6bf5a125a55b7512fb5ff910da437ad041",
+    "truncated": false,
+    "tree_entries": 237,
+    "verified_at": "2026-12-06T22:18:14.858Z",
+    "url": "https://api.github.com/repos/JoachimSchaeffer/AttackSelection/git/trees/1a0b4c6bf5a125a55b7512fb5ff910da437ad041"
+  },
+  {
+    "repository": "UKGovernmentBEIS/control-arena",
+    "sha": "d78ea86c79195e92171c87b1e8c7727673515ab1",
+    "truncated": false,
+    "tree_entries": 1389,
+    "verified_at": "2026-12-06T22:18:14.864Z",
+    "url": "https://api.github.com/repos/UKGovernmentBEIS/control-arena/git/trees/d78ea86c79195e92171c87b1e8c7727673515ab1"
+  },
+  {
+    "repository": "redwoodresearch/basharena_public",
+    "sha": "86082fd9111ec58b39c078c628323431e608cfd2",
+    "truncated": false,
+    "tree_entries": 5830,
+    "verified_at": "2026-12-06T22:18:14.878Z",
+    "url": "https://api.github.com/repos/redwoodresearch/basharena_public/git/trees/86082fd9111ec58b39c078c628323431e608cfd2"
+  },
+  {
+    "repository": "rgreenblatt/control-evaluations",
+    "sha": "f8076e28863a560222ae7ddcc4442118e09d023d",
+    "truncated": false,
+    "tree_entries": 93,
+    "verified_at": "2026-12-06T22:18:14.878Z",
+    "url": "https://api.github.com/repos/rgreenblatt/control-evaluations/git/trees/f8076e28863a560222ae7ddcc4442118e09d023d"
+  }
+]

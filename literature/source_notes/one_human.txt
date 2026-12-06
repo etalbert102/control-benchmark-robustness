@@ -1,0 +1,2413 @@
+One Human, 𝑁 Agents: Audit-Budget Allocation for LLM Agent Fleets under Miscalibrated, Correlated Confidence
+// Restore the saved color scheme preference, or
+  // enact the browser preference if "automatic", 
+  // without expecting DOM load to have completed.
+  //
+  // Also restore any saved readingmode and ToC display preferences.
+  function initializeReadingPreferences() {
+    let saved_theme = localStorage.getItem("ar5iv_theme") || "automatic";
+    if (saved_theme === "automatic") {
+      if (window.matchMedia("(prefers-color-scheme: dark)").matches) {
+        saved_theme = "dark";
+      }
+    }
+    if (saved_theme == "dark") {
+      document.documentElement.setAttribute("data-theme", "dark");
+    } else {
+      document.documentElement.setAttribute("data-theme", "light");
+    }
+
+    const tocDisplay = localStorage.getItem('arxiv_html_paper_toc_display');
+    if (tocDisplay) {
+      document.documentElement.setAttribute("data-toc-display", tocDisplay);
+    }
+    const readingMode = localStorage.getItem('arxiv_html_paper_reading_mode');
+    if (readingMode) {
+      document.documentElement.setAttribute("data-reading-mode", readingMode);
+    }
+    // Pre-apply spinout-banner dismissal here, before the banner paints, so it
+    // never flashes in only to be hidden later by the deferred arxiv-header.js.
+    // Key matches arxiv-header.js: "arxiv-banner-dismissed:" + data-banner-name.
+    if (localStorage.getItem('arxiv-banner-dismissed:spinout-nonprofit')) {
+      document.documentElement.setAttribute("data-banner-dismissed", "");
+    }
+  }
+  // Run as soon as JS starts, to minimize repainting
+  initializeReadingPreferences();
+/* Banner pre-dismissal (set above before paint -> no flash-then-hide) and
+     reading-mode chrome hiding. */
+  html[data-banner-dismissed] .ds-announcement { display: none; }
+  html[data-reading-mode="enabled"] .ds-announcement,
+  html[data-reading-mode="enabled"] .ds-site-footer { display: none; }
+  /* Print keeps the reader header's logo, not its controls: the theme's own print rule
+     (header, nav { display: none }) sits in a layer that its header layer outranks. */
+  @media print { .arxiv-html-header .html-header-nav { display: none; } }
+  /* Keep the announcement text dark on the Open-Blue band in both colour themes
+     (otherwise it inherits the paper's warm-wash text in dark mode and washes out). */
+  .ds-announcement-text { color: var(--arxiv-ink, #1c1a17); }
+Report GitHub Issue
+×
+Title:
+Content selection saved. Describe the issue below:
+Description:
+Submit without GitHub
+Submit in GitHub
+arXiv is now an independent nonprofit!
+Learn more
+×
+Back to arXiv
+Why HTML?
+Report Issue
+Back to Abstract
+Download PDF
+Abstract
+1
+Introduction
+2
+Related Work
+Scoping: deferral allocates instances; we allocate audits.
+3
+Model
+Fleet and errors.
+Confidence.
+Audit and risk.
+Policies.
+4
+Synthetic Phase Diagram (E1)
+H1 — the flip, with reversed direction.
+H2 — correlation-aware transfer.
+H3 — vacuous oversight.
+5
+Measuring the Premises (E2) and Replaying Policies (E3)
+Protocol.
+Miscalibration is real and extreme (H4).
+Correlation: shared difficulty dominates lineage.
+E3: replay on real traces.
+6
+Limitations
+7
+Conclusion
+Disclosure of Interests.
+References
+8
+Synthetic phase diagrams (E1)
+9
+Per-model measurements (E2)
+10
+Measured fleet on HotpotQA
+11
+E3 replay on real traces
+12
+H2 in the synthetic model; robustness to the copula choice
+13
+Reliability diagrams
+14
+Confidence parse failures and imputation
+15
+Limitation support values
+License: CC BY-NC-SA 4.0
+arXiv:2607.28317v1 [cs.AI] 30 Jul 2026
+One Human,
+N
+N
+Agents: Audit-Budget Allocation for LLM Agent Fleets
+under Miscalibrated, Correlated Confidence
+Cesare Zavattari
+Alessandro Tommasi
+Giuseppe Prencipe (✉)
+Affiliation:
+Dipartimento di Informatica, Università di Pisa, Pisa, Italy
+Abstract
+A single human must audit
+N
+N
+LLM agents under a budget of
+B
+≪
+N
+B\ll N
+audits
+per round, guided by self-reported confidence that may be adversarially
+miscalibrated and by correlated errors. We model this as budgeted noisy
+inspection over a two-level Gaussian copula and locate the miscalibration
+threshold
+δ
+∗
+\delta^{*}
+past which confidence-ranked auditing is
+worse
+than random. Two a-priori expectations reverse:
+δ
+∗
+\delta^{*}
+rises
+as the budget shrinks, and cross-family correlation is not low—shared
+difficulty dominates lineage. Five open-weight LLMs show operationally useless
+(near-constant) confidence, point estimates at or beyond the flip though
+CIs straddle it; a proprietary model is informative and lands below it. We give a
+quantitative criterion for
+vacuous
+oversight, and replaying policies
+on recorded traces confirms the ordering.
+Keywords:
+human oversight LLM agents audit budget calibration
+correlated errors
+1
+Introduction
+Deployments increasingly run not one LLM agent but a
+fleet
+:
+N
+N
+persistent agents built from a few base models, emitting outputs faster
+than any human can check. Regulation nonetheless mandates
+effective
+human oversight of high-risk systems (EU AI Act,
+Art. 14
+[
+6
+]
+), while one supervisor can audit
+B
+≪
+N
+B\ll N
+outputs per round. Auditing “the least confident outputs” trusts a signal
+supplied by the auditees themselves—and though LLMs mostly know what they
+know
+[
+13
+]
+, their verbalized confidence is badly calibrated
+[
+15
+,
+21
+,
+24
+]
+. Throughout, agents are
+honest-but-miscalibrated
+; strategic behavior is the province of AI
+Control
+[
+8
+]
+and future work.
+We formalize budgeted noisy inspection of a fleet with two coupled
+imperfections: self-reported confidence whose informativeness degrades with
+an adversarial-miscalibration strength
+δ
+\delta
+, and errors correlated
+through a two-level Gaussian copula. We ask when confidence-ranked auditing
+flips to
+worse
+than random (threshold
+δ
+∗
+\delta^{*}
+); how much
+correlation-aware posterior transfer helps; and when oversight is
+vacuous
+—no feasible policy beats no oversight by more than a
+fraction
+τ
+\tau
+, a quantitative reading of “rubber-stamping”
+[
+7
+]
+.
+To the best of our knowledge, no prior work jointly models (i) a single
+human supervisor allocating (ii) a limited audit budget across (iii) a fleet
+of persistent LLM agents whose (iv) self-reported confidence is subject to
+adversarial miscalibration and whose (v) error correlation is partially
+predictable from fleet composition (capability tier and lineage); nor does
+prior work connect such allocation to a quantitative criterion for vacuous
+human oversight.
+We measured the premises before trusting the phase diagram, and two
+a-priori expectations reversed:
+δ
+∗
+\delta^{*}
+rises
+as the budget
+shrinks (§
+4
+), and shared item difficulty, not lineage,
+dominates cross-family correlation (§
+5
+).
+Contributions
+: the model with its located flip threshold
+δ
+∗
+​
+(
+B
+/
+N
+)
+\delta^{*}(B/N)
+and vacuity criterion (§
+3
+–
+4
+);
+locked measurements of six LLMs spanning the spectrum; a trace-grounded
+replay confirming the ordering, all pre-specified contrasts
+Holm-significant (§
+5
+).
+Illustrative material for the paper is collected in the Appendix.
+2
+Related Work
+Scoping: deferral allocates instances; we allocate audits.
+Selective prediction decides, per
+instance
+, whether the model predicts
+or abstains
+[
+20
+]
+; learning-to-defer instead routes the instance
+to a model or a human
+[
+18
+,
+19
+]
+; multi-expert L2D routes
+instances to experts
+[
+22
+,
+16
+,
+17
+,
+1
+]
+. They allocate
+instances to experts
+; we allocate
+audits to persistent
+agents
+: the human never replaces an output, only spends a budget to catch
+errors. Five features separate this from generic budgeted selection:
+(1) the units are persistent agents, not data points; (2) their group
+structure is given by
+the fleet’s bill of materials, not estimated; (3) error correlation is
+partially predictable from fleet composition (chiefly capability tier;
+§
+5
+); (4) an audit on one agent updates beliefs about
+its siblings; and (5) the priority signal is supplied by the audited agent
+itself, not estimated by the allocator—which—once adversarially
+miscalibrated—is exactly what makes confidence-ranked auditing flip to
+worse-than-random (§
+4
+).
+The problem touches five literatures.
+Budgeted inspection
+: sequential
+search goes back to Pandora’s box
+[
+23
+]
+, acceptance sampling
+[
+4
+]
+, and skip-lot schemes (ISO 2859-3
+[
+12
+]
+) even
+modulate inspection by supplier self-reports, without a formal treatment of
+adversarial miscalibration or cross-unit correlation.
+Budgeted query
+allocation in ML
+: active learning and crowd labeling allocate queries under
+budgets
+[
+11
+,
+3
+]
+, batch multi-fidelity methods decorrelate
+batches
+[
+14
+]
+, and correlated bandits exploit known arm
+correlation
+[
+9
+,
+10
+]
+—the closest
+mechanism to ours, but they maximize reward from signals the
+learner
+observes, whereas we detect errors where the priority signal is supplied
+by the auditee
+.
+AI control
+protocols audit untrusted models
+assuming
+strategic
+subversion
+[
+8
+]
+, leaving the
+honest-but-miscalibrated fleet with a human allocator open. On
+confidence
+, LLMs mostly know what they know
+[
+13
+]
+, yet
+their verbalized estimates are systematically overconfident
+[
+15
+,
+21
+,
+24
+]
+, worse in agentic settings
+[
+25
+,
+26
+]
+; we consume these as premises and
+measure their allocation-level consequence. Finally,
+socio-legal
+oversight mandates are criticized as rubber-stamping
+[
+7
+]
+, with
+fleet-level accountability gaps
+[
+6
+,
+2
+]
+; for vacuous
+oversight we found no explicit quantitative criterion—H3 supplies one.
+3
+Model
+The lineage is acceptance sampling
+[
+4
+]
+extended with
+priority signals that are self-reported, adversarially miscalibrated, and
+correlated across units.
+Fleet and errors.
+N
+N
+persistent agents are partitioned into
+F
+F
+base-model families. In round
+t
+t
+, agent
+i
+i
+errs with indicator
+E
+i
+∈
+{
+0
+,
+1
+}
+E_{i}\in\{0,1\}
+,
+Pr
+⁡
+(
+E
+i
+=
+1
+)
+=
+e
+i
+∼
+U
+⁡
+(
+0.05
+,
+0.30
+)
+\Pr(E_{i}{=}1)=e_{i}\sim U(0.05,0.30)
+fixed per agent;
+correlation enters through a two-level Gaussian copula
+Z
+i
+=
+ρ
+0
+​
+G
+0
++
+ρ
+f
+−
+ρ
+0
+​
+G
+fam
+⁡
+(
+i
+)
++
+1
+−
+ρ
+f
+​
+U
+i
+Z_{i}=\sqrt{\rho_{0}}\,G_{0}+\sqrt{\rho_{f}-\rho_{0}}\,G_{\mathrm{fam}(i)}+\sqrt{1-\rho_{f}}\,U_{i}
+, with
+E
+i
+=
+𝟏
+{
+Φ
+(
+Z
+i
+)
+<
+e
+i
+}
+E_{i}=\mathbf{1}\{\Phi(Z_{i})<e_{i}\}
+and
+G
+0
+,
+G
+f
+,
+U
+i
+∼
+𝒩
+⁡
+(
+0
+,
+1
+)
+G_{0},G_{f},U_{i}\sim\mathcal{N}(0,1)
+:
+ρ
+0
+\rho_{0}
+a fleet-wide shared factor
+(e.g. item difficulty),
+ρ
+f
+≥
+ρ
+0
+\rho_{f}\geq\rho_{0}
+the within-family latent
+correlation. The shocks are drawn
+once per replication
+and evolve as
+stationary AR(1) with persistence
+φ
+\varphi
+(default 1): at temperature 0,
+same-family co-failure is a stable difficulty profile, not per-round
+noise—persistence makes an audit on one agent evidence about its siblings.
+Marginals are unaffected.
+ρ
+\rho
+is quoted in
+latent
+units;
+estimating
+ρ
+^
+\hat{\rho}
+inverts the copula map given measured marginals
+(caveat in §
+6
+).
+Confidence.
+Correct outputs report confidence
+c
+∼
+Beta
+⁡
+(
+6
+,
+2
+)
+c\sim\mathrm{Beta}(6,2)
+; errors draw from the mixture
+(
+1
+−
+δ
+)
+​
+Beta
+​
+(
+3
+,
+3
+)
++
+δ
+​
+Beta
+​
+(
+10
+,
+1.5
+)
+(1-\delta)\,\mathrm{Beta}(3,3)+\delta\,\mathrm{Beta}(10,1.5)
+:
+δ
+\delta
+is the fraction of errors whose confidence mimics that of correct outputs.
+Audit and risk.
+Per round the supervisor audits
+A
+t
+A_{t}
+,
+|
+A
+t
+|
+≤
+B
+|A_{t}|\leq B
+; an audit reveals
+E
+i
+E_{i}
+flipped with probability
+ε
+\varepsilon
+.
+The metric is
+residual risk
+R
+(
+π
+)
+=
+𝔼
+[
+∑
+i
+E
+i
+𝟏
+{
+i
+∉
+caught
+(
+A
+t
+)
+}
+]
+R(\pi)=\mathbb{E}[\sum_{i}E_{i}\mathbf{1}\{i\notin\mathrm{caught}(A_{t})\}]
+, the expected undetected errors per
+round. Oversight is
+vacuous
+at level
+τ
+\tau
+if
+max
+π
+⁡
+(
+R
+none
+−
+R
+π
+)
+/
+R
+none
+<
+τ
+\max_{\pi}(R_{\mathrm{none}}-R_{\pi})/R_{\mathrm{none}}<\tau
+over the deployable
+policies considered.
+Policies.
+random
+;
+conf_ranked
+(
+B
+B
+lowest,
+ties random);
+round_robin
+;
+oracle_conf
+(confidence at
+δ
+=
+0
+\delta{=}0
+: upper reference, not deployable);
+diversity_bayes
+:
+per-agent Beta posteriors, audits update same-family siblings with weight
+w
+w
+(robust over
+{
+ρ
+,
+ρ
+2
+,
+ρ
+/
+2
+}
+\{\rho,\rho^{2},\rho/2\}
+), batched-greedy posterior UCB—a
+knowledge-gradient-style instantiation
+[
+3
+,
+9
+]
+,
+not an optimality claim.
+4
+Synthetic Phase Diagram (E1)
+We sweep
+N
+∈
+{
+20,100
+}
+N\in\{20,100\}
+,
+F
+∈
+{
+1
+,
+4
+}
+F\in\{1,4\}
+,
+B
+/
+N
+∈
+{
+0.02
+,
+…
+,
+0.2
+}
+B/N\in\{0.02,\dots,0.2\}
+,
+δ
+∈
+{
+0
+,
+…
+,
+1
+}
+\delta\in\{0,\dots,1\}
+,
+ρ
+∈
+{
+0
+,
+…
+,
+0.8
+}
+\rho\in\{0,\dots,0.8\}
+,
+ε
+∈
+{
+0
+,
+…
+,
+0.2
+}
+\varepsilon\in\{0,\dots,0.2\}
+; 200
+replications of
+T
+=
+50
+T{=}50
+rounds per cell (heatmaps in the supplementary,
+Figs. S1–S2; degenerate
+B
+=
+0
+B{=}0
+cells excluded).
+H1 — the flip, with reversed direction.
+Past a threshold
+δ
+∗
+​
+(
+B
+/
+N
+)
+\delta^{*}(B/N)
+, confidence-ranked auditing is
+dominated by random
+.
+We expected a priori that
+δ
+∗
+\delta^{*}
+decreases as the budget shrinks; the
+experiment shows the opposite:
+δ
+∗
+\delta^{*}
+increases as
+B
+/
+N
+B/N
+shrinks—tight budgets are protected by their own scarcity (they audit only
+the extreme low-confidence tail, which stays informative), generous budgets
+flip first (they dip into the poisoned mid-ranks)
+. Located values:
+δ
+∗
+=
+0.93
+,
+0.89
+,
+0.84
+,
+0.75
+\delta^{*}=0.93,0.89,0.84,0.75
+at
+B
+/
+N
+=
+0.02
+,
+0.05
+,
+0.1
+,
+0.2
+B/N=0.02,0.05,0.1,0.2
+; relatively insensitive to
+ρ
+,
+ε
+,
+N
+,
+F
+\rho,\varepsilon,N,F
+in our sweeps
+(overconfident-error mass piles at the
+high
+-confidence end, so the
+extreme tail degrades last). On the measured fleet’s matched-marginals
+background
+δ
+∗
+​
+(
+0.1
+)
+≈
+0.83
+\delta^{*}(0.1)\approx 0.83
+(Fig.
+S1
+); the flip heatmap is in the supplementary (Fig. S1).
+H2 — correlation-aware transfer.
+The advantage of
+diversity_bayes
+over random grows with
+ρ
+\rho
+(0.34
+at
+ρ
+=
+0
+\rho{=}0
+to 3.47 risk units at
+ρ
+=
+0.8
+\rho{=}0.8
+;
+δ
+=
+0.5
+\delta{=}0.5
+,
+B
+/
+N
+=
+0.1
+B/N{=}0.1
+). The advantage is robust to the correlation
+model (a Beta log-odds shock reproduces the trend) and to the transfer weight
+(
+w
+∈
+{
+ρ
+,
+ρ
+2
+,
+ρ
+/
+2
+}
+w\in\{\rho,\rho^{2},\rho/2\}
+: 3.47/3.46/3.47),
+accumulates over rounds, and collapses without persistence (0.29
+at
+φ
+=
+0
+\varphi{=}0
+vs. 3.47 at
+φ
+=
+1
+\varphi{=}1
+)—full sweeps in the
+supplementary. It needs a not-too-noisy verifier
+or
+strong
+correlation; the
+ε
+\varepsilon
+crossover is quantified in
+§
+6
+(a).
+1
+1
+1
+Clustering pushes errors beyond any
+fixed budget:
+𝔼
+⁡
+[
+(
+n
+err
+−
+B
+)
++
+]
+\mathbb{E}[(n_{\mathrm{err}}-B)^{+}]
+rises 7.59
+→
+\to
+9.31 as
+ρ
+=
+0
+→
+0.8
+\rho{=}0{\to}0.8
+(
+N
+=
+100
+N{=}100
+,
+B
+=
+10
+B{=}10
+).
+H3 — vacuous oversight.
+With
+R
+none
+=
+17.5
+R_{\mathrm{none}}=17.5
+,
+10 of 44 cells are vacuous at
+τ
+=
+0.1
+\tau{=}0.1
+(heatmap: Fig. S2,
+supplementary): at
+B
+/
+N
+=
+0.02
+B/N{=}0.02
+, oversight in this model is rubber-stamping
+almost regardless of
+δ
+\delta
+. Correlation
+rescues
+high-
+δ
+\delta
+cells (a
+companion
+(
+δ
+,
+ρ
+)
+(\delta,\rho)
+sweep at
+B
+/
+N
+=
+0.05
+B/N{=}0.05
+leaves 6 vacuous):
+with useless confidence, transfer is the only signal.
+5
+Measuring the Premises (E2) and Replaying Policies (E3)
+Protocol.
+Six models—Qwen3 {0.6B, 4B, 8B} (one family),
+Mistral-7B-Instruct-v0.3, Phi-4-mini-instruct, and hosted
+gpt-4o-mini
+as a cross-provider robustness point—answer the same fixed 500-item
+manifests of GSM8K and HotpotQA (distractor) at temperature 0 under one
+locked single-completion prompt eliciting an answer and a 0–100 confidence.
+Errors are exact-match failures (GSM8K numeric; HotpotQA EM, F1 logged);
+two temperature-0.7 runs per open-weight model give same-checkpoint anchors
+(per-model values and parse failures
+≤
+3.2
+%
+\leq 3.2\%
+: Table S1,
+supplementary).
+Miscalibration is real and extreme (H4).
+All five open-weight
+models pile verbalized confidence at
+≈
+\approx
+1.0 regardless of correctness
+(ECE 0.43–0.94, supplementary); their confidence is near-constant
+(
+Var
+⁡
+(
+c
+)
+≤
+0.016
+\mathrm{Var}(c)\leq 0.016
+), so AUROC
+≈
+0.5
+\approx 0.5
+:
+real
+small/mid LLMs give operationally useless (near-constant) verbalized
+confidence under our locked elicitation protocol, so confidence-ranked
+auditing
+≈
+\approx
+random by construction
+.
+Because global AUROC is the wrong sufficient statistic for audit value—what
+matters is the error composition of the audited tail—we place models by
+δ
+prec
+\delta_{\mathrm{prec}}
+: the error precision of the lowest-confidence
+B
+/
+N
+B/N
+tail, inverted through the synthetic
+δ
+→
+precision
+\delta\to\mathrm{precision}
+map at
+matched
+e
+^
+\hat{e}
+. The six models span the spectrum (Table S1): the
+five open-weight
+models have error rates
+e
+^
+∈
+[
+0.43
+,
+0.94
+]
+\hat{e}\in[0.43,0.94]
+and AUROC
+0.50–0.52, with point estimates at or beyond the flip but
+CIs straddling
+δ
+∗
+\delta^{*}
+(inversion sensitivity at high
+e
+^
+\hat{e}
+,
+Fig.
+S1
+); the proprietary model has informative
+confidence (AUROC
+0.59/0.56, positive tail-precision lift) and is correctly
+placed below it (
+δ
+prec
+=
+0.68
+/
+0.75
+\delta_{\mathrm{prec}}=0.68/0.75
+vs.
+δ
+∗
+≈
+0.83
+\delta^{*}\approx 0.83
+; Fig.
+S1
+).
+Figure S1:
+Measured fleet on the matched-marginals background (GSM8K; fleet
+ρ
+0
+\rho_{0}
+, per-model
+e
+^
+\hat{e}
+);
+δ
+prec
+\delta_{\mathrm{prec}}
+: the
+allocation-faithful statistic (§
+5
+). Colour = model; marker =
+CI verdict vs.
+δ
+∗
+\delta^{*}
+(circle below, square straddling, triangle
+beyond). Point estimates put 4/5 open-weight models beyond the
+flip at
+B
+/
+N
+=
+0.1
+B/N{=}0.1
+; their CIs straddle
+δ
+∗
+\delta^{*}
+(long left tails =
+flatness of the
+δ
+→
+\delta\to
+precision map at low
+δ
+\delta
+, propagated by the
+inversion). gpt-4o-mini (black) sits clearly below the flip (CIs exclude
+δ
+∗
+\delta^{*}
+at
+B
+/
+N
+≥
+0.1
+B/N\geq 0.1
+). Replicates on HotpotQA (Fig. S3; closest
+call
+B
+/
+N
+=
+0.05
+B/N{=}0.05
+,
+δ
+prec
+\delta_{\mathrm{prec}}
+0.870 vs.
+δ
+∗
+=
+0.887
+\delta^{*}{=}0.887
+).
+Correlation: shared difficulty dominates lineage.
+We
+expected a priori low cross-family correlation; measured
+inter-family latent correlation is 0.33–0.85 (indicator
+units 0.14–0.63), overlapping intra-family, and
+gpt-4o-mini correlates at 0.27–0.88 with the open-weight
+five: the shared factor spans providers. A difficulty-controlled
+decomposition (partial correlation given leave-out item difficulty,
+item bootstrap) finds a lineage excess
+Δ
+​
+ρ
+=
+−
+0.009
+\Delta\rho=-0.009
+[-0.064, 0.047] (GSM8K) and 0.023 [-0.035,
+0.086] (HotpotQA)—both CIs include zero: given item difficulty,
+lineage adds no measurable correlation, while a fleet-wide residual remains;
+in item-response-theory terms
+[
+5
+]
+, shared difficulty
+explains co-failure better than ancestry. The two-level copula
+(§
+3
+) with measured
+ρ
+0
+=
+0.52
+/
+0.70
+\rho_{0}=0.52/0.70
+(CIs in Fig.
+S1
+) and
+ρ
+f
+≈
+ρ
+0
+\rho_{f}\approx\rho_{0}
+is the amended model.
+H2’s mechanism generalizes—transfer pays when persistent errors are
+correlated, fleet-wide; the lineage claim softens to “correlation is partially
+predictable from fleet composition.” Within Qwen3, correlation grades by
+size adjacency (4B
+↔
+\leftrightarrow
+8B latent 0.72/0.93 vs. 0.6B
+↔
+\leftrightarrow
+{4B,8B} 0.39–0.61): “family” is
+not binary.
+E3: replay on real traces.
+We replay the policies over a
+15-agent fleet (5 models
+×
+\times
+3 instances); each round is one benchmark
+item, so within-round correlation is as measured. Budgets are
+B
+∈
+{
+1
+,
+2
+,
+3
+}
+B\in\{1,2,3\}
+audits on
+N
+=
+15
+N{=}15
+(realized fractions 6.7/13.3/20%).
+The oracle uses perfect error knowledge (
+1
+−
+E
+1-E
+): an upper bound, not a
+deployable policy. The E1 ordering survives (replay figures: Figs. S4–S5,
+supplementary): oracle
+<
+<
+diversity-Bayes
+<
+<
+conf-ranked
+≈
+\approx
+random on both benchmarks
+(at
+B
+=
+2
+B{=}2
+, GSM8K: 10.58
+<
+<
+10.75
+<
+<
+10.85
+≈
+\approx
+10.89). All four
+pre-specified paired contrasts are significant on both benchmarks
+(Holm-adjusted
+p
+p
+: random
+−
+-
+div
+≤
+0.002
+\leq 0.002
+/
+≤
+0.002
+\leq 0.002
+,
+conf
+−
+-
+div
+≤
+0.002
+\leq 0.002
+/
+≤
+0.002
+\leq 0.002
+, at the 2000-sample
+bootstrap floor), with effect sizes 0.133 and
+0.095 risk units on GSM8K (modest, a floor effect at the
+fleet’s extreme
+e
+^
+\hat{e}
+) and larger 0.322 /
+0.312 on HotpotQA. The structure arbiter confirms the
+a-priori prediction: with
+Δ
+​
+ρ
+≈
+0
+\Delta\rho\approx 0
+, family
+≈
+\approx
+tier
+≈
+\approx
+pooled, capturing all the value.
+6
+Limitations
+(a)
+The transfer advantage requires a not-too-noisy verifier
+or
+strong correlation: at
+ρ
+=
+0.5
+\rho{=}0.5
+diversity-Bayes cedes to conf-ranked at
+ε
+=
+0.2
+\varepsilon{=}0.2
+, but resists at
+ρ
+=
+0.8
+\rho{=}0.8
+(crossover values:
+supplementary).
+(b)
+It requires persistent error profiles (collapses at
+φ
+=
+0
+\varphi{=}0
+), so
+fleets under frequent fine-tuning have
+φ
+<
+1
+\varphi<1
+and an attenuated
+advantage.
+(c)
+ρ
+^
+\hat{\rho}
+is measured on
+aligned
+items—an upper bound for
+fleets whose agents process different inputs—and is reported in latent
+units conditional on the Gaussian copula, extrapolated at high
+e
+^
+\hat{e}
+(so
+indicator-unit values are given alongside); the decomposition says which part
+(shared difficulty vs. lineage residual) transfers.
+(d)
+δ
+^
+\hat{\delta}
+comes from one locked elicitation protocol
+(single-completion confidence) and the direct-answer regime (no
+CoT); others—separate turn, logits, sampling variance—may recover
+variance, and with CoT error rates drop and confidence may change:
+a lower-capability operating point, not anomalous.
+(e)
+At very high
+δ
+\delta
+a flip is near-definitional, so
+the contribution is
+locating
+δ
+∗
+​
+(
+B
+/
+N
+)
+\delta^{*}(B/N)
+and its reversed
+direction; relatedly, “AUROC
+=
+0.5
+=0.5
+is the flip boundary” holds because
+measured confidence is near-
+constant
+(ranking
+=
+=
+jitter
+⇒
+\Rightarrow
+conf-ranked
+≡
+\equiv
+random), not because the synthetic flip
+sits at 0.5 (there it maps to AUROC
+≈
+0.34
+\approx 0.34
+).
+(f)
+E3 uses a small fleet (
+N
+=
+15
+N{=}15
+) and is preliminary.
+(g)
+gpt-4o-mini is a single proprietary robustness point, not a sample of
+hosted models, and lacks same-checkpoint anchors (hosted temperature-0 is
+not deterministic); parse failures are concentrated in one model,
+with a declared, non-differential imputation policy (rate and policy:
+supplementary).
+7
+Conclusion
+Trusting self-reported confidence has a failure mode: past
+δ
+∗
+​
+(
+B
+/
+N
+)
+\delta^{*}(B/N)
+—which rises as budgets shrink—confidence-ranked auditing is worse than
+random, where the five measured open-weight models’ point estimates sit.
+Correlation, driven by fleet-wide shared difficulty not lineage, is both a
+threat (clustering errors beyond any budget) and the only resource when
+confidence is useless; pooled transfer needs no lineage map. The vacuity
+criterion gives a quantitative, model-level proxy for “effective human
+oversight”: below it, no studied policy beats rubber-stamping.
+Future work
+: a multi-provider
+survey, the strategic case (AI Control), sequential within-round auditing,
+and richer elicitation.
+Disclosure of Interests.
+The authors have no competing interests to
+declare.
+References
+[1]
+J. V. Alves, D. Leitão, S. Jesus, M. O. P. Sampaio, J. Liébana, P. Saleiro, M. A. T. Figueiredo, and P. Bizarro
+(2024)
+Cost-sensitive learning to defer to multiple experts with workload constraints
+.
+Transactions on Machine Learning Research
+.
+External Links:
+Document
+Cited by:
+§2
+.
+[2]
+T. A. Butt, M. Iqbal, and R. Iqbal
+(2026)
+Governing what the EU AI Act excludes: accountability for autonomous AI agents in smart city critical infrastructure
+.
+arXiv preprint arXiv:2605.01091
+.
+External Links:
+Document
+Cited by:
+§2
+.
+[3]
+X. Chen, Q. Lin, and D. Zhou
+(2013)
+Optimistic knowledge gradient policy for optimal budget allocation in crowdsourcing
+.
+In
+Proceedings of the 30th International Conference on Machine Learning
+,
+S. Dasgupta and D. McAllester (Eds.)
+,
+Proceedings of Machine Learning Research
+, Vol.
+28
+,
+Atlanta, Georgia, USA
+,
+pp. 64–72
+.
+External Links:
+Link
+Cited by:
+§2
+,
+§3
+.
+[4]
+H. F. Dodge and H. G. Romig
+(1959)
+Sampling inspection tables: single and double sampling
+.
+2nd edition
+,
+Wiley
+.
+Cited by:
+§2
+,
+§3
+.
+[5]
+S. E. Embretson and S. P. Reise
+(2000)
+Item response theory for psychologists
+.
+Lawrence Erlbaum Associates
+.
+Cited by:
+§5
+.
+[6]
+European Parliament and Council
+(2024)
+Regulation (EU) 2024/1689 (AI Act), article 14: human oversight
+.
+Cited by:
+§1
+,
+§2
+.
+[7]
+B. Green
+(2022)
+The flaws of policies requiring human oversight of government algorithms
+.
+Computer Law & Security Review
+45
+,
+pp. 105681
+.
+External Links:
+Document
+Cited by:
+§1
+,
+§2
+.
+[8]
+R. Greenblatt, B. Shlegeris, K. Sachan, and F. Roger
+(2024)
+AI control: improving safety despite intentional subversion
+.
+In
+Proc. 41st International Conference on Machine Learning (ICML)
+,
+PMLR
+, Vol.
+235
+.
+External Links:
+Document
+Cited by:
+§1
+,
+§2
+.
+[9]
+S. Gupta, S. Chaudhari, G. Joshi, and O. Yağan
+(2021)
+Multi-armed bandits with correlated arms
+.
+IEEE Transactions on Information Theory
+67
+(
+10
+),
+pp. 6711–6732
+.
+External Links:
+Document
+Cited by:
+§2
+,
+§3
+.
+[10]
+S. Gupta, G. Joshi, and O. Yağan
+(2020)
+Correlated multi-armed bandits with a latent random source
+.
+In
+Proc. IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)
+,
+pp. 3572–3576
+.
+External Links:
+Document
+Cited by:
+§2
+.
+[11]
+G. Hacohen, A. Dekel, and D. Weinshall
+(2022)
+Active learning on a budget: opposite strategies suit high and low budgets
+.
+In
+Proc. 39th International Conference on Machine Learning (ICML)
+,
+PMLR
+, Vol.
+162
+,
+pp. 8175–8195
+.
+External Links:
+Document
+Cited by:
+§2
+.
+[12]
+International Organization for Standardization
+(2005)
+ISO 2859-3: sampling procedures for inspection by attributes — part 3: skip-lot sampling procedures
+.
+Cited by:
+§2
+.
+[13]
+S. Kadavath, T. Conerly, A. Askell,
+et al.
+(2022)
+Language models (mostly) know what they know
+.
+arXiv preprint arXiv:2207.05221
+.
+External Links:
+Document
+Cited by:
+§1
+,
+§2
+.
+[14]
+S. Li, J. M. Phillips, X. Yu, R. M. Kirby, and S. Zhe
+(2022)
+Batch multi-fidelity active learning with budget constraints
+.
+In
+Advances in Neural Information Processing Systems 35 (NeurIPS)
+,
+External Links:
+Document
+Cited by:
+§2
+.
+[15]
+S. Lin, J. Hilton, and O. Evans
+(2022)
+Teaching models to express their uncertainty in words
+.
+External Links:
+2205.14334
+,
+Link
+,
+Document
+Cited by:
+§1
+,
+§2
+.
+[16]
+A. Mao, C. Mohri, M. Mohri, and Y. Zhong
+(2023)
+Two-stage learning to defer with multiple experts
+.
+In
+Proceedings of the 37th International Conference on Neural Information Processing Systems
+,
+NIPS ’23
+,
+Red Hook, NY, USA
+.
+External Links:
+Document
+Cited by:
+§2
+.
+[17]
+A. Mao, M. Mohri, and Y. Zhong
+(2023)
+Principled approaches for learning to defer with multiple experts
+.
+arXiv preprint arXiv:2310.14774
+.
+External Links:
+Document
+Cited by:
+§2
+.
+[18]
+H. Mozannar and D. Sontag
+(2020)
+Consistent estimators for learning to defer to an expert
+.
+In
+Proc. 37th International Conference on Machine Learning (ICML)
+,
+PMLR
+, Vol.
+119
+,
+pp. 7076–7087
+.
+External Links:
+Document
+Cited by:
+§2
+.
+[19]
+F. Palomba, A. Pugnana, J. M. Alvarez, and S. Ruggieri
+(2025)
+A causal framework for evaluating deferring systems
+.
+In
+Proc. 28th International Conference on Artificial Intelligence and Statistics (AISTATS)
+,
+PMLR
+, Vol.
+258
+.
+External Links:
+Document
+Cited by:
+§2
+.
+[20]
+A. Pugnana and S. Ruggieri
+(2023)
+A model-agnostic heuristics for selective classification
+.
+In
+Proc. 37th AAAI Conference on Artificial Intelligence
+,
+Vol.
+37
+,
+pp. 9461–9469
+.
+External Links:
+Document
+Cited by:
+§2
+.
+[21]
+K. Tian, E. Mitchell, A. Zhou, A. Sharma, R. Rafailov, H. Yao, C. Finn, and C. D. Manning
+(2023)
+Just ask for calibration: strategies for eliciting calibrated confidence scores from language models fine-tuned with human feedback
+.
+In
+Proc. Conference on Empirical Methods in Natural Language Processing (EMNLP)
+,
+pp. 5433–5442
+.
+External Links:
+Document
+Cited by:
+§1
+,
+§2
+.
+[22]
+R. Verma, D. Barrejón, and E. Nalisnick
+(2023)
+Learning to defer to multiple experts: consistent surrogate losses, confidence calibration, and conformal ensembles
+.
+In
+Proc. 26th International Conference on Artificial Intelligence and Statistics (AISTATS)
+,
+PMLR
+, Vol.
+206
+,
+pp. 11415–11434
+.
+External Links:
+Document
+Cited by:
+§2
+.
+[23]
+M. L. Weitzman
+(1979)
+Optimal search for the best alternative
+.
+Econometrica
+47
+(
+3
+),
+pp. 641–654
+.
+External Links:
+Document
+Cited by:
+§2
+.
+[24]
+M. Xiong, Z. Hu, X. Lu, Y. Li, J. Fu, J. He, and B. Hooi
+(2024)
+Can LLMs express their uncertainty? an empirical evaluation of confidence elicitation in LLMs
+.
+In
+Proc. 12th International Conference on Learning Representations (ICLR)
+,
+External Links:
+Document
+Cited by:
+§1
+,
+§2
+.
+[25]
+W. Xuan, Q. Zeng, H. Qi, Y. Xiao, J. Wang, and N. Yokoya
+(2026)
+The confidence dichotomy: analyzing and mitigating miscalibration in tool-use agents
+.
+arXiv preprint arXiv:2601.07264
+.
+External Links:
+Document
+Cited by:
+§2
+.
+[26]
+J. Zhang, C. Xiong, and C. Wu
+(2026)
+Agentic confidence calibration
+.
+arXiv preprint arXiv:2601.15778
+.
+External Links:
+Document
+Cited by:
+§2
+.
+Appendix
+This appendix collects illustrative material for the main paper.
+Every load-bearing number is reported in the main text; the figures and
+tables here only illustrate. Figures and tables are numbered S1, S2,
+…; references to the main paper are given by description.
+8
+Synthetic phase diagrams (E1)
+Figure S2:
+H1 flip (synthetic;
+N
+=
+100
+N{=}100
+,
+F
+=
+4
+F{=}4
+; theory background,
+e
+i
+∼
+U
+⁡
+(
+0.05
+,
+0.30
+)
+e_{i}\sim U(0.05,0.30)
+):
+R
+random
+−
+R
+conf
+R_{\mathrm{random}}-R_{\mathrm{conf}}
+over
+(
+δ
+,
+B
+/
+N
+)
+(\delta,B/N)
+; the black curve is the flip threshold
+δ
+∗
+​
+(
+B
+/
+N
+)
+\delta^{*}(B/N)
+,
+monotone in
+B
+/
+N
+B/N
+. The located values, the reversed direction, and
+the matched-fleet placement are stated in full in the main paper (§4).
+Figure S3:
+H3 vacuity (synthetic; same background as Fig.
+S2
+): best
+risk reduction over the
+deployable
+policies considered,
+(
+R
+none
+−
+min
+π
+⁡
+R
+π
+)
+/
+R
+none
+(R_{\mathrm{none}}-\min_{\pi}R_{\pi})/R_{\mathrm{none}}
+; hatched cells are
+vacuous (
+<
+τ
+=
+0.1
+<\tau{=}0.1
+). 10 of 44 cells are vacuous; at
+B
+/
+N
+=
+0.02
+B/N{=}0.02
+mandated oversight is rubber-stamping almost regardless of
+δ
+\delta
+(main paper, §4, H3).
+9
+Per-model measurements (E2)
+Table S1:
+Per-model measurements: error rate
+e
+^
+\hat{e}
+, AUROC of confidence
+for correctness, precision-based miscalibration
+δ
+prec
+\delta_{\mathrm{prec}}
+at
+B
+/
+N
+=
+0.1
+B/N{=}0.1
+, and expected calibration error (ECE). 500 items per benchmark,
+temperature 0, locked single-completion elicitation.
+GSM8K
+HotpotQA
+Model
+e
+^
+\hat{e}
+AUROC
+δ
+prec
+\delta_{\mathrm{prec}}
+ECE
+e
+^
+\hat{e}
+AUROC
+δ
+prec
+\delta_{\mathrm{prec}}
+ECE
+Qwen3-0.6B
+0.94
+0.50
+0.84
+0.94
+0.77
+0.50
+0.83
+0.76
+Qwen3-4B
+0.76
+0.50
+0.88
+0.76
+0.46
+0.51
+0.86
+0.46
+Qwen3-8B
+0.73
+0.50
+0.86
+0.73
+0.43
+0.50
+0.81
+0.43
+Mistral-7B-Instr.
+0.92
+0.51
+0.81
+0.92
+0.52
+0.52
+0.78
+0.51
+Phi-4-mini
+0.79
+0.51
+0.87
+0.78
+0.60
+0.50
+0.86
+0.59
+gpt-4o-mini
+0.64
+0.59
+0.68
+0.63
+0.40
+0.56
+0.75
+0.38
+10
+Measured fleet on HotpotQA
+Figure S4:
+HotpotQA counterpart of the GSM8K money diagram (main paper,
+Fig. 1; same axes, markers, and legend). 2/5 open-weight models
+are beyond the flip at
+B
+/
+N
+=
+0.1
+B/N{=}0.1
+; gpt-4o-mini sits below it, with its
+closest call at
+B
+/
+N
+=
+0.05
+B/N{=}0.05
+(
+δ
+prec
+\delta_{\mathrm{prec}}
+0.870
+vs.
+δ
+∗
+=
+0.887
+\delta^{*}{=}0.887
+).
+11
+E3 replay on real traces
+The E3 replay (main paper, §5) carries all its numbers inline—the
+ordering, the four Holm-adjusted contrasts, and the effect sizes; these two
+panels illustrate it on both benchmarks.
+Figure S5:
+E3 replay on GSM8K traces (15 agents,
+ε
+=
+0.05
+\varepsilon{=}0.05
+):
+residual risk vs. budget; stars mark the pre-specified random
+−
+-
+diversity
+contrast; oracle = perfect error knowledge (reference); diversity-Bayes under
+family (dashed) / tier (dotted) / pooled coincides (
+Δ
+​
+ρ
+≈
+0
+\Delta\rho\approx 0
+).
+Figure S6:
+HotpotQA counterpart of Fig.
+S5
+(same axes and
+policies). The ordering oracle
+<
+<
+diversity-Bayes
+<
+<
+conf-ranked
+≈
+\approx
+random holds, and family/tier/pooled groupings coincide. The contrast effect
+sizes (0.322 / 0.312 risk units) are
+larger than on GSM8K, as reported in the main text (§5).
+12
+H2 in the synthetic model; robustness to the copula choice
+E1 grid cells with
+N
+=
+20
+N{=}20
+,
+B
+/
+N
+=
+0.02
+B/N{=}0.02
+realize an integer budget
+B
+=
+0
+B{=}0
+(all policies coincide); they are excluded from every figure and
+number, and the exclusion is asserted in the figure code.
+The H2 advantage accumulates over rounds (2.73 at
+T
+=
+10
+T{=}10
+,
+3.47 at
+T
+=
+50
+T{=}50
+, 3.72 at
+T
+=
+200
+T{=}200
+;
+ρ
+=
+0.8
+\rho{=}0.8
+)
+and depends critically on persistence: 0.29 at
+φ
+=
+0
+\varphi{=}0
+(per-round shocks) vs. 3.47 at
+φ
+=
+1
+\varphi{=}1
+—the transfer
+mechanism is learning persistent family error profiles from audits. (The
+persistence collapse is also reported inline in the main paper, §4.)
+Figure S7:
+H2 (synthetic, amended model): residual risk vs. latent
+ρ
+\rho
+at
+δ
+=
+0.5
+\delta{=}0.5
+,
+B
+/
+N
+=
+0.1
+B/N{=}0.1
+,
+ε
+=
+0.05
+\varepsilon{=}0.05
+. diversity-Bayes pulls
+away from random as
+ρ
+\rho
+grows; conf-ranked and the oracle drift slightly
+upward because clustered errors exceed the fixed budget more often (main
+paper, §4).
+Figure S8:
+Sensitivity: a marginal-preserving Beta log-odds family-shock error
+model reproduces the H2 trend (advantage up to 2.94 at the
+strongest shock) and the H1 thresholds, so neither finding is an artifact of
+the Gaussian copula. Transfer-weight choice
+w
+∈
+{
+ρ
+,
+ρ
+2
+,
+ρ
+/
+2
+}
+w\in\{\rho,\rho^{2},\rho/2\}
+(3.47/3.46/3.47 at
+ρ
+=
+0.8
+\rho{=}0.8
+) changes convergence
+speed, not conclusions.
+13
+Reliability diagrams
+Figure S9:
+Reliability diagrams for the six models. Open-weight confidence
+piles at
+≈
+\approx
+1.0 with accuracy far below the diagonal (ECE
+0.43–0.94); gpt-4o-mini (black) is the only model whose confidence
+variation is error-correlated.
+14
+Confidence parse failures and imputation
+Confidence parse failures (no numeric confidence in the completion) are at
+most 3.2% per trace and concentrate in Qwen3-0.6B; they are zero
+for four of the six models. Two consumers handle them differently, by
+design: analysis statistics (AUROC,
+Var
+⁡
+(
+c
+)
+\mathrm{Var}(c)
+,
+δ
+prec
+\delta_{\mathrm{prec}}
+)
+drop
+unparsed records, while the E3 replay
+imputes
+maximum confidence (1.0), so conf-ranked audits those outputs
+last. The asymmetry is declared, affects 0.6% of replay
+cells, and is non-differential across the conclusions: the AUROC
+≈
+0.5
+\approx 0.5
+finding is shared by four models with zero parse failures.
+15
+Limitation support values
+Quantifying values for the boundary statements in the main paper’s
+Limitations (§6); each limitation states its boundary in full, with the
+supporting numbers here.
+(a)
+Verifier-noise crossover at
+ε
+=
+0.2
+\varepsilon{=}0.2
+: at
+ρ
+=
+0.5
+\rho{=}0.5
+diversity-Bayes 14.27 vs. conf-ranked 14.04 (cedes);
+at
+ρ
+=
+0.8
+\rho{=}0.8
+, 13.56 vs. 14.26 (resists).
+(g)
+Parse-failure rate
+≤
+3.2
+%
+\leq 3.2\%
+, concentrated in
+Qwen3-0.6B (details and imputation policy in §
+14
+).
+Experimental support, please
+view the build logs
+for errors. Generated by
+L
+A
+T
+E
+xml
+.
+Instructions for reporting errors
+We are continuing to improve HTML versions of papers, and your feedback helps enhance accessibility and mobile
+      support. To report errors in the HTML that will help us improve conversion and rendering, choose any of the
+      methods listed below:
+Click the "Report Issue"
+(
+)
+button, located in the page header.
+Tip:
+You can select the relevant text first, to include it in your report.
+Our team has already identified
+the following issues
+. We appreciate your time reviewing and reporting rendering errors we
+      may not have found yet. Your efforts will help us improve the HTML versions for all readers, because disability
+      should not be a barrier to accessing research. Thank you for your continued support in championing open access for
+      all.
+Have a free development cycle? Help support accessibility at arXiv! Our collaborators at LaTeXML maintain a
+list of packages that need conversion
+, and welcome
+developer contributions
+.
+We gratefully acknowledge support from
+        our
+major funders
+,
+member institutions
+,
+,
+        and all contributors.
+About
+·
+Help
+·
+Contact
+·
+Subscribe
+·
+Copyright
+·
+Privacy
+·
+Accessibility
+·
+Operational Status
+(opens in new tab)
+Major funding support from

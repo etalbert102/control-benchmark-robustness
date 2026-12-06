@@ -1,0 +1,10 @@
+{
+  "seed": 20261206,
+  "audit_budget": 0.005,
+  "bootstrap_replicates": 400,
+  "cost_ratio_max": 16,
+  "cost_grid_points": 81,
+  "q_grid_points": 41,
+  "delta_grid_points": 81,
+  "claim_scope": "finite-corpus fixed-trace conditional sensitivity; no measured human parameters"
+}

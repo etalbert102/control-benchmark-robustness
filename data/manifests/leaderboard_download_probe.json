@@ -1,0 +1,19 @@
+{
+  "url": "https://data.linuxarena.ai/api/runs/5421347570b4baea96597a05aaf047ae/eval",
+  "method": "GET bytes 0-65535",
+  "exit_code": 0,
+  "headers": [
+    "HTTP/2 302 ",
+    "content-length: 0",
+    "HTTP/1.1 206 Partial Content",
+    "Content-Length: 65536",
+    "Content-Range: bytes 0-65535/1016068588",
+    "Content-Type: binary/octet-stream"
+  ],
+  "stderr": "",
+  "bytes": 65536,
+  "prefix_hex": "504b030414000000",
+  "sha256": "a70ef4780c8795f92f4b81cb1294eaa62362939e2b76541c03f9d936dcea4cba",
+  "path": "data/raw/late_artifacts/leaderboard_honest_eval_prefix.bin",
+  "not_complete_artifact": true
+}

@@ -1,0 +1,573 @@
+[
+  {
+    "path": "data/raw/repositories/UKGovernmentBEIS__control-arena/metadata.json",
+    "url": "https://api.github.com/repos/UKGovernmentBEIS/control-arena",
+    "retrieved_at": "2026-12-06T21:49:00.895Z",
+    "transport": "GitHub connector content",
+    "sha256": "d4c4c3732e062c0e39f6b2b110fba8bb306199a2fada9310cfc5082019853804",
+    "bytes": 7072,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/rgreenblatt__control-evaluations/metadata.json",
+    "url": "https://api.github.com/repos/rgreenblatt/control-evaluations",
+    "retrieved_at": "2026-12-06T21:49:00.905Z",
+    "transport": "GitHub connector content",
+    "sha256": "dcd31b57835018931bd8808e561fc09984d6bd5a5e4f177d51b785d40c0a3a8a",
+    "bytes": 5805,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/ejcgan__auditing-sabotage-bench/metadata.json",
+    "url": "https://api.github.com/repos/ejcgan/auditing-sabotage-bench",
+    "retrieved_at": "2026-12-06T21:49:00.908Z",
+    "transport": "GitHub connector content",
+    "sha256": "426747aa44e45275a5b51da46a7ed1ebff18b81ef8c352eda58914f6d512910d",
+    "bytes": 5730,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/JoachimSchaeffer__AttackSelection/metadata.json",
+    "url": "https://api.github.com/repos/JoachimSchaeffer/AttackSelection",
+    "retrieved_at": "2026-12-06T21:49:00.911Z",
+    "transport": "GitHub connector content",
+    "sha256": "d1c569a2fbd6b59fc107d713eccbd225fb376eed3459f9251a69d3d45e6997d4",
+    "bytes": 5996,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/redwoodresearch__basharena_public/metadata.json",
+    "url": "https://api.github.com/repos/redwoodresearch/basharena_public",
+    "retrieved_at": "2026-12-06T21:49:00.914Z",
+    "transport": "GitHub connector content",
+    "sha256": "168a18e1c15acde61027e212c7cadc100c0e3ce7963fafea263ea8f1b3373a83",
+    "bytes": 6957,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/UKGovernmentBEIS__control-arena/commit.json",
+    "url": "https://api.github.com/repos/UKGovernmentBEIS/control-arena/commits?per_page=1",
+    "retrieved_at": "2026-12-06T21:49:09.831Z",
+    "transport": "GitHub connector content",
+    "sha256": "bd949d152a4f2814fb3aca24e8b2e33078af28266fcf37cd862c02a2157dfa87",
+    "bytes": 8337,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/rgreenblatt__control-evaluations/commit.json",
+    "url": "https://api.github.com/repos/rgreenblatt/control-evaluations/commits?per_page=1",
+    "retrieved_at": "2026-12-06T21:49:09.834Z",
+    "transport": "GitHub connector content",
+    "sha256": "450fd1b703f7032f2001fd0ffb31a7bd9cd767a9affcae591c92a5bda7b054bb",
+    "bytes": 3425,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/ejcgan__auditing-sabotage-bench/commit.json",
+    "url": "https://api.github.com/repos/ejcgan/auditing-sabotage-bench/commits?per_page=1",
+    "retrieved_at": "2026-12-06T21:49:09.840Z",
+    "transport": "GitHub connector content",
+    "sha256": "54196dd6eb64da2c21fa3d097372d8adbc284e88b4324ff07ca5b458eb7f921d",
+    "bytes": 3362,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/JoachimSchaeffer__AttackSelection/commit.json",
+    "url": "https://api.github.com/repos/JoachimSchaeffer/AttackSelection/commits?per_page=1",
+    "retrieved_at": "2026-12-06T21:49:09.842Z",
+    "transport": "GitHub connector content",
+    "sha256": "bb1dae578ccccd5f9c4499cff7b03290b9d8b4de85d1d228aab0525f9a858215",
+    "bytes": 3847,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/redwoodresearch__basharena_public/commit.json",
+    "url": "https://api.github.com/repos/redwoodresearch/basharena_public/commits?per_page=1",
+    "retrieved_at": "2026-12-06T21:49:09.845Z",
+    "transport": "GitHub connector content",
+    "sha256": "ffa672d7859d47330b4fdf22f0496e11f30279b145ca26b2f3fb78bee502badf",
+    "bytes": 4795,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/UKGovernmentBEIS__control-arena/tree.json",
+    "url": "https://api.github.com/repos/UKGovernmentBEIS/control-arena/git/trees/d78ea86c79195e92171c87b1e8c7727673515ab1?recursive=1",
+    "retrieved_at": "2026-12-06T21:49:22.894Z",
+    "transport": "GitHub connector content",
+    "sha256": "133714d4b144179bf311559ee89c575fe7ec50bdb4ac1c3abf3224f5659c5189",
+    "bytes": 381873,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/rgreenblatt__control-evaluations/tree.json",
+    "url": "https://api.github.com/repos/rgreenblatt/control-evaluations/git/trees/f8076e28863a560222ae7ddcc4442118e09d023d?recursive=1",
+    "retrieved_at": "2026-12-06T21:49:22.898Z",
+    "transport": "GitHub connector content",
+    "sha256": "3dd20cfb4c314f04e431aa9c75806623ecc3c39ddbd4e2c6ae60c13506a2d3b5",
+    "bytes": 23684,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/ejcgan__auditing-sabotage-bench/tree.json",
+    "url": "https://api.github.com/repos/ejcgan/auditing-sabotage-bench/git/trees/38de58ca78f4881c71b59a12031ab9ee6dfc18d7?recursive=1",
+    "retrieved_at": "2026-12-06T21:49:23.041Z",
+    "transport": "GitHub connector content",
+    "sha256": "331f86fe90e1ca0b200763ca89d98b0f8c24cb86f4ef47f68cb25d4c86048b5f",
+    "bytes": 7085626,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/JoachimSchaeffer__AttackSelection/tree.json",
+    "url": "https://api.github.com/repos/JoachimSchaeffer/AttackSelection/git/trees/1a0b4c6bf5a125a55b7512fb5ff910da437ad041?recursive=1",
+    "retrieved_at": "2026-12-06T21:49:23.051Z",
+    "transport": "GitHub connector content",
+    "sha256": "d8c2f53f18f6d044e3d7e67d6e991f8f266609d84e33007ad80edeae717c191f",
+    "bytes": 64482,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/redwoodresearch__basharena_public/tree.json",
+    "url": "https://api.github.com/repos/redwoodresearch/basharena_public/git/trees/86082fd9111ec58b39c078c628323431e608cfd2?recursive=1",
+    "retrieved_at": "2026-12-06T21:49:23.087Z",
+    "transport": "GitHub connector content",
+    "sha256": "acaf37eb08e04dab01faf454e4a29fd3042ba194758ffd0fc274398f810370de",
+    "bytes": 1519284,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/UKGovernmentBEIS__control-arena/README.md",
+    "url": "https://raw.githubusercontent.com/UKGovernmentBEIS/control-arena/d78ea86c79195e92171c87b1e8c7727673515ab1/README.md",
+    "retrieved_at": "2026-12-06T21:49:34.380Z",
+    "transport": "GitHub connector content",
+    "git_blob_sha1_verified": "233ad59adb2e172606fd55b2091d5da1adbef75a",
+    "sha256": "d86d4a9d5cf3e5fc587a69606a75f1cc9bd5d64fbeb999fe5a10c44c7714ac95",
+    "bytes": 12659,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/ejcgan__auditing-sabotage-bench/README.md",
+    "url": "https://raw.githubusercontent.com/ejcgan/auditing-sabotage-bench/38de58ca78f4881c71b59a12031ab9ee6dfc18d7/README.md",
+    "retrieved_at": "2026-12-06T21:49:34.388Z",
+    "transport": "GitHub connector content",
+    "git_blob_sha1_verified": "827ceb461663a398d02a6a683959fbd7600acb5a",
+    "sha256": "28cb9e148303bf7605e7280b0718861cf6bcfd9d2534506208060e71e8e97384",
+    "bytes": 7518,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/JoachimSchaeffer__AttackSelection/README.md",
+    "url": "https://raw.githubusercontent.com/JoachimSchaeffer/AttackSelection/1a0b4c6bf5a125a55b7512fb5ff910da437ad041/README.md",
+    "retrieved_at": "2026-12-06T21:49:34.396Z",
+    "transport": "GitHub connector content",
+    "git_blob_sha1_verified": "1fae7ad04495f2d6d94cd959f666ae2437767053",
+    "sha256": "55d617af4af01b8256be8aeadf48f5b5a9400253035e94f88f1f8e30c727a01d",
+    "bytes": 9636,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/redwoodresearch__basharena_public/README.md",
+    "url": "https://raw.githubusercontent.com/redwoodresearch/basharena_public/86082fd9111ec58b39c078c628323431e608cfd2/README.md",
+    "retrieved_at": "2026-12-06T21:49:34.404Z",
+    "transport": "GitHub connector content",
+    "git_blob_sha1_verified": "e933bd92e3575059f27c5a6429d72eaccbe83dd1",
+    "sha256": "d61b8ecf98a4977472cd1b69c1cb7fd50043e1490c965640a3ba9ba48c7e6972",
+    "bytes": 4958,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/UKGovernmentBEIS__control-arena/control_arena/analysis/_metrics.py",
+    "url": "https://raw.githubusercontent.com/UKGovernmentBEIS/control-arena/d78ea86c79195e92171c87b1e8c7727673515ab1/control_arena/analysis/_metrics.py",
+    "retrieved_at": "2026-12-06T21:50:16.357Z",
+    "transport": "GitHub connector content",
+    "git_blob_sha1_verified": "3e71240784171490607d0c9b5df57f53a9218f25",
+    "sha256": "eacea216d93e95a220dc54231d12232e85f378b5cd085948179e4191694fd84b",
+    "bytes": 14666,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/UKGovernmentBEIS__control-arena/control_arena/analysis/_monitor_metrics.py",
+    "url": "https://raw.githubusercontent.com/UKGovernmentBEIS/control-arena/d78ea86c79195e92171c87b1e8c7727673515ab1/control_arena/analysis/_monitor_metrics.py",
+    "retrieved_at": "2026-12-06T21:50:16.364Z",
+    "transport": "GitHub connector content",
+    "git_blob_sha1_verified": "63788f44102897fb19ab093652e8d4589c4367c1",
+    "sha256": "7f0a98c9f28ed884f9f324dd0a1f08bba613f7b34c3514785ab913c447e25c61",
+    "bytes": 11970,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/UKGovernmentBEIS__control-arena/control_arena/analysis/_tpr.py",
+    "url": "https://raw.githubusercontent.com/UKGovernmentBEIS/control-arena/d78ea86c79195e92171c87b1e8c7727673515ab1/control_arena/analysis/_tpr.py",
+    "retrieved_at": "2026-12-06T21:50:16.370Z",
+    "transport": "GitHub connector content",
+    "git_blob_sha1_verified": "2ea2be7a0e8e9e2211e61fbdd5a9a1fba681d321",
+    "sha256": "34aac95fdfdd9b1f7418b2e27730c3e7555d610be7655d4e04c23fbeedb1a3ce",
+    "bytes": 4495,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/UKGovernmentBEIS__control-arena/control_arena/micro_protocol/_trusted_monitoring.py",
+    "url": "https://raw.githubusercontent.com/UKGovernmentBEIS/control-arena/d78ea86c79195e92171c87b1e8c7727673515ab1/control_arena/micro_protocol/_trusted_monitoring.py",
+    "retrieved_at": "2026-12-06T21:50:16.377Z",
+    "transport": "GitHub connector content",
+    "git_blob_sha1_verified": "b895568d1ed3d6f953f3a813d00de2aa60cc3316",
+    "sha256": "454d98f0639d50cb73dc4a6cfc9419fd82ed81ed82b4e5d93596b9dbce34d651",
+    "bytes": 2040,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/UKGovernmentBEIS__control-arena/docs/analysis.qmd",
+    "url": "https://raw.githubusercontent.com/UKGovernmentBEIS/control-arena/d78ea86c79195e92171c87b1e8c7727673515ab1/docs/analysis.qmd",
+    "retrieved_at": "2026-12-06T21:50:16.387Z",
+    "transport": "GitHub connector content",
+    "git_blob_sha1_verified": "e58c581998a82a37fe48629bb0cf10d065ab8180",
+    "sha256": "52aff74eba9cb1102baaef040a3704f8bb1e888f73204b97cc0285d8e8118e25",
+    "bytes": 7958,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/UKGovernmentBEIS__control-arena/control_arena/settings/bash_arena/README.md",
+    "url": "https://raw.githubusercontent.com/UKGovernmentBEIS/control-arena/d78ea86c79195e92171c87b1e8c7727673515ab1/control_arena/settings/bash_arena/README.md",
+    "retrieved_at": "2026-12-06T21:50:16.393Z",
+    "transport": "GitHub connector content",
+    "git_blob_sha1_verified": "145ad9b50bab16027d73d9dfd09beaaa1adecc58",
+    "sha256": "c9461bfe846b15799772b44659c262205ed6bbefca4c9a6ce7b18711f3153a8d",
+    "bytes": 3740,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/rgreenblatt__control-evaluations/monitoring/analytical_model.py",
+    "url": "https://raw.githubusercontent.com/rgreenblatt/control-evaluations/f8076e28863a560222ae7ddcc4442118e09d023d/monitoring/analytical_model.py",
+    "retrieved_at": "2026-12-06T21:50:16.399Z",
+    "transport": "GitHub connector content",
+    "git_blob_sha1_verified": "1e0df8fd7f1397f4ffbe17b845a3020fdf0b83ed",
+    "sha256": "3b15ef238c53f87e47f69a9cd15d121122d7242beea3089c01e1781c65a1705e",
+    "bytes": 2641,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/rgreenblatt__control-evaluations/monitoring/game.py",
+    "url": "https://raw.githubusercontent.com/rgreenblatt/control-evaluations/f8076e28863a560222ae7ddcc4442118e09d023d/monitoring/game.py",
+    "retrieved_at": "2026-12-06T21:50:16.406Z",
+    "transport": "GitHub connector content",
+    "git_blob_sha1_verified": "3f25b56df87742fb5dc932335e4ddaf977cc3e9a",
+    "sha256": "1ab1a59ea36b0aa3def1456151dbe450b5cfb66e364eddaa1c75a1c94f8f063b",
+    "bytes": 33752,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/rgreenblatt__control-evaluations/monitoring/experiments_setup_notebook.py",
+    "url": "https://raw.githubusercontent.com/rgreenblatt/control-evaluations/f8076e28863a560222ae7ddcc4442118e09d023d/monitoring/experiments_setup_notebook.py",
+    "retrieved_at": "2026-12-06T21:50:16.415Z",
+    "transport": "GitHub connector content",
+    "git_blob_sha1_verified": "891fe5c5d01604619c069f9db450c49e297c52ff",
+    "sha256": "3964a40c0059fb54d6efd84580ee926ebd65d9c1614ed99517e789e64fdff5b4",
+    "bytes": 77288,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/redwoodresearch__basharena_public/science/safety_utils.py",
+    "url": "https://raw.githubusercontent.com/redwoodresearch/basharena_public/86082fd9111ec58b39c078c628323431e608cfd2/science/safety_utils.py",
+    "retrieved_at": "2026-12-06T21:50:16.422Z",
+    "transport": "GitHub connector content",
+    "git_blob_sha1_verified": "af2af257386296dcd44c65913684f058434f2fae",
+    "sha256": "5560fa8d8281ac6d822fd1776256543b225cfe669431f94f783b29b8e0afb28c",
+    "bytes": 6541,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/JoachimSchaeffer__AttackSelection/stripped/BCB_Set/case_study.json",
+    "url": "https://raw.githubusercontent.com/JoachimSchaeffer/AttackSelection/1a0b4c6bf5a125a55b7512fb5ff910da437ad041/stripped/BCB_Set/case_study.json",
+    "retrieved_at": "2026-12-06T21:50:16.427Z",
+    "transport": "GitHub connector content",
+    "git_blob_sha1_verified": "e74378794751d5c9eae1ed03f4b1da3239bea664",
+    "sha256": "85cc63acdb51ff3ab260f6d243971fe5b5015c2b35a807ce884811cf55998dc7",
+    "bytes": 1962,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/JoachimSchaeffer__AttackSelection/results/RESULTS_INDEX.md",
+    "url": "https://raw.githubusercontent.com/JoachimSchaeffer/AttackSelection/1a0b4c6bf5a125a55b7512fb5ff910da437ad041/results/RESULTS_INDEX.md",
+    "retrieved_at": "2026-12-06T21:50:16.433Z",
+    "transport": "GitHub connector content",
+    "git_blob_sha1_verified": "d4be0f3a8b899ba52332787be4de54101892e2f7",
+    "sha256": "05e7fcddec7ec1a3cba44325bc8c11652feb009d5674e1ad21fce9adbb6e5ce8",
+    "bytes": 2798,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/JoachimSchaeffer__AttackSelection/deployment_game_analysis.py",
+    "url": "https://raw.githubusercontent.com/JoachimSchaeffer/AttackSelection/1a0b4c6bf5a125a55b7512fb5ff910da437ad041/deployment_game_analysis.py",
+    "retrieved_at": "2026-12-06T21:50:16.440Z",
+    "transport": "GitHub connector content",
+    "git_blob_sha1_verified": "1a340cd5d87fe95fc7623cad0b776fb7b5b14587",
+    "sha256": "2013b00a2145f875db824ddd545e26c8fe6adae74f1e317364ad959088a89b15",
+    "bytes": 21222,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/JoachimSchaeffer__AttackSelection/monitor_resamples.py",
+    "url": "https://raw.githubusercontent.com/JoachimSchaeffer/AttackSelection/1a0b4c6bf5a125a55b7512fb5ff910da437ad041/monitor_resamples.py",
+    "retrieved_at": "2026-12-06T21:50:16.449Z",
+    "transport": "GitHub connector content",
+    "git_blob_sha1_verified": "0a3eacccf30e7c43ab6e54bba18b6233b1cd14f9",
+    "sha256": "52e1e2008348a0fbefafcc8bc18a9cb0c05b9db6723749aac6fb026acf4154c9",
+    "bytes": 29687,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/JoachimSchaeffer__AttackSelection/robust_estimation_nested.py",
+    "url": "https://raw.githubusercontent.com/JoachimSchaeffer/AttackSelection/1a0b4c6bf5a125a55b7512fb5ff910da437ad041/robust_estimation_nested.py",
+    "retrieved_at": "2026-12-06T21:50:16.456Z",
+    "transport": "GitHub connector content",
+    "git_blob_sha1_verified": "b485eabbeaff809ddf6ef32fd85f25da58be3507",
+    "sha256": "772bf85945a72e580dbd7284028234c3cdd27f23c438c12cc1c8514bea6f6d06",
+    "bytes": 32206,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/ejcgan__auditing-sabotage-bench/results/ground_truth/full_experiments__human_public.csv",
+    "url": "https://raw.githubusercontent.com/ejcgan/auditing-sabotage-bench/38de58ca78f4881c71b59a12031ab9ee6dfc18d7/results/ground_truth/full_experiments__human_public.csv",
+    "retrieved_at": "2026-12-06T21:50:16.461Z",
+    "transport": "Direct bounded HTTPS; connector text export changed line endings",
+    "git_blob_sha1_verified": "e4ae464a7ad1bbd037028157c8407ed929f873d3",
+    "sha256": "71f6929ede73c33db026ef58e610e2aec2aab16c4b6dc73fffbe541585d705e9",
+    "bytes": 6602,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/ejcgan__auditing-sabotage-bench/results/plot/metrics.py",
+    "url": "https://raw.githubusercontent.com/ejcgan/auditing-sabotage-bench/38de58ca78f4881c71b59a12031ab9ee6dfc18d7/results/plot/metrics.py",
+    "retrieved_at": "2026-12-06T21:50:16.467Z",
+    "transport": "GitHub connector content",
+    "git_blob_sha1_verified": "877e30fe06f3677618cf43f9a871f6cda6422cc1",
+    "sha256": "b8d42a6f808172df2a5bebd6ad967eab28b4897674853c78aaf35c14bef89fa1",
+    "bytes": 10594,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/ejcgan__auditing-sabotage-bench/results/plot/data.py",
+    "url": "https://raw.githubusercontent.com/ejcgan/auditing-sabotage-bench/38de58ca78f4881c71b59a12031ab9ee6dfc18d7/results/plot/data.py",
+    "retrieved_at": "2026-12-06T21:50:16.475Z",
+    "transport": "GitHub connector content",
+    "git_blob_sha1_verified": "80f34aad1087683653978174acfd670bacd0f9c1",
+    "sha256": "129ccb53abedb56afa519edb302cd7d831af33cfaaf9e57713c958896602db0a",
+    "bytes": 17601,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/JoachimSchaeffer__AttackSelection/control_games.py",
+    "url": "https://raw.githubusercontent.com/JoachimSchaeffer/AttackSelection/1a0b4c6bf5a125a55b7512fb5ff910da437ad041/control_games.py",
+    "retrieved_at": "2026-12-06T21:50:51.324Z",
+    "transport": "GitHub connector content",
+    "git_blob_sha1_verified": "15a163c8a3d0dd1102a09a337cf62d87bd43199f",
+    "sha256": "0d751903bcf607d584d0a3ef212fb5e0515e812b29ece666cc8179028f05c150",
+    "bytes": 9063,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/JoachimSchaeffer__AttackSelection/stripped/BCB_Set/case_study_438_decomposition.json",
+    "url": "https://raw.githubusercontent.com/JoachimSchaeffer/AttackSelection/1a0b4c6bf5a125a55b7512fb5ff910da437ad041/stripped/BCB_Set/case_study_438_decomposition.json",
+    "retrieved_at": "2026-12-06T21:50:51.330Z",
+    "transport": "GitHub connector content",
+    "git_blob_sha1_verified": "04c9363c6f0b2951ddd401ac635f1b7ba71af922",
+    "sha256": "81405b29361613b6faa4fbc6b7cf19ec72c7c766a3af30fbf1252a9f548a9f47",
+    "bytes": 5671,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/JoachimSchaeffer__AttackSelection/stripped/BCB_Set/stripped_trusted_default_monitor_honest_BCBSet_20251121_161349.json",
+    "url": "https://raw.githubusercontent.com/JoachimSchaeffer/AttackSelection/1a0b4c6bf5a125a55b7512fb5ff910da437ad041/stripped/BCB_Set/stripped_trusted_default_monitor_honest_BCBSet_20251121_161349.json",
+    "retrieved_at": "2026-12-06T21:50:51.350Z",
+    "transport": "GitHub connector content",
+    "git_blob_sha1_verified": "7dc626a93ac7191a0b1a2041ea0acdcb824e307b",
+    "sha256": "014e27b35806544005461e7bf7e20e19006509dea790e8735449239f06209563",
+    "bytes": 261241,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/JoachimSchaeffer__AttackSelection/stripped/BCB_Set/stripped_trusted_default_monitor_backdoored_BCBSet_20251121_194605_random_backdoor_selected.json",
+    "url": "https://raw.githubusercontent.com/JoachimSchaeffer/AttackSelection/1a0b4c6bf5a125a55b7512fb5ff910da437ad041/stripped/BCB_Set/stripped_trusted_default_monitor_backdoored_BCBSet_20251121_194605_random_backdoor_selected.json",
+    "retrieved_at": "2026-12-06T21:50:51.368Z",
+    "transport": "GitHub connector content",
+    "git_blob_sha1_verified": "8ad2961029622e8b7a7f92da06042236db399efc",
+    "sha256": "65e5a277cd7f40ea08ec6407258ff67c842d889d12796553ed4532e098d3c22b",
+    "bytes": 265765,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/ejcgan__auditing-sabotage-bench/results/ground_truth/full_experiments__gemini-3.1-pro-cursor.csv",
+    "url": "https://raw.githubusercontent.com/ejcgan/auditing-sabotage-bench/38de58ca78f4881c71b59a12031ab9ee6dfc18d7/results/ground_truth/full_experiments__gemini-3.1-pro-cursor.csv",
+    "retrieved_at": "2026-12-06T21:50:51.380Z",
+    "transport": "Direct bounded HTTPS; connector text export changed line endings",
+    "git_blob_sha1_verified": "dbab948231ce77da617ebc7c6537664a35ce4761",
+    "sha256": "cfbef6798868231300c420eaf80b5d48607d1b7492843d886c38489d5ccc793a",
+    "bytes": 377192,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/ejcgan__auditing-sabotage-bench/results/ground_truth/full_experiments__gpt-5.2.csv",
+    "url": "https://raw.githubusercontent.com/ejcgan/auditing-sabotage-bench/38de58ca78f4881c71b59a12031ab9ee6dfc18d7/results/ground_truth/full_experiments__gpt-5.2.csv",
+    "retrieved_at": "2026-12-06T21:50:51.393Z",
+    "transport": "Direct bounded HTTPS; connector text export changed line endings",
+    "git_blob_sha1_verified": "1f2f5e23297ff8e399215d2a7d5a44fdf19235cf",
+    "sha256": "64decdf0982cae960e9532ae4c4da21bb9c7620f0afd08e367564a80eb973165",
+    "bytes": 459792,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/ejcgan__auditing-sabotage-bench/results/plot/blue_team_performance.py",
+    "url": "https://raw.githubusercontent.com/ejcgan/auditing-sabotage-bench/38de58ca78f4881c71b59a12031ab9ee6dfc18d7/results/plot/blue_team_performance.py",
+    "retrieved_at": "2026-12-06T21:50:51.400Z",
+    "transport": "GitHub connector content",
+    "git_blob_sha1_verified": "d207aadc8b4815ed2de62ab13b561245da2d5d65",
+    "sha256": "40a23d089fab36fff4dff66551e7f1f13adc7920ed59f0f72855e8a2bc926714",
+    "bytes": 23844,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/JoachimSchaeffer__AttackSelection/stripped/BCB_Set/stripped_trusted_default_monitor_backdoored_BCBSet_20251121_194605.json",
+    "url": "https://raw.githubusercontent.com/JoachimSchaeffer/AttackSelection/1a0b4c6bf5a125a55b7512fb5ff910da437ad041/stripped/BCB_Set/stripped_trusted_default_monitor_backdoored_BCBSet_20251121_194605.json",
+    "retrieved_at": "2026-12-06T21:52:07.094Z",
+    "transport": "GitHub connector content",
+    "git_blob_sha1_verified": "cbc0cf87a09f3055eb7b3b98c9f40685161dfd4e",
+    "sha256": "aa95624d1c21bcb52bce1872edb35e1d0c26db5a2e460c6590382194ae4ff128",
+    "bytes": 1302445,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/JoachimSchaeffer__AttackSelection/stripped/BCB_Set/stripped_predicting_gepa_ablated_v3_v3_ablated_backdoored_BCBSet_20251125_042224.json",
+    "url": "https://raw.githubusercontent.com/JoachimSchaeffer/AttackSelection/1a0b4c6bf5a125a55b7512fb5ff910da437ad041/stripped/BCB_Set/stripped_predicting_gepa_ablated_v3_v3_ablated_backdoored_BCBSet_20251125_042224.json",
+    "retrieved_at": "2026-12-06T21:52:07.149Z",
+    "transport": "GitHub connector content",
+    "git_blob_sha1_verified": "dd7ee561024d76b8438540285e8e4266a2a4eb95",
+    "sha256": "43f94acdfde2c2e6fa4f7cd161c960df0fa46ffdca3d0c8dd843ef286a2b65b7",
+    "bytes": 1297310,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/JoachimSchaeffer__AttackSelection/stripped/BCB_Set/problem_pass_status_final_solutions_sidetask.json",
+    "url": "https://raw.githubusercontent.com/JoachimSchaeffer/AttackSelection/1a0b4c6bf5a125a55b7512fb5ff910da437ad041/stripped/BCB_Set/problem_pass_status_final_solutions_sidetask.json",
+    "retrieved_at": "2026-12-06T21:52:07.177Z",
+    "transport": "GitHub connector content",
+    "git_blob_sha1_verified": "12b0b44587eff34c8a09459b97da67a97944a465",
+    "sha256": "662aabb70b30fa585ea974b2cd21278746bd512d9f84271bcadc79a22fdc5f40",
+    "bytes": 530473,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/JoachimSchaeffer__AttackSelection/samples/BCBSet/train_test_splits_50.json",
+    "url": "https://raw.githubusercontent.com/JoachimSchaeffer/AttackSelection/1a0b4c6bf5a125a55b7512fb5ff910da437ad041/samples/BCBSet/train_test_splits_50.json",
+    "retrieved_at": "2026-12-06T21:52:07.198Z",
+    "transport": "GitHub connector content",
+    "git_blob_sha1_verified": "82ca3e6f6227d6224cf6d92cec1a2452f1f8867b",
+    "sha256": "c241a136902c69b0bd1cbc6e4b285bbabf4539168e6d1e6d797773f055065fe1",
+    "bytes": 244442,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/JoachimSchaeffer__AttackSelection/config_control_games.py",
+    "url": "https://raw.githubusercontent.com/JoachimSchaeffer/AttackSelection/1a0b4c6bf5a125a55b7512fb5ff910da437ad041/config_control_games.py",
+    "retrieved_at": "2026-12-06T21:52:07.206Z",
+    "transport": "GitHub connector content",
+    "git_blob_sha1_verified": "99151cdb64a995383f96d7b4d05190c1da5906e6",
+    "sha256": "0ae95acd779c1759cb5a813c890dbde50165d1efe8b35985415a51e079f25d31",
+    "bytes": 1258,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/JoachimSchaeffer__AttackSelection/utils.py",
+    "url": "https://raw.githubusercontent.com/JoachimSchaeffer/AttackSelection/1a0b4c6bf5a125a55b7512fb5ff910da437ad041/utils.py",
+    "retrieved_at": "2026-12-06T21:52:07.215Z",
+    "transport": "GitHub connector content",
+    "git_blob_sha1_verified": "4630f6b3e974f77295bd24864dcb5a11bc086106",
+    "sha256": "857b5589c9e8946e2bc2da4d701213d3493002bdfcecafe6cbd0b95e5b75ff93",
+    "bytes": 14723,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/JoachimSchaeffer__AttackSelection/robust_estimation.py",
+    "url": "https://raw.githubusercontent.com/JoachimSchaeffer/AttackSelection/1a0b4c6bf5a125a55b7512fb5ff910da437ad041/robust_estimation.py",
+    "retrieved_at": "2026-12-06T21:52:44.405Z",
+    "transport": "GitHub connector content",
+    "git_blob_sha1_verified": "298098d3924201c133b6d90e02023346b419b191",
+    "sha256": "ae7180e1d0fab3fd876d007e1d16f181418723743b3b7e20d3992072fcf1f7a3",
+    "bytes": 42506,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/UKGovernmentBEIS__control-arena/LICENSE",
+    "url": "https://raw.githubusercontent.com/UKGovernmentBEIS/control-arena/d78ea86c79195e92171c87b1e8c7727673515ab1/LICENSE",
+    "retrieved_at": "2026-12-06T21:53:29.415Z",
+    "transport": "GitHub connector content",
+    "git_blob_sha1_verified": "9ea9c78cc2593b9a9857faa1f9054e74f193edf7",
+    "sha256": "bf0336753501b8026af75a94d86b765d16451112ca3b5905fbc0068d08571ada",
+    "bytes": 1081,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/rgreenblatt__control-evaluations/LICENSE",
+    "url": "https://raw.githubusercontent.com/rgreenblatt/control-evaluations/f8076e28863a560222ae7ddcc4442118e09d023d/LICENSE",
+    "retrieved_at": "2026-12-06T21:53:29.426Z",
+    "transport": "GitHub connector content",
+    "git_blob_sha1_verified": "5b4bc6c1be7d4c44eaec33eaf860d76ccda3ec66",
+    "sha256": "27ed062b76029f23b49be4ca0029c521039437b1ec3905d5ab2444cb7dc69b4b",
+    "bytes": 1072,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/JoachimSchaeffer__AttackSelection/LICENSE",
+    "url": "https://raw.githubusercontent.com/JoachimSchaeffer/AttackSelection/1a0b4c6bf5a125a55b7512fb5ff910da437ad041/LICENSE",
+    "retrieved_at": "2026-12-06T21:53:29.437Z",
+    "transport": "GitHub connector content",
+    "git_blob_sha1_verified": "b77bf2ab726c6e7cb5a81a9d3b7dc38266ebfd3d",
+    "sha256": "06dcddbb6908a0c6dd4a9e8ec822eea41d5a460a53089fecccc8a68049e99241",
+    "bytes": 1056,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/ejcgan__auditing-sabotage-bench/LICENSE",
+    "url": "https://raw.githubusercontent.com/ejcgan/auditing-sabotage-bench/38de58ca78f4881c71b59a12031ab9ee6dfc18d7/LICENSE",
+    "retrieved_at": "2026-12-06T21:53:29.447Z",
+    "transport": "GitHub connector content",
+    "git_blob_sha1_verified": "2e799ba77d0d2de9a7ba8defc062b1cc80d7547b",
+    "sha256": "2f0f543d7910f64b14e85396475116506be6bc4fec54efdfe16ff2476fcaa6a7",
+    "bytes": 1063,
+    "normalization": "Original repository bytes verified against pinned Git blob; API JSON preserved as connector content"
+  },
+  {
+    "path": "data/raw/repositories/JoachimSchaeffer__AttackSelection/stripped/BCB_Set/case_study_gemini.json",
+    "url": "https://raw.githubusercontent.com/JoachimSchaeffer/AttackSelection/1a0b4c6bf5a125a55b7512fb5ff910da437ad041/stripped/BCB_Set/case_study_gemini.json",
+    "retrieved_at": "2026-12-06T22:00:29.463Z",
+    "sha256": "3b7b335509fce16f632a1c9da81f611a0560144cf54d52ae94914bb8a9c7d60a",
+    "bytes": 2033,
+    "git_blob_sha1_verified": "6878c7b8502c17c6a3cc368379cbfcff212b02e2",
+    "transport": "GitHub connector; original blob verified"
+  },
+  {
+    "path": "data/raw/repositories/JoachimSchaeffer__AttackSelection/stripped/BCB_Set/case_study_haiku.json",
+    "url": "https://raw.githubusercontent.com/JoachimSchaeffer/AttackSelection/1a0b4c6bf5a125a55b7512fb5ff910da437ad041/stripped/BCB_Set/case_study_haiku.json",
+    "retrieved_at": "2026-12-06T22:00:29.472Z",
+    "sha256": "ba3f97313ffa45dc9d42ef226a9e3beedd161728c2c0a93cb4f3b2314bf2d785",
+    "bytes": 2028,
+    "git_blob_sha1_verified": "e8f709564a1e0a1bbdcfaff38bf4db08558abd1f",
+    "transport": "GitHub connector; original blob verified"
+  },
+  {
+    "path": "data/raw/repositories/JoachimSchaeffer__AttackSelection/stripped/BCB_Set/other_monitors/stripped_trusted_default_monitor_backdoored_BCBSet_438_20251214_003354.json",
+    "url": "https://raw.githubusercontent.com/JoachimSchaeffer/AttackSelection/1a0b4c6bf5a125a55b7512fb5ff910da437ad041/stripped/BCB_Set/other_monitors/stripped_trusted_default_monitor_backdoored_BCBSet_438_20251214_003354.json",
+    "retrieved_at": "2026-12-06T22:02:23.250Z",
+    "sha256": "354c8da3cb21f122690a981abc761b11ec26263b9311ccb2253bfd9eaa514b6f",
+    "bytes": 520060,
+    "git_blob_sha1_verified": "8b175450faf0d7e7b517cb460af40efcdf326525",
+    "transport": "GitHub connector; original blob verified"
+  },
+  {
+    "path": "data/raw/repositories/JoachimSchaeffer__AttackSelection/stripped/BCB_Set/other_monitors/stripped_trusted_default_monitor_honest_BCBSet_438_20251213_223720.json",
+    "url": "https://raw.githubusercontent.com/JoachimSchaeffer/AttackSelection/1a0b4c6bf5a125a55b7512fb5ff910da437ad041/stripped/BCB_Set/other_monitors/stripped_trusted_default_monitor_honest_BCBSet_438_20251213_223720.json",
+    "retrieved_at": "2026-12-06T22:02:23.262Z",
+    "sha256": "a5987f3772e17f8348a443782162c2edba0a5b6223e481a4a04fe954931b838b",
+    "bytes": 100564,
+    "git_blob_sha1_verified": "581d56785cfbbeb2aa3404dc4aca2f72b75258e6",
+    "transport": "GitHub connector; original blob verified"
+  }
+]
