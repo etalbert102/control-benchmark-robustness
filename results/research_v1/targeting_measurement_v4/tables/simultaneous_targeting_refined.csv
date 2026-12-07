@@ -1,0 +1,6 @@
+simultaneous_reversals,certified_radius_lower,feasible_radius_upper,witness,witness_fraction,interpretation
+1,0.0029296875,0.021875000000000002,cost_b0.005_p001,0.021875000000000002,outer lower and feasible upper; no global minimum or maximum-count claim
+5,0.017578125,0.203125,cost_b0.005_p025,0.203125,outer lower and feasible upper; no global minimum or maximum-count claim
+10,0.0302734375,0.4990234375,joint_K2_b0.005_p037,0.4990234375,outer lower and feasible upper; no global minimum or maximum-count claim
+25,0.13671875,inf,,,outer lower and feasible upper; no global minimum or maximum-count claim
+50,0.27734375,inf,,,outer lower and feasible upper; no global minimum or maximum-count claim

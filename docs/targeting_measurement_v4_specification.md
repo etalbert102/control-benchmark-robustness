@@ -30,6 +30,8 @@ Keep distance, failure mass, concentration, alignment and dependence separate.
 6. **One shared field across the leaderboard.** At the primary budget take all existing recognition-only, cost-only and K=1.5/2 joint witnesses as a declared candidate pool. Apply each complete common c/q assignment to every monitor, retaining actual rankings and all 136 comparisons. Select the global illustrative field lexicographically by largest number of original gaps ≥.01 strictly reversed, then all reversals, then stable field ID; retain every candidate. This is a feasible search, not the maximum possible ranking disruption.
 7. **Bounds on simultaneous disruption.** Use D(c,q)=max(||c−1||_infinity,4||q−.75||_infinity) within C_2×Q_.5. Its zero reference is uniform .75 recognition, not perfect auditing. Replay common-field straight paths on the frozen six-point grid. Bound the radius needed for at least k∈{1,5,10,25,50} simultaneous reversals from below by counting individually certified preserved comparisons over the D ball, and from above by an actual common field on a tested path. The D-ball lower certificates use outer cost envelopes and constrained q boxes. They are not claimed sharp. A baseline ordering change at D=0 is reported rather than suppressed.
 
+Refinement recorded before finer-radius results: the initial six-point joint-radius grid can give zero lower bounds solely because its first nonzero radius is .1. Bisect the count-of-protected-comparisons boundary to .001, and refine an already-feasible common-field path endpoint without claiming a global path minimum. Save these as supplementary bounds; keep the original grid. This improves numerical resolution without changing an assumption set or selecting more reversals.
+
 Root bisection records last certified-impossible and first feasible points; numerical ambiguity retains a wider interval. No negative lower bound is treated as existence. No root is reported minimal without its certified/feasible bracket. Module 2 stops at informative bounds or an explicit account of why costs, joint dependence or combinatorial targeting remain weakly bounded.
 
 ## Module 3: conditional measurement prioritization
@@ -64,10 +66,10 @@ Tests: general-q null/reference LPs, side constraints and infeasibility, source 
 
 | Module | Status | Stop evidence |
 |---|---|---|
-| Fresh mathematical verification | In progress; conservative claims valid so far | Blind file, equality theorem, counterexamples, source literature and checks |
-| Constrained solver and utilities | Pending | Tests, dual/numerical feasibility and bounds |
-| Minimum targeting | Pending | Complete numerical/analytical brackets and shared-field results |
-| Measurement priorities | Pending | Complete conditional states, surrogate limits and human precision gap |
-| Completion | Pending | Original integrity, full tests, reports/figures and commit |
+| Fresh mathematical verification | Complete | Blind first derivation, equality theorem, counterexamples, primary-source comparison; 30618 rational cases / 142884 vertices |
+| Constrained solver and utilities | Complete | 9 new semantic tests; full suite 71 passed; scaled primal/dual checks |
+| Minimum targeting | Complete | 1224 root brackets, support/HHI/covariance bounds, 544 common fields and simultaneous-radius enclosures |
+| Measurement priorities | Complete | 264 states / 35904 pair intervals, query comparisons, precision gap and explicit non-optimality limits |
+| Completion | Complete | 560 protected files unchanged; numerical validation passed; four figures inspected; reports and witnesses retained |
 
 Pause for a material baseline/correctness failure or a claim that needs unsupported identification. Routine failed code/tests are fixed before interpretation. Tight optima that cannot be established are reported as bounded/unresolved, not silently approximated. No full manuscript is included.

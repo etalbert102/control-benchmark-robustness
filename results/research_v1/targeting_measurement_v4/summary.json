@@ -1,0 +1,18 @@
+{
+  "recognition_roots": 1224,
+  "support_bounds_meet": 103,
+  "finite_support_witnesses": 107,
+  "primary_support_bounds_meet": 34,
+  "shared_max_all": 17,
+  "shared_max_all_larger": 7,
+  "shared_best_larger_all": 15,
+  "shared_best_larger": 9,
+  "measurement_states": 264,
+  "measurement_pair_intervals": 35904,
+  "targeted_width_better": 54,
+  "comparison_settings": 54,
+  "targeted_resolved_better": 50,
+  "targeted_resolved_ties": 4,
+  "targeted_resolved_worse": 0,
+  "actual_human_investigations": 0
+}

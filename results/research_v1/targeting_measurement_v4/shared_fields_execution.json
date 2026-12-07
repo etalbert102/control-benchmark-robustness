@@ -1,0 +1,10 @@
+{
+  "candidate_fields": 544,
+  "path_fields": 3264,
+  "max_simultaneous_reversals": 17,
+  "max_simultaneous_larger_gap_reversals": 9,
+  "measurement_truth": "joint_K1.5_b0.005_p016",
+  "protected_files_unchanged": 560,
+  "protected_files_at_start": 560,
+  "elapsed_seconds": 8.58601689338684
+}

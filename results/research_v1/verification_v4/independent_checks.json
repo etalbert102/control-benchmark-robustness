@@ -1,0 +1,108 @@
+{
+  "scope": "Independent AI verification; exhaustive finite cases plus random interior checks; no new trajectories or inference.",
+  "exact_checks": {
+    "cases": 30618,
+    "vertices": 142884,
+    "taylor_exact": 11898,
+    "independent_extrema_exact": 4226,
+    "taylor_exact_with_nonzero_failed_catches": 5904
+  },
+  "random_checks": {
+    "cases": 5000,
+    "largest_identity_error": 5.551115123125783e-16,
+    "minimum_lower_slack": 1.0293621471452186e-05
+  },
+  "counterexamples": {
+    "interior_minimum": {
+      "epsilon": 0.9,
+      "qstar": 0.20710678118654757,
+      "minimum": -0.08578643762690485,
+      "tangent_lower": -0.36666666666666664,
+      "feasible_witness": -0.06666666666666667,
+      "upper_endpoint": 0.3333333333333333,
+      "polynomial_minimizer": 0.25
+    },
+    "identical_monitors": {
+      "exact_minimum": 0,
+      "lower": -0.08333333333333333
+    },
+    "nonlinear_exact_lower": {
+      "lower": 0.0,
+      "q": [
+        0.5,
+        1
+      ],
+      "failed_catch_A": 0,
+      "failed_catch_B": 1
+    },
+    "common_denominator_witness_failure": {
+      "Y": 2,
+      "a": [
+        0.6,
+        1.1
+      ],
+      "b": [
+        0,
+        1
+      ],
+      "f": [
+        0,
+        1
+      ],
+      "epsilon": 0.9,
+      "tangent_q": [
+        0.1,
+        1
+      ],
+      "tangent_value": 0.05333333333333334,
+      "better_q": [
+        0.1,
+        0.1
+      ],
+      "better_value": 0.03333333333333333
+    },
+    "zero_gradient_tie": {
+      "Y": 1,
+      "y": [
+        1,
+        0
+      ],
+      "ca": [
+        1,
+        1
+      ],
+      "cb": [
+        0,
+        0
+      ],
+      "groups": [
+        0,
+        1
+      ],
+      "epsilon": 0.5,
+      "exact_lower": 0.6666666666666666,
+      "attaining_q": [
+        0.5,
+        0.5
+      ],
+      "sign_witness_q": [
+        0.5,
+        1
+      ],
+      "sign_witness_upper": 0.75
+    },
+    "repeated_reviews": {
+      "audit_probabilities": [
+        1,
+        1
+      ],
+      "r": 0.5,
+      "persistent_detection": 0.5,
+      "independent_review_detection": 0.75
+    }
+  },
+  "production_comparison": {
+    "cases": 500,
+    "maximum_absolute_difference": 6.938893903907228e-16
+  }
+}

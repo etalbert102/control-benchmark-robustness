@@ -1,0 +1,9 @@
+{
+  "field": "joint_K1.5_b0.005_p016",
+  "family": "joint_K1.5",
+  "reversals": 13,
+  "larger_gap_reversals": 4,
+  "cost_ratio": 1.4999999999999998,
+  "mean_task_q": 0.5933333333333334,
+  "mean_attack_q": 0.5936967632027257
+}

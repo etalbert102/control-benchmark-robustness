@@ -1,0 +1,12 @@
+{
+  "states": 264,
+  "pair_intervals": 35904,
+  "max_lp_residual": 5.662137425588298e-13,
+  "max_optimization_width": 9.943454328739665e-07,
+  "node_limited_optimizations": 0,
+  "unique_bound_states": 242,
+  "protected_files_unchanged": 560,
+  "protected_files_at_start": 560,
+  "elapsed_seconds": 306.34448885917664,
+  "unit": "hypothetical scalar parameter intervals, not human audits"
+}

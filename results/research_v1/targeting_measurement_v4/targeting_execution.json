@@ -1,0 +1,10 @@
+{
+  "elapsed_seconds": 51.86892604827881,
+  "recognition_root_rows": 1224,
+  "concentration_rows": 408,
+  "dependence_rows": 272,
+  "max_lp_residual": 2.3234747459355276e-12,
+  "max_optimization_width": 9.955149304838318e-07,
+  "protected_files_unchanged": 560,
+  "protected_files_at_start": 560
+}

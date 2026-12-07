@@ -1,0 +1,5 @@
+figure,question,source_tables
+01_targeting_concentration,How much task support versus fixed-mean concentration is required?,failure_concentration.csv;concentration_summary.csv
+02_simultaneous_radius,Can one common field reverse many orders?,simultaneous_targeting_refined.csv;shared_radius_refinement_probes.csv
+03_global_measurement,Which hypothetical parameter restrictions resolve comparisons?,global_measurement_steps.csv
+04_targeted_measurement,Do targeted interval revelations outperform random ones?,measurement_strategy_comparison.csv

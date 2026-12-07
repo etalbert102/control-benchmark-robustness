@@ -1,0 +1,3 @@
+objective,field,family,reversals,larger_gap_reversals,cost_ratio,mean_task_q,mean_attack_q
+all reversals,joint_K2_b0.005_p034,joint_K2,17,7,2.0,0.8166666666666667,0.8160136286201022
+larger-gap reversals,joint_K2_b0.005_p126,joint_K2,15,9,2.0,0.6233333333333333,0.6226575809199318

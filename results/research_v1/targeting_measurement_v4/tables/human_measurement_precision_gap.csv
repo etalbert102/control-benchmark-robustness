@@ -1,0 +1,4 @@
+total_investigations,distinct_cases_if_one_each,simultaneous_lower_after_one_success,repeated_successes_per_case_for_floor_05,repeated_successes_per_case_for_floor_09,hoeffding_mean_radius,mean_samples_for_halfwidth_0025
+10,10,0.005,8,51,0.4294694083467376,2952
+25,25,0.002,9,59,0.2716203031481239,2952
+50,50,0.001,10,66,0.19206455826398416,2952
