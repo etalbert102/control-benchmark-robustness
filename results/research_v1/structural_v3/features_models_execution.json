@@ -1,0 +1,13 @@
+{
+  "execution_commit": "705b778e129d8d2e965e15d18d465e81b185298b",
+  "specification_commit": "9f8e06e",
+  "protected_files_unchanged": 501,
+  "source_pair_budgets": 408,
+  "grid_rows": 11832,
+  "feature_rows": 408,
+  "elapsed_seconds": 30.126368761062622,
+  "original_protected_count": 501,
+  "external_spend": 0,
+  "new_llm_inference": false,
+  "local_statistical_model_fitting": true
+}

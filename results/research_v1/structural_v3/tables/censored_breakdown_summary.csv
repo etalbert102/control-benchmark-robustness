@@ -1,0 +1,7 @@
+family,budget,intervals,right_censored,median_grid_bracket_width,ordered_nonoverlapping_interval_pairs,nominal_margin_concordant,nominal_margin_discordant,overlapping_or_censored_pairs
+cost,0.001,136,47,1.5,3069,3065,4,6111
+cost,0.005,136,38,1.75,3085,3085,0,6095
+cost,0.02,136,47,1.75,2432,2427,5,6748
+recognition,0.001,136,0,0.25,3315,3249,66,5865
+recognition,0.005,136,0,0.25,3068,3057,11,6112
+recognition,0.02,136,0,0.25,2979,2979,0,6201

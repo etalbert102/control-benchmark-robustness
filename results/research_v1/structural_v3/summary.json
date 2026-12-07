@@ -1,0 +1,14 @@
+{
+  "specification_commit": "9f8e06e",
+  "pair_budgets": 408,
+  "model_grid_rows": 11832,
+  "recognition_screen_cells": 2448,
+  "screen_matches": 2448,
+  "screen_preserved": 1649,
+  "screen_reversed": 778,
+  "screen_unresolved": 21,
+  "recall_sign_differences": 1,
+  "primary_recognition_matched_disjoint": 37,
+  "alignment_cells": 264384,
+  "evidence_scope": "fixed corpus, unmeasured human parameters, descriptive out-of-fold prediction"
+}

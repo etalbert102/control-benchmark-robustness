@@ -1,0 +1,5 @@
+figure,question,source_tables,claim_limit
+01_predictive_increment,Does structure improve held-out predictions?,cv_summary.csv;fold_metrics.csv,Gains not consistent against flexible A and stricter folds
+02_source_structure,What information does a nominal mean omit?,nominal_features.csv;analytic_recognition_screen.csv;selected_margin_examples.csv,Source-gradient mass gives a conditional certificate; no human calibration
+03_alignment_paths,Do fixed-marginal allocations need targeting?,alignment_summary.csv,Finite blocked paths; larger-gap reversals less common at random starts
+04_joint_only_alignment,How targeted are the previously central interactions?,alignment_summary.csv,"Endpoint family, not a minimum-targeting proof"

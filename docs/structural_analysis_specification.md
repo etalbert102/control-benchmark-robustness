@@ -80,10 +80,10 @@ Hash all tracked pre-existing files except the research index and append-only de
 |---|---|---|
 | Foundation | Complete | 51 tests, 340 source parity checks, 32 broad artifact hashes match; required IDs/fields present |
 | Specification | Frozen before new analysis | This document and configs/structural_v3.json |
-| Analytical utilities/tests | Pending | Exhaustive identities, bounds, folds, permutations |
-| Features and prediction | Pending | Complete feature rows, fold predictions, incremental scores, censored bracket diagnostics |
-| Controlled alignment | Pending | All pair/path cells, preserved marginals, exact endpoint replay |
-| Report and completion | Pending | Complete evidence, unfavorable findings, figures, integrity and commit |
+| Analytical utilities/tests | Complete | 11 added semantic tests; full suite 62 passed, including source parity |
+| Features and prediction | Complete | 408 feature rows, 11832 grid targets, 1323 fold audits and 18 exact differential refits; complete negative/incremental results |
+| Controlled alignment | Complete | 264384 cells, 11424 replay checks, preserved marginals and saved endpoints; zero prior-bound violations |
+| Report and completion | Complete | Findings, derivations, skeptical review, four visually inspected figures, 501 protected files and 19 first-run table contents unchanged |
 
 Stop for a material baseline error, infeasible claimed witness, invalid bound or unsupported identification required for a stated claim. Fix ordinary implementation failures before interpreting results. A mechanism not identified by these artifacts stays conditional/unresolved rather than becoming an empirical human finding. A duplicate or weak explanation is an informative outcome, not a reason to expand scope.
 

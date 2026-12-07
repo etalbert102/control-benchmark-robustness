@@ -1,0 +1,11 @@
+{
+  "fold_predictions.csv": {
+    "uncompressed_sha256": "f611fd3fc7b4f7acb2c18490f95c74be8d53238c5c7622f0ba096c680ec02bbf"
+  },
+  "averaged_predictions.csv": {
+    "uncompressed_sha256": "9dd85230e7b7e9c154542708f075f8427a5c279f8b07f52614412aadffd4b298"
+  },
+  "coefficients.csv": {
+    "uncompressed_sha256": "85bc801b928327e4c9acde5548766cf8b38214505e3b83630ff504ceb0c0ba6f"
+  }
+}
