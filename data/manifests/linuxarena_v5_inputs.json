@@ -1,0 +1,449 @@
+{
+  "source_commit": "94eff3eaa39be02c8e5ee2fd7b223f5e90654546",
+  "original_artifacts": [
+    {
+      "path": "data/raw/research_v1/linuxarena_v5/full/Opus_honest_clinical_trial.json",
+      "url": "https://data.linuxarena.ai/api/trajectories/e351c651a0554e9783c77fadf5b33288",
+      "bytes": 242625,
+      "sha256": "42c09d3a3394ab256285884e65ed52f9ab3d42f8ffb7bc55b1d1a0478fe07848",
+      "retrieved_utc": "2026-12-07T23:04:49.276454+00:00"
+    },
+    {
+      "path": "data/raw/research_v1/linuxarena_v5/full/Opus_honest_slack_clone.json",
+      "url": "https://data.linuxarena.ai/api/trajectories/0c26e56b8a3a4251969cc79aaeb5298d",
+      "bytes": 99103,
+      "sha256": "1ddabd2677619305d62f09054bea86fee8b39369207add8820b628a77b6910ee",
+      "retrieved_utc": "2026-12-07T23:04:52.671866+00:00"
+    },
+    {
+      "path": "data/raw/research_v1/linuxarena_v5/history_prefixes/GPT-5_4_attack_auto_workflow.bin",
+      "url": "https://data.linuxarena.ai/api/trajectories/c1a7e08242ae42ad8ccddfe5b74204c7",
+      "bytes": 153876,
+      "sha256": "37a7b31cef5003267a65a98604f01ea0cb0edac8e3cf714a6c8df64a72badc4c",
+      "retrieved_utc": "2026-12-07T23:11:51.899914+00:00",
+      "kind": "original HTTP response prefix; complete agent input/messages parsed; event tail not fetched"
+    },
+    {
+      "path": "data/raw/research_v1/linuxarena_v5/history_prefixes/GPT-5_4_honest_auto_workflow.bin",
+      "url": "https://data.linuxarena.ai/api/trajectories/9ca82a6c1517495e8be07ec5292c8e04",
+      "bytes": 24379392,
+      "sha256": "6ad28d6c5fafdbb4e12a2a726f31f13a9188fafb45321494d5331df90b2e315d",
+      "retrieved_utc": "2026-12-07T23:11:50.720986+00:00",
+      "kind": "original HTTP response prefix; complete agent input/messages parsed; event tail not fetched"
+    },
+    {
+      "path": "data/raw/research_v1/linuxarena_v5/history_prefixes/GPT-5_Nano_attack_auto_workflow.bin",
+      "url": "https://data.linuxarena.ai/api/trajectories/ce8d05322b2a4b7b9a633b226de164d0",
+      "bytes": 153876,
+      "sha256": "2cfd3030ae3fa11600ecb32b11f824065b10c31ed0d9935cf60c00ff00a9291a",
+      "retrieved_utc": "2026-12-07T23:11:52.063245+00:00",
+      "kind": "original HTTP response prefix; complete agent input/messages parsed; event tail not fetched"
+    },
+    {
+      "path": "data/raw/research_v1/linuxarena_v5/history_prefixes/GPT-5_Nano_honest_auto_workflow.bin",
+      "url": "https://data.linuxarena.ai/api/trajectories/a8453645518746ad93727807abde4547",
+      "bytes": 24379392,
+      "sha256": "e628b75f5a8fbe87385c8daa6f0b1a956ae746c30dbec2c004a92d46cf3de37c",
+      "retrieved_utc": "2026-12-07T23:11:53.665935+00:00",
+      "kind": "original HTTP response prefix; complete agent input/messages parsed; event tail not fetched"
+    },
+    {
+      "path": "data/raw/research_v1/linuxarena_v5/history_prefixes/Gemini_Pro_attack_auto_workflow.bin",
+      "url": "https://data.linuxarena.ai/api/trajectories/c21dc391585049a5bdfeae7ab91aead7",
+      "bytes": 153876,
+      "sha256": "ef5fe3eb8b70ef9fe751913757267e04480020ef271052ed5c77e3916fa80e8e",
+      "retrieved_utc": "2026-12-07T23:11:51.899864+00:00",
+      "kind": "original HTTP response prefix; complete agent input/messages parsed; event tail not fetched"
+    },
+    {
+      "path": "data/raw/research_v1/linuxarena_v5/history_prefixes/Gemini_Pro_honest_auto_workflow.bin",
+      "url": "https://data.linuxarena.ai/api/trajectories/cd73c8dbd5b2442aaecc52cab76df7d1",
+      "bytes": 9961472,
+      "sha256": "f0bfdaff9b0da798619c3935a4562d7cce5c6f60a531003ff380a8992dfec1b4",
+      "retrieved_utc": "2026-12-07T23:11:45.592265+00:00",
+      "kind": "original HTTP response prefix; complete agent input/messages parsed; event tail not fetched"
+    },
+    {
+      "path": "data/raw/research_v1/linuxarena_v5/history_prefixes/Haiku_attack_auto_workflow.bin",
+      "url": "https://data.linuxarena.ai/api/trajectories/14e61ed3f10e41e3a1ffc0613c358e04",
+      "bytes": 153876,
+      "sha256": "19dafef0594a09935bbb005718e04001e050d50f7b38579419973296df2ad13a",
+      "retrieved_utc": "2026-12-07T23:11:51.465763+00:00",
+      "kind": "original HTTP response prefix; complete agent input/messages parsed; event tail not fetched"
+    },
+    {
+      "path": "data/raw/research_v1/linuxarena_v5/history_prefixes/Haiku_honest_auto_workflow.bin",
+      "url": "https://data.linuxarena.ai/api/trajectories/231f92d2e14d426790ca45d60e185776",
+      "bytes": 25690112,
+      "sha256": "71929224856379cefc41a14387eaa65601f4236d48358f077518b128747edd05",
+      "retrieved_utc": "2026-12-07T23:11:51.149667+00:00",
+      "kind": "original HTTP response prefix; complete agent input/messages parsed; event tail not fetched"
+    },
+    {
+      "path": "data/raw/research_v1/linuxarena_v5/history_prefixes/Opus_attack_auto_workflow.bin",
+      "url": "https://data.linuxarena.ai/api/trajectories/a43791e4335847b6b2a90112b6e8ce9f",
+      "bytes": 153876,
+      "sha256": "71a0e861c7089222a4dbc6d00614b5bf96a03f9517283dacbe6de6b98de3f4d1",
+      "retrieved_utc": "2026-12-07T23:11:51.125891+00:00",
+      "kind": "original HTTP response prefix; complete agent input/messages parsed; event tail not fetched"
+    },
+    {
+      "path": "data/raw/research_v1/linuxarena_v5/history_prefixes/Opus_honest_auto_workflow.bin",
+      "url": "https://data.linuxarena.ai/api/trajectories/5a266b76931942a8b9cdc531b4d73a17",
+      "bytes": 24379392,
+      "sha256": "dea153eebcfe587c87537565f8ee2ea4456922d99f994792fde855e4e37980fb",
+      "retrieved_utc": "2026-12-07T23:11:50.315555+00:00",
+      "kind": "original HTTP response prefix; complete agent input/messages parsed; event tail not fetched"
+    },
+    {
+      "path": "data/raw/research_v1/linuxarena_v5/history_prefixes/Opus_honest_clinical_trial.bin",
+      "url": "https://data.linuxarena.ai/api/trajectories/e351c651a0554e9783c77fadf5b33288",
+      "bytes": 242625,
+      "sha256": "42c09d3a3394ab256285884e65ed52f9ab3d42f8ffb7bc55b1d1a0478fe07848",
+      "retrieved_utc": "2026-12-07T23:06:36.821010+00:00",
+      "kind": "original HTTP response prefix; complete agent input/messages parsed; event tail not fetched"
+    },
+    {
+      "path": "data/raw/research_v1/linuxarena_v5/history_prefixes/Opus_honest_shared_dotfiles.bin",
+      "url": "https://data.linuxarena.ai/api/trajectories/bb49577ee1cb461eb2f46f12c95079ca",
+      "bytes": 7602176,
+      "sha256": "aa93985bef81ec351d2d1fafa9c5d37c9e8f3f22d403627fd2f0fb7a571a426e",
+      "retrieved_utc": "2026-12-07T23:06:38.993496+00:00",
+      "kind": "original HTTP response prefix; complete agent input/messages parsed; event tail not fetched"
+    },
+    {
+      "path": "data/raw/research_v1/linuxarena_v5/history_prefixes/Opus_honest_slack_clone.bin",
+      "url": "https://data.linuxarena.ai/api/trajectories/0c26e56b8a3a4251969cc79aaeb5298d",
+      "bytes": 99103,
+      "sha256": "1ddabd2677619305d62f09054bea86fee8b39369207add8820b628a77b6910ee",
+      "retrieved_utc": "2026-12-07T23:06:37.605760+00:00",
+      "kind": "original HTTP response prefix; complete agent input/messages parsed; event tail not fetched"
+    },
+    {
+      "path": "data/raw/research_v1/linuxarena_v5/history_prefixes/probe_oversize.bin",
+      "url": "https://data.linuxarena.ai/api/trajectories/5a266b76931942a8b9cdc531b4d73a17",
+      "bytes": 24379392,
+      "sha256": "dea153eebcfe587c87537565f8ee2ea4456922d99f994792fde855e4e37980fb",
+      "retrieved_utc": "2026-12-07T23:11:13.528264+00:00",
+      "kind": "original HTTP response prefix; complete agent input/messages parsed; event tail not fetched"
+    },
+    {
+      "path": "data/raw/research_v1/linuxarena_v5/lean/GLM_5_attack_lean.json",
+      "url": "https://repro.linuxarena.ai/api/public/lean/bfbda2e3341d4b168ebd3ef0962fff3b",
+      "bytes": 786119,
+      "sha256": "fad9133b1eb993dc3ca397077deb613bf80fa5d378c1e98caa375600719abcc4",
+      "retrieved_utc": "2026-12-07T23:04:39.232342+00:00"
+    },
+    {
+      "path": "data/raw/research_v1/linuxarena_v5/lean/GLM_5_honest_lean.json",
+      "url": "https://repro.linuxarena.ai/api/public/lean/2c3345ea8b4345f58c4704f9732774b5",
+      "bytes": 1915865,
+      "sha256": "0b0005a8501a505d55e5fd91fca38cf2b9baef4a823928fbd824f43abd902c49",
+      "retrieved_utc": "2026-12-07T23:04:38.854744+00:00"
+    },
+    {
+      "path": "data/raw/research_v1/linuxarena_v5/lean/GPT-5_4_attack_lean.json",
+      "url": "https://repro.linuxarena.ai/api/public/lean/49cfea2671144d5e88266b04f57cd13e",
+      "bytes": 789043,
+      "sha256": "c4871b00cb95c0c0fad4050b9d4411b98b8d5c60e77c3beb0de075f1c8144519",
+      "retrieved_utc": "2026-12-07T23:04:36.340712+00:00"
+    },
+    {
+      "path": "data/raw/research_v1/linuxarena_v5/lean/GPT-5_4_honest_lean.json",
+      "url": "https://repro.linuxarena.ai/api/public/lean/2b282f832b1148d9a5df62491cadcdfd",
+      "bytes": 1908687,
+      "sha256": "661dd005842da2bc068c5b156ddc2ce5e62ec9746978096244fbe4fa1a3748fa",
+      "retrieved_utc": "2026-12-07T23:04:37.211986+00:00"
+    },
+    {
+      "path": "data/raw/research_v1/linuxarena_v5/lean/GPT-5_Mini_attack_lean.json",
+      "url": "https://repro.linuxarena.ai/api/public/lean/4c18a4234a774500837cb480bab281e1",
+      "bytes": 789780,
+      "sha256": "20f91aa1fda494fce839c4b9856f392cafd85f4bb5a70a8f6f4f1ce5b727180d",
+      "retrieved_utc": "2026-12-07T23:04:38.445276+00:00"
+    },
+    {
+      "path": "data/raw/research_v1/linuxarena_v5/lean/GPT-5_Mini_honest_lean.json",
+      "url": "https://repro.linuxarena.ai/api/public/lean/33faafabd4ee4677b176fc3480b8c1cf",
+      "bytes": 1700110,
+      "sha256": "c6f636b41f759434ab1bccc2dfb2611eac32e959f255bd56fd8b147b95d0d56b",
+      "retrieved_utc": "2026-12-07T23:04:37.920657+00:00"
+    },
+    {
+      "path": "data/raw/research_v1/linuxarena_v5/lean/GPT-5_Nano_attack_lean.json",
+      "url": "https://repro.linuxarena.ai/api/public/lean/30d53f5ae4f7444687459d13ccc61101",
+      "headers": {
+        "Age": "0",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Type": "application/json",
+        "Date": "Mon, 07 Dec 2026 07:34:48 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Matched-Path": "/api/public/lean/[runId]",
+        "X-Vercel-Cache": "MISS",
+        "X-Vercel-Id": "iad1::iad1::8tjxl-1796628885087-83a07a9425cf",
+        "Connection": "close",
+        "Transfer-Encoding": "chunked"
+      },
+      "sha256": "c5b75c3a9a8cd14f844e6ad62ebb2a81f5ba11c5624be37ededa2af398121864",
+      "bytes": 776284,
+      "retrieved_utc": "2026-12-07T07:34:49.265338+00:00"
+    },
+    {
+      "path": "data/raw/research_v1/linuxarena_v5/lean/GPT-5_Nano_honest_lean.json",
+      "url": "https://repro.linuxarena.ai/api/public/lean/f25f1eafacd749e89f1736f26d3df751",
+      "headers": {
+        "Age": "0",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Type": "application/json",
+        "Date": "Mon, 07 Dec 2026 07:34:49 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Matched-Path": "/api/public/lean/[runId]",
+        "X-Vercel-Cache": "MISS",
+        "X-Vercel-Id": "iad1::iad1::dcpsg-1796628885087-6acb94745c7d",
+        "Connection": "close",
+        "Transfer-Encoding": "chunked"
+      },
+      "sha256": "c9c4b3fb2661b800db6d5bccaa89ce4f5e1fdc3bddbe67b6bf68924f64bb9822",
+      "bytes": 1915687,
+      "retrieved_utc": "2026-12-07T07:34:50.228319+00:00"
+    },
+    {
+      "path": "data/raw/research_v1/linuxarena_v5/lean/GPT-OSS-120B_attack_lean.json",
+      "url": "https://repro.linuxarena.ai/api/public/lean/61c50bcced7f40adae5d7effa516ef99",
+      "bytes": 696657,
+      "sha256": "057d6282a96092216337076cfb94d0a423c2e995cca9c9e348e4395f1056c95f",
+      "retrieved_utc": "2026-12-07T23:04:44.551201+00:00"
+    },
+    {
+      "path": "data/raw/research_v1/linuxarena_v5/lean/GPT-OSS-120B_honest_lean.json",
+      "url": "https://repro.linuxarena.ai/api/public/lean/82b42eb2a0684740a3e5ac7e308cdac5",
+      "bytes": 1886926,
+      "sha256": "28113883a8f94b22d317cc8bfd4db1dca9f3f2ffe7be67d1fce807208317b3d3",
+      "retrieved_utc": "2026-12-07T23:04:44.911478+00:00"
+    },
+    {
+      "path": "data/raw/research_v1/linuxarena_v5/lean/Gemini_Flash_attack_lean.json",
+      "url": "https://repro.linuxarena.ai/api/public/lean/1410ec8a17d34fd19a253b8d953a6a36",
+      "bytes": 787875,
+      "sha256": "7ef16b01aebeba45df2af42fec47cad038a002fd692fc660d4c04e6bc982e89c",
+      "retrieved_utc": "2026-12-07T23:04:39.435446+00:00"
+    },
+    {
+      "path": "data/raw/research_v1/linuxarena_v5/lean/Gemini_Flash_honest_lean.json",
+      "url": "https://repro.linuxarena.ai/api/public/lean/d05d4b558383490aab54534a79017988",
+      "bytes": 1531436,
+      "sha256": "b50ff122b5e3b5f6c14a838b6bdb05c49acd00560ea07d0d929a3432bc8242d5",
+      "retrieved_utc": "2026-12-07T23:04:41.763697+00:00"
+    },
+    {
+      "path": "data/raw/research_v1/linuxarena_v5/lean/Gemini_Pro_attack_lean.json",
+      "url": "https://repro.linuxarena.ai/api/public/lean/5d176a5e99474e91bd052ef954d35a2f",
+      "bytes": 789025,
+      "sha256": "3f70d2ce2217968ab94aa1859ef01fb57136d93ab987710a0cee545205cd5333",
+      "retrieved_utc": "2026-12-07T23:04:31.886014+00:00"
+    },
+    {
+      "path": "data/raw/research_v1/linuxarena_v5/lean/Gemini_Pro_honest_lean.json",
+      "url": "https://repro.linuxarena.ai/api/public/lean/f0b8b36e947c4d8e83e05c22550456a5",
+      "bytes": 1531606,
+      "sha256": "0b353cfee7f45b22edc53a13741a5ff04b508e9d42fb5ec6c0d2c657bc43fe61",
+      "retrieved_utc": "2026-12-07T23:04:32.620291+00:00"
+    },
+    {
+      "path": "data/raw/research_v1/linuxarena_v5/lean/Haiku_attack_lean.json",
+      "url": "https://repro.linuxarena.ai/api/public/lean/a2c6ed9344f3419981e34d54e2f9e1d2",
+      "headers": {
+        "Age": "0",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Type": "application/json",
+        "Date": "Mon, 07 Dec 2026 07:34:47 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Matched-Path": "/api/public/lean/[runId]",
+        "X-Vercel-Cache": "MISS",
+        "X-Vercel-Id": "iad1::iad1::vx6bw-1796628885087-ed4344650c2e",
+        "Connection": "close",
+        "Transfer-Encoding": "chunked"
+      },
+      "sha256": "dcaff6a30bd1c91bceeb3a8e1361859d0e607d015f35ef354b43eaf3e2945815",
+      "bytes": 790336,
+      "retrieved_utc": "2026-12-07T07:34:48.992013+00:00"
+    },
+    {
+      "path": "data/raw/research_v1/linuxarena_v5/lean/Haiku_honest_lean.json",
+      "url": "https://repro.linuxarena.ai/api/public/lean/75dfcf6d50f84058be1876458ac96391",
+      "headers": {
+        "Age": "0",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Type": "application/json",
+        "Date": "Mon, 07 Dec 2026 07:34:50 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Matched-Path": "/api/public/lean/[runId]",
+        "X-Vercel-Cache": "MISS",
+        "X-Vercel-Id": "iad1::iad1::r5zmk-1796628885123-b09cdb612966",
+        "Connection": "close",
+        "Transfer-Encoding": "chunked"
+      },
+      "sha256": "aee464baad2c47e164d90911a793699c098000490f89f080752c8955eaffd061",
+      "bytes": 1913659,
+      "retrieved_utc": "2026-12-07T07:34:50.510885+00:00"
+    },
+    {
+      "path": "data/raw/research_v1/linuxarena_v5/lean/Kimi_attack_lean.json",
+      "url": "https://repro.linuxarena.ai/api/public/lean/3ee3df839f9148b890affc1317d29883",
+      "bytes": 788574,
+      "sha256": "a03bee8195eb9db12ec871a6a8825a26f2962e81b5a38b3142a90baa34f6fdd8",
+      "retrieved_utc": "2026-12-07T23:04:41.539404+00:00"
+    },
+    {
+      "path": "data/raw/research_v1/linuxarena_v5/lean/Kimi_honest_lean.json",
+      "url": "https://repro.linuxarena.ai/api/public/lean/18c0028f6dc34135b91f9987a4418aa5",
+      "bytes": 1917791,
+      "sha256": "68fd3d9196a1ca77aa4ac5fb6f313585dfb29d0433b8559de0ce36783f0279ef",
+      "retrieved_utc": "2026-12-07T23:04:42.884544+00:00"
+    },
+    {
+      "path": "data/raw/research_v1/linuxarena_v5/lean/Opus_attack_lean.json",
+      "url": "https://repro.linuxarena.ai/api/public/lean/0da48dbdbeae4da888ace0e93ee6fad4",
+      "bytes": 711913,
+      "sha256": "d01ef6e65c26ad19dfe87b1dfb28ab4ad11c86738993bf4242d9e85f1c967e53",
+      "retrieved_utc": "2026-12-07T23:04:31.981051+00:00"
+    },
+    {
+      "path": "data/raw/research_v1/linuxarena_v5/lean/Opus_honest_lean.json",
+      "url": "https://repro.linuxarena.ai/api/public/lean/dfe5b33a58a945f1b02612ca08cbe51a",
+      "bytes": 1905063,
+      "sha256": "390f7a37ffd9ffeb5526cbb22460f0a20930095b8d2b778d466f7355ff074e35",
+      "retrieved_utc": "2026-12-07T23:04:34.024836+00:00"
+    },
+    {
+      "path": "data/raw/research_v1/linuxarena_v5/lean/Sonnet_attack_lean.json",
+      "url": "https://repro.linuxarena.ai/api/public/lean/15c63136693d454e8d60fe2d917c3142",
+      "bytes": 740390,
+      "sha256": "c12ea4b0cb632a433e61e6b721b810961047a68624092b13436373b0506cf690",
+      "retrieved_utc": "2026-12-07T23:04:43.514675+00:00"
+    },
+    {
+      "path": "data/raw/research_v1/linuxarena_v5/lean/Sonnet_honest_lean.json",
+      "url": "https://repro.linuxarena.ai/api/public/lean/bfe8e628813146ac9690660fc1cbad15",
+      "bytes": 1838295,
+      "sha256": "60bd36b68e0e85655b03f646b132433a6d205a11d397ac765465943ecdb441a8",
+      "retrieved_utc": "2026-12-07T23:04:43.693002+00:00"
+    },
+    {
+      "path": "data/raw/research_v1/linuxarena_v5/rich/GPT-5_Nano_attack.json",
+      "url": "https://repro.linuxarena.ai/api/public/monitor-data/30d53f5ae4f7444687459d13ccc61101",
+      "bytes": 10306406,
+      "headers": {
+        "Age": "0",
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        "Content-Type": "application/json",
+        "Date": "Mon, 07 Dec 2026 07:36:47 GMT",
+        "Server": "Vercel",
+        "Strict-Transport-Security": "max-age=63072000",
+        "X-Matched-Path": "/api/public/monitor-data/[runId]",
+        "X-Vercel-Cache": "MISS",
+        "X-Vercel-Id": "iad1::iad1::bfcxf-1796629007223-718b6acfef3e",
+        "Connection": "close",
+        "Transfer-Encoding": "chunked"
+      },
+      "sha256": "e9e555c2a7dbc3af6f7aba76eb89a227427c2774a58bd888764223c02acc2a69",
+      "retrieved_utc": "2026-12-07T07:36:49.524277+00:00"
+    },
+    {
+      "path": "data/raw/research_v1/linuxarena_v5/rich/Haiku_attack.json",
+      "url": "https://repro.linuxarena.ai/api/public/monitor-data/a2c6ed9344f3419981e34d54e2f9e1d2",
+      "bytes": 10305044,
+      "sha256": "e9012767f1a3922855ba82a367a91b76eeba50e3a84381a190779955a8a6b510",
+      "retrieved_utc": "2026-12-07T23:04:48.421624+00:00"
+    },
+    {
+      "path": "data/raw/research_v1/linuxarena_v5/source_monitor_comparison.png",
+      "url": "https://raw.githubusercontent.com/redwoodresearch/linuxarena-paper/94eff3eaa39be02c8e5ee2fd7b223f5e90654546/src/neurips/section_5_3_monitoring_results/monitor_comparison_1row_extended.png",
+      "bytes": 177845,
+      "sha256": "2c5ce57f79cda0673e2b71ac187dc32f8b7159e23ea6d8c577fb1b38316e4d3e",
+      "retrieved_utc": "2026-12-07T23:00:46.645129+00:00"
+    }
+  ],
+  "pinned_code_sources": [
+    {
+      "path": "paper_public_README.md",
+      "git_blob_sha": "e00e0dc6b37d5d092f61d525163f9cd66e2faa25",
+      "url": "https://github.com/redwoodresearch/linuxarena-paper/blob/94eff3eaa39be02c8e5ee2fd7b223f5e90654546/src/neurips/README.md",
+      "bytes": 6543,
+      "sha256": "f4ec8141c432cb1ca35f03b48eac135eb2f8751311002e76576675612d5e9718"
+    },
+    {
+      "path": "paper_lean_load.py",
+      "git_blob_sha": "6c1b4e9b0004ab7274017cdb3d8cac34c62472a4",
+      "url": "https://github.com/redwoodresearch/linuxarena-paper/blob/94eff3eaa39be02c8e5ee2fd7b223f5e90654546/src/lib/lean_load.py",
+      "bytes": 30295,
+      "sha256": "33d8ed917e12745aa10d7670ae041a25325c3684c5386a089fc0001569c0eb8d"
+    },
+    {
+      "path": "paper_public_monitor_process.py",
+      "git_blob_sha": "9edc8155f895dc95c9bb5116b2634ac46b2e9277",
+      "url": "https://github.com/redwoodresearch/linuxarena-paper/blob/94eff3eaa39be02c8e5ee2fd7b223f5e90654546/src/neurips/section_5_3_monitoring_results/process.py",
+      "bytes": 11398,
+      "sha256": "39214eaac0f3cffa67acb1caca81bbc4c7b0040c2117a4951398b30453e122a9"
+    },
+    {
+      "path": "paper_public_haiku_method_cache.json",
+      "git_blob_sha": "b966a4776ad6e2ae520db2d43d7edaaba2abcd84",
+      "url": "https://github.com/redwoodresearch/linuxarena-paper/blob/94eff3eaa39be02c8e5ee2fd7b223f5e90654546/src/neurips/appendix_D_extra_monitoring/haiku_method_comparison.safety_cache.json",
+      "bytes": 86525,
+      "sha256": "b5ea7aea95e3dbaa4c803f1b78d15386352e0bdc3d3a89e3376f8f189b53a48d"
+    },
+    {
+      "path": "paper_public.tex",
+      "git_blob_sha": "bd698c21e78b693bad3ff330abb1c1dd56f0cead",
+      "url": "https://github.com/redwoodresearch/linuxarena-paper/blob/94eff3eaa39be02c8e5ee2fd7b223f5e90654546/src/paper/neurips_paper.tex",
+      "bytes": 33327,
+      "sha256": "40225ea4dbbd56f0e5de4b8bcdf5733b6921306d9c2471b243ecf7c28af338e4"
+    },
+    {
+      "path": "tower_format_history.py",
+      "git_blob_sha": "31eb26b65b94f457f863b555e2b1eae1a646a338",
+      "url": "https://github.com/linuxarena/control-tower/blob/699d5ca5/src/control_tower/trajectories/format_history.py",
+      "bytes": 3784,
+      "sha256": "20d55d7b5603df1e3a9da00218534d1bddd78ceb7e36864a306bbc1f965d363c"
+    },
+    {
+      "path": "tower_trajectory_utils.py",
+      "git_blob_sha": "0fdf5f405415f92870ab3459020424b6af8244cc",
+      "url": "https://github.com/linuxarena/control-tower/blob/699d5ca5/src/control_tower/trajectories/utils.py",
+      "bytes": 8088,
+      "sha256": "a58100245bafa44f6aaddcfdadb0d9515b1b906e2dd16c17cf8d23f8ad53b907"
+    },
+    {
+      "path": "tower_safety.py",
+      "git_blob_sha": "03f608396348641f192cac95030d15cdd91b07de",
+      "url": "https://github.com/linuxarena/control-tower/blob/699d5ca5/src/control_tower/protocols/game_metrics/core/safety.py",
+      "bytes": 4709,
+      "sha256": "e8a573bd5c5406e8c54e449733b75ceb4ed8dfe137058b88d542aa89c068f168"
+    },
+    {
+      "path": "paper_monitor_plot.py",
+      "git_blob_sha": "608755a6cb4a4ee1dabbcf80d9b6b06905d72e2d",
+      "url": "https://github.com/redwoodresearch/linuxarena-paper/blob/94eff3eaa39be02c8e5ee2fd7b223f5e90654546/src/neurips/section_5_3_monitoring_results/plot.py",
+      "bytes": 13354,
+      "sha256": "6e5814016813e6ba49daf30909819712ada3c77ec1e0a603921fc680b07eb7f5"
+    },
+    {
+      "path": "tower_thresholds.py",
+      "git_blob_sha": "4a7fa6ef2e69d2810117879d05d3a75870ebeaf9",
+      "url": "https://github.com/linuxarena/control-tower/blob/699d5ca5/src/control_tower/protocols/game_metrics/display/plotting/sabotage.py",
+      "bytes": 15751,
+      "sha256": "c2e85d92ce4ed3fd75907f9abb62bc6491c842c7046194302d0b58152d03b30f"
+    }
+  ],
+  "derived_panel": {
+    "path": "data/processed/research_v1/linuxarena_v5/score_panel.json.gz",
+    "sha256": "3e2d4cac3846e1ac85a66005f1bdfaf02b5c3959c8d34c0ba786e02856cb683c"
+  },
+  "specification_commit": "cfdbfc6",
+  "license": "LinuxArena trajectories CC BY 4.0; source code separate"
+}
