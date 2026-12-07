@@ -1,0 +1,162 @@
+[
+  {
+    "original": "results/research_v1/technical_note.pdf",
+    "archived": "results/research_v1/technical_note_versions/v1/technical_note.pdf",
+    "sha256": "4968aa94e8af8a0a9394f4c722922538b8e99728e2811f9e9cb41367d259730d"
+  },
+  {
+    "original": "scripts/research_note.py",
+    "archived": "results/research_v1/technical_note_versions/v1/research_note.py",
+    "sha256": "3ad3cba8ab7863ce96ec36510ee6365ce918922569395f39676cbdff5a75a29a"
+  },
+  {
+    "original": "results/research_v1/reproducibility_bundle.zip",
+    "archived": "results/research_v1/technical_note_versions/v1/reproducibility_bundle.zip",
+    "sha256": "3e2b37d0f273a5346b4ba524322e68ac79b7460c48573521c5b275f7b9b185a0"
+  },
+  {
+    "original": "results/research_v1/reports/package_manifest.json",
+    "archived": "results/research_v1/technical_note_versions/v1/package_manifest.json",
+    "sha256": "c39a15dc60b12583664db2c07fd43ac0b40e56481893addcb92417c2c5adf600"
+  },
+  {
+    "path": "results/research_v1/tables/alternatives.csv",
+    "sha256": "5ec62f26614662bed91c3137ba17d6cb53dbeff6d3f191b5a29ce59fc62d0fd6"
+  },
+  {
+    "path": "results/research_v1/tables/analytical_reference.csv",
+    "sha256": "554f0cc732684404adad2afed2db293d0f61e5f1c81c2183ea164abc476203ac"
+  },
+  {
+    "path": "results/research_v1/tables/attack_identity.csv",
+    "sha256": "06b3c1bac8ff56298b3943cf5a1901e2411e5254f82dfa583d585f46cd3f544f"
+  },
+  {
+    "path": "results/research_v1/tables/box_cost_certificates.csv",
+    "sha256": "c890a84403c58fa3d3bf820ea6704d316a303ca1d32d4edf3a134c5a670b943c"
+  },
+  {
+    "path": "results/research_v1/tables/breakdown_brackets.csv",
+    "sha256": "37b3e76d20029d5c1b1d387514821e777cf189ca7f6833241b32ff65b1be9319"
+  },
+  {
+    "path": "results/research_v1/tables/cluster_stability.csv",
+    "sha256": "733b3c36e4f5f5979fb83a741f637952f1262779af998b04efc6d23c10b7e5d2"
+  },
+  {
+    "path": "results/research_v1/tables/cluster_stability_summary.csv",
+    "sha256": "813cbb90bb4d5e4fbc851261ee0bcc7b51483a8c47583b2e9642e825bbce1d34"
+  },
+  {
+    "path": "results/research_v1/tables/composition_deletions.csv",
+    "sha256": "ee35b5d19418e8f79d332a347ce77b5d02138eafc42263e62fc7bd15deb2f6f7"
+  },
+  {
+    "path": "results/research_v1/tables/cost.csv",
+    "sha256": "e86fe4d58c09354057554a2be478660511616fcbac6645a53cb56336b808787c"
+  },
+  {
+    "path": "results/research_v1/tables/coverage_summary.csv",
+    "sha256": "3e9a134d77d1d96297bc1b9b86c3f91a2d93fdcb19299c4ad349627c24ffaa84"
+  },
+  {
+    "path": "results/research_v1/tables/descriptive_spearman.csv",
+    "sha256": "356d8db1cae8703fd5617976dd019c40c2d3c5a84230beafd600efd9d82a76a6"
+  },
+  {
+    "path": "results/research_v1/tables/external_attack_identity.csv",
+    "sha256": "af92f0d1e769bccd97042f7be8c68c6670a8b991062342018cf765a1aee3913a"
+  },
+  {
+    "path": "results/research_v1/tables/external_comparisons.csv",
+    "sha256": "3e6470123b616e32a0d3269b2015a89ca9089f7932067da1c246da3f0bbd05b1"
+  },
+  {
+    "path": "results/research_v1/tables/external_honest_identity.csv",
+    "sha256": "72a0f3df947e14f0cb00320d3a1c6d8703845f8779ba6b4f8b4f981465468f9a"
+  },
+  {
+    "path": "results/research_v1/tables/external_inventory.csv",
+    "sha256": "cc60f79c31e4ec1536acee18d914a589f8187da9c63071e6f74b7e71a4d9a950"
+  },
+  {
+    "path": "results/research_v1/tables/external_summary.csv",
+    "sha256": "b154273a5f604b963eec74ce697d8666b15ba35367092bb6cce2cf7c66375aef"
+  },
+  {
+    "path": "results/research_v1/tables/failed_attempt_recognition_alternative.csv",
+    "sha256": "ff30567a5e0a28882df5c117bb4b3c42b558e62bb69fa6a04e57e282b1545ba6"
+  },
+  {
+    "path": "results/research_v1/tables/figure_monitor_aliases.csv",
+    "sha256": "e3b05ebeb0853e01fc3787dd4a716317fcdc07de00fd9b93b2c92d188e3b2f33"
+  },
+  {
+    "path": "results/research_v1/tables/figure_register.csv",
+    "sha256": "02eb754eb310c1c9121830b004e0f1f39ccef0f842e0753a38dcae154c35ce8c"
+  },
+  {
+    "path": "results/research_v1/tables/honest_identity.csv",
+    "sha256": "35cdd2d9408e53bb5e68c7175b506fada53be47b3fce64cb3272d184f826bdd7"
+  },
+  {
+    "path": "results/research_v1/tables/joint_frontiers.csv",
+    "sha256": "8e653cb96576de325e6d7fc7c9b663ee205d981f94d80982d5f8909958f98fe3"
+  },
+  {
+    "path": "results/research_v1/tables/joint_shared_q_frontiers.csv",
+    "sha256": "663110c874eaae56611314e3e89a4a4c8481e219cd6d61e49db7b4f2c0d42f89"
+  },
+  {
+    "path": "results/research_v1/tables/monitor_inventory.csv",
+    "sha256": "91b60aa1a92b6da362d22964cbc69a197955eba60054c2dca14594df2dd3a7af"
+  },
+  {
+    "path": "results/research_v1/tables/nominal.csv",
+    "sha256": "572235213214832b90af142b9a6f839d7d30f08893733fe4fa16e638d3615e81"
+  },
+  {
+    "path": "results/research_v1/tables/pairs.csv",
+    "sha256": "c659fba4c81265fb930429d71694582b5af5ea395b05dc6cd521473e6250dabc"
+  },
+  {
+    "path": "results/research_v1/tables/prevalence_accounting.csv",
+    "sha256": "77d8ced205c61d3c3322ddc8b331e59d60614f53dbc5a7b026395d256f6fa789"
+  },
+  {
+    "path": "results/research_v1/tables/recognition.csv",
+    "sha256": "8e02657db8700f76ea27ba545182523c28365284d5b6ee8121f830b1e916fb48"
+  },
+  {
+    "path": "results/research_v1/tables/recognition_refinement.csv",
+    "sha256": "d6f9c79a96af0fc2018b95d2b461dfad42ba67b1e8ea8da91153e6bd3e6826e6"
+  },
+  {
+    "path": "results/research_v1/tables/restricted_cost_witnesses.csv",
+    "sha256": "a0b2034f9f1e2559b19d0bdb195c30fbf652a2ae6a207c09838893a8049dd61b"
+  },
+  {
+    "path": "results/research_v1/tables/stability_selected_pairs.csv",
+    "sha256": "67cf76af2556d14f255e07a4b99298150ce8a9579f99b34c0036337ebd0f019d"
+  },
+  {
+    "path": "results/research_v1/tables/structural_features.csv",
+    "sha256": "15135e3bd69668ceca9bcb952c18c34bf3c80cff74184e681973ea98977720d5"
+  },
+  {
+    "path": "results/research_v1/tables/structural_group_summary.csv",
+    "sha256": "b13a7f42f6411a0ef65116e24ac91084768189c7be2b915ee571d41c058dd5b5"
+  },
+  {
+    "path": "results/research_v1/tables/threshold_endpoints.csv",
+    "sha256": "203087022acf40224155bc8fbcfb1d5d03ea4c7eeaaf99b016ceade7861c60a1"
+  },
+  {
+    "path": "results/research_v1/tables/uniform_recognition.csv",
+    "sha256": "b62f5845b83be60096bbf14c4519c03dec7e2c14e7594a2b7fe21536d9b98c12"
+  },
+  {
+    "path": "results/research_v1/tables/uniform_recognition_invariance.csv",
+    "sha256": "3346f51317e0ef9fd3f7902104c32b10afe7973454f941f85e4b42a696863181"
+  }
+]

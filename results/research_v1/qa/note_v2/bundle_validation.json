@@ -1,0 +1,32 @@
+{
+  "bundle_sha256": "79d08bbfd8c04a7faed1a83c1bb1bdd1b5565d0e38ec5714546041ee963a6b96",
+  "verified_manifest_entries": 147,
+  "checks": [
+    {
+      "command": [
+        "-m",
+        "pytest",
+        "tests/test_research_v1.py",
+        "-q"
+      ],
+      "output": "....................                                                     [100%]\n20 passed in 6.86s"
+    },
+    {
+      "command": [
+        "scripts/research_note_review.py"
+      ],
+      "output": "Headline claims and the separate-versus-joint example verified"
+    },
+    {
+      "command": [
+        "scripts/research_note.py"
+      ],
+      "output": "Wrote technical_note.pdf"
+    }
+  ],
+  "pages": 2,
+  "regenerated_pdf_text_identical": true,
+  "scientific_csv_tables_unchanged": 35,
+  "full_systematic_study_rerun": false,
+  "scope": "Focused review validation; numerical study unchanged"
+}

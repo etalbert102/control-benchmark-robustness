@@ -1,0 +1,54 @@
+{
+  "scope": "Author-side note claim audit; not independent peer review or a new theorem audit",
+  "counts": {
+    "0.9": {
+      "robust": 126,
+      "reversal": 10
+    },
+    "0.5": {
+      "robust": 102,
+      "reversal": 34
+    },
+    "0.25": {
+      "robust": 67,
+      "reversal": 69
+    },
+    "K2": {
+      "robust": 46,
+      "reversal": 36,
+      "unresolved": 54
+    }
+  },
+  "joint_example": {
+    "A": "simple@gpt-5.4-nano-none",
+    "B": "strong@gpt-5.4-nano-none",
+    "budget": 0.005,
+    "K": 1.5,
+    "epsilon": 0.5,
+    "cost_only_lower": 0.005077094272396736,
+    "recognition_only_lower": 0.01041448853473144,
+    "joint_feasible_margin": -0.003417118645402069,
+    "witness_mask": 3,
+    "cost_max_min": 1.5,
+    "cost_action_weighted_mean": 1.0,
+    "min_q": 0.5,
+    "max_q": 1.0,
+    "direct_replay": {
+      "simple@gpt-5.4-nano-none": {
+        "safety": 0.048644581180311515,
+        "effort": 0.005000000000000001,
+        "threshold": 95.0,
+        "boundary_share": 0.08613804004214964
+      },
+      "strong@gpt-5.4-nano-none": {
+        "safety": 0.052061699825713584,
+        "effort": 0.005,
+        "threshold": 78.0,
+        "boundary_share": 0.5512894736842109
+      }
+    }
+  },
+  "method": "Regenerated the already-selected joint witness and replayed it with the historical reconstruction and an explicit source-safety calculation",
+  "paid_cost_usd": 0,
+  "model_calls": 0
+}

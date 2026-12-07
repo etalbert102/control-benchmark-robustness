@@ -51,6 +51,7 @@ def main():
         "results/research_v1/figures/*.png",
         "results/research_v1/technical_note.pdf",
         "results/research_v1/recognition_witnesses.npz",
+        "results/research_v1/technical_note_joint_witness.npz",
     ]:
         add(pattern)
     # Include only research-phase documents; historical reports refer to unrelated data.
@@ -60,6 +61,7 @@ def main():
         "analysis_specification.md",
         "statistical_uncertainty.md",
         "research_red_team.md",
+        "technical_note_review.md",
         "publication_readiness.md",
         "empirical_research_report.md",
         "research_reproducibility.md",

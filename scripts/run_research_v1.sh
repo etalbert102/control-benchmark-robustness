@@ -18,5 +18,6 @@ export OMP_NUM_THREADS=1
 .venv/bin/python scripts/research_joint.py
 .venv/bin/python scripts/research_figures.py
 .venv/bin/python scripts/research_report.py
+.venv/bin/python scripts/research_note_review.py
 .venv/bin/python scripts/research_note.py
 .venv/bin/python scripts/research_verify.py

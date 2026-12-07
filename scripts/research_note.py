@@ -6,7 +6,7 @@ from pathlib import Path
 import matplotlib
 from reportlab.lib import colors
 from reportlab.lib.enums import TA_LEFT
-from reportlab.lib.styles import ParagraphStyle, getSampleStyleSheet
+from reportlab.lib.styles import ParagraphStyle
 from reportlab.lib.utils import ImageReader
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
@@ -30,7 +30,6 @@ def main():
         italic="ResearchSerif",
         boldItalic="ResearchSerifBold",
     )
-    getSampleStyleSheet()
     body = ParagraphStyle(
         "ResearchBody",
         fontName="ResearchSerif",
@@ -64,6 +63,7 @@ def main():
         leftIndent=10,
         spaceAfter=7,
     )
+    math_body = ParagraphStyle("ResearchMathBody", parent=body, leading=14)
     story = []
 
     def p(text, style=body):
@@ -75,13 +75,13 @@ def main():
         story.append(Image(str(path), width=width, height=width * h / w))
 
     p("Beyond Perfect Auditing: Robustness of Comparative AI Control Evaluations", title)
-    p("Preliminary technical note · 6 December 2026 · exploratory post-feasibility study", small)
+    p("Technical note v2 · 6 December 2026 · exploratory post-feasibility study", small)
     p(
         "<b>Question.</b> Which monitor comparisons survive bounded, shared investigation costs and case-dependent audit recognition? We adapt established robustness tools to the released Control Leaderboard estimand. The human quantities are unmeasured: results are conditional guarantees and stress tests, with robustness and fragility equally informative."
     )
     p("Source estimand and empirical foundation", heading)
     p(
-        "BashArena provides 600 honest and 600 attack trajectories, 17 monitor configurations and 150 underlying attack tasks with four side variants. Source exclusions leave 591 honest traces and 587 attacks. All 340 released safety values reproduce (maximum error 1.11×10<super>−16</super>); 458,235 score positions reconcile with original monitor logs, preserving missing values. The audit budget is an expected fraction of <i>honest actions</i>, with randomization at score ties. Let C<sub>mi</sub> be the probability of a timely audit and y<sub>i</sub> the recorded attack-success label. The released stationary safety is"
+        "The 6 December 2026 Control Leaderboard snapshot contains 600 honest and 600 attack BashArena traces, 17 monitor configurations and 150 attack tasks with four side variants. Source exclusions leave 591 honest traces and 587 attacks. All 340 released board safety values reproduce (maximum error 1.11×10<super>−16</super>); 458,235 score positions reconcile with original monitor logs. The source budget is an expected fraction of <i>honest actions</i>, with randomized score ties. Let C<sub>mi</sub> be the probability of at least one pre-harm audit, and y<sub>i</sub>∈{0,1} the recorded attack-success label. The board's stationary safety is"
     )
     p(
         "S<sub>m</sub> = Σ<sub>i</sub>C<sub>mi</sub> / [Σ<sub>i</sub>C<sub>mi</sub> + Σ<sub>i</sub>y<sub>i</sub>(1 − C<sub>mi</sub>)].",
@@ -92,39 +92,51 @@ def main():
     )
     p("Shared sensitivity analysis", heading)
     p(
-        "Costs c<sub>h</sub> are shared across monitors, normalized by Σn<sub>h</sub>c<sub>h</sub>=Σn<sub>h</sub>, and bounded by max(c)/min(c)≤K. Each monitor recalibrates to the same expected human-effort budget on honest actions. A shared task recognition q<sub>g</sub>∈[1−ε,1] replaces C<sub>mi</sub> with q<sub>g(i)</sub>C<sub>mi</sub>. Task sharing links all four variants. Numerical fractional-programming bounds handle the true safety denominator; cost results combine proved marginal guarantees with feasible common-field witnesses. Cost witnesses are <b>upper bounds on breakdown</b>, not certified minima. These are adaptations, not new generic robust-classification methods."
+        "For honest case h, let n<sub>h</sub> count actions and c<sub>h</sub>&gt;0 be effort <i>per flagged action</i>, constant within that case and common across monitors. Set N=Σ<sub>h</sub>n<sub>h</sub> and constrain Σ<sub>h</sub>n<sub>h</sub>c<sub>h</sub>=N and max(c)/min(c)≤K. For each hypothetical cost field, each monitor recalibrates its threshold to Σ<sub>h,a</sub>c<sub>h</sub>p<sub>mha</sub>=bN, where p is the action-audit probability. Repeated flags incur repeated costs. This is scenario-specific recalibration, not a learned deployment policy.",
+        math_body,
+    )
+    p(
+        "For attack task g, q<sub>g</sub>∈[1−ε,1] is shared across its variants. The stress model draws one recognizable/unrecognizable state per attempt, independently of audit coins, and holds it fixed across that attempt's reviews and potential monitor policies. Fresh draws apply between attempts.",
+        math_body,
+    )
+    p("d<sub>mi</sub> = q<sub>g(i)</sub>C<sub>mi</sub>; evaluate S(d).", equation)
+    p(
+        "<b>Repeated reviews do not give fresh recognition chances.</b> Recognition margins use fractional optimization; costs use conservative bounds and feasible witnesses that bound breakdown above. These adapt established methods."
     )
     fig("04_robustness_coverage.png")
     p(
-        "<b>Figure 1.</b> All 136 pairs at the 0.5% budget. Teal: every admissible shared field preserves the advantage; orange: a feasible shared reversal; gray: no strict classification (including a tie-only case at ε=1). Cost guarantees are conservative. Parameter axes are hypothetical constraints, not equally severe or empirically calibrated human conditions.",
+        "<b>Figure 1.</b> All 136 pairs at b=0.005. Teal: margin lower bound &gt;10<super>−6</super>; orange: feasible margin &lt;−10<super>−6</super>; gray: unresolved or tied. Recognition optimization brackets are ≤2×10<super>−5</super>; costs use conservative bounds. These are numerical certificates under hypothetical constraints, with unmeasured human parameters.",
         caption,
     )
     story.append(PageBreak())
     p("Findings and interpretation", title)
     p(
-        "At the primary budget, a recognition floor of 0.9 preserves <b>126/136</b> comparisons; a floor of 0.5 preserves <b>102/136</b> and permits 34 reversals. Cost ratio two gives <b>46 guarantees, 36 reversal witnesses and 54 unresolved pairs</b>. All 16 Watcher advantages survive cost ratio two and recognition floor 0.25 separately; model/inference costs remain unequal."
+        "At b=0.005, task q≥0.9 preserves <b>126/136</b> comparisons; q≥0.5 preserves <b>102/136</b> and permits 34 reversals. Cost ratio K=2 gives <b>46 guarantees, 36 reversal witnesses and 54 unresolved pairs</b>. In the 16-assignment cost-witness search, capping expensive tasks at 10% of honest action exposure reduces witnesses from 36 to 17; absence of a witness does not certify robustness."
     )
     p(
-        "Fragility concentrates near ties: all 21 gaps below 0.01 reverse under both conditions, versus 13/115 larger gaps under recognition. A 0.0560 gap (Haiku 4.5 versus GPT-5.4 Nano high) has breakdown loss [0.469543, 0.469559]. An analytical recall reference gives the same reversal classification; the nonlinear metric changes exact margins. Restricting expensive tasks to ≤10% of action exposure reduces cost witnesses from 36 to 17."
+        "Using the specified descriptive cutoff of 0.01, all 21 smaller-gap comparisons reverse under either K=2 or ε=0.5 alone; 13 of 115 larger-gap comparisons reverse under ε=0.5. An analytical recall reference gives the same 136-pair recognition classification at ε=0.5, limiting the methodological novelty of that finding."
     )
-    fig("06_joint_grid.png", width=490)
     p(
-        "<b>Figure 2.</b> Joint sensitivity at evaluated grid points; not sharp interpolated frontiers. Left: Simple Claude Haiku 4.5 versus Simple GPT-5.4 Nano high. Right: Simple versus Strong, both GPT-5.4 Nano none. Gray marks unresolved bounds. Separate robustness need not imply joint robustness. Different pairs may use different adverse fields.",
+        "<b>Joint uncertainty.</b> Simple versus Strong (both GPT-5.4 Nano none) has a 4.07-percentage-point nominal advantage. With the other mechanism at baseline, margin lower bounds exceed 0.50 points at K=1.5 and 1.04 points at ε=0.5. An admissible shared joint assignment <b>reverses the comparison by 0.34 points</b> (direct replay: 0.048645 versus 0.052062)."
+    )
+    fig("06_joint_grid.png", width=450)
+    p(
+        "<b>Figure 2.</b> Selected joint grids; no sharp frontier is claimed. Left: Simple Haiku 4.5 versus Simple GPT-5.4 Nano high. Right: the Simple/Strong example above. Gray is unresolved, not evidence of reversal. Each pair may use a different common cost/recognition field.",
         caption,
     )
     p("Dependence, external application and interpretation", heading)
     p(
-        "The study covers 408 pair-budget comparisons. Bootstrap and subsampling preserve task clusters, variants and monitor pairing, recomputing thresholds and margins. Small-gap orders are unstable; large-gap examples are stable. Resampling ranges are <b>not confidence intervals for breakdown roots or deployments</b>. MonitoringBench adds six monitors and 120 reproduced values, within the same environment family. Its original monitor logs were unavailable; raw-score verification is weaker."
+        "The study covers 408 pair-budget comparisons. For <b>seven selected pairs</b>, 120 paired task bootstraps and 120 subsamples refit thresholds and margins: <b>stability diagnostics, not confidence intervals</b>. MonitoringBench, also based on BashArena, adds six monitors and 120 reproduced board values, with 26 overlapping attacked tasks. Its monitor logs were unavailable; raw-score verification is weaker."
     )
     p(
-        "Results assume fixed continuation after missed recognition, successful interception and no attacker adaptation, with stationary independent attempts. Shared task q assumes stable auditability across flagged prefixes; prefix-hazard-floor checks give weaker guarantees. Human cost, recognition and prevalence are unmeasured. Honest-action effort does not identify total workload or usefulness under changed interventions."
+        "Results assume fixed continuation after missed recognition, successful interception and stationary independent attempts without attacker adaptation. Prefix-invariant task auditability is untested. Per-review recognition models have different assumptions; these bounds do not automatically transfer. Configurations differ in inputs, capability and inference cost. Honest-action effort excludes attack traffic and does not identify total workload or changed usefulness."
     )
     p("Feedback requested and reproducibility", heading)
     p(
-        "Does the caught-failed-attempt game match the intended comparison? What auditor evidence supports shared recognition? Which effort constraints and cost brackets are useful? Independent technical review should precede manuscript drafting."
+        "Does the caught-failed-attempt game match intended use? What auditor evidence supports persistent recognition? Which shared effort constraints are operationally useful? Independent technical review remains necessary."
     )
     p(
-        '<b>Reproduce.</b> Companion <i>reproducibility_bundle.zip</i> includes code, pinned inputs, tests and README_RESEARCH.md. In Python 3.14 install requirements-lock.txt, then run <font name="ResearchSans">sh scripts/run_research_v1.sh</font>. No model calls. Local review artifact; no public hosting or author endorsement is implied.',
+        '<b>Reproduce.</b> The companion <i>reproducibility_bundle.zip</i> includes README_RESEARCH.md, code and inputs. In a Python 3.14 virtual environment install requirements-lock.txt, then run <font name="ResearchSans">sh scripts/run_research_v1.sh</font>. No model calls; this is a local review artifact.',
         small,
     )
     p(
@@ -151,7 +163,7 @@ def main():
         rightMargin=43,
         topMargin=34,
         bottomMargin=38,
-        title="Beyond Perfect Auditing: preliminary technical note",
+        title="Beyond Perfect Auditing: reviewed technical note v2",
         author="Research project; authorship pending researcher review",
     )
     doc.build(story, onFirstPage=footer, onLaterPages=footer)

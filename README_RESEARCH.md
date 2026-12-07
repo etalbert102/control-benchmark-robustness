@@ -2,6 +2,8 @@
 
 Start with [empirical report](docs/empirical_research_report.md), [two-page note](results/research_v1/technical_note.pdf) and [publication assessment](docs/publication_readiness.md). This is a conditional fixed-trace evaluation study; human oversight parameters are unmeasured. No full manuscript has been drafted.
 
+The technical note is version 2 after an [author-side claim and exposition review](docs/technical_note_review.md). Version 1 and its companion archive are preserved under `results/research_v1/technical_note_versions/v1/`. Scientific comparison tables are unchanged.
+
 The original feasibility results and raw artifacts are retained. New outputs live under `results/research_v1/`. The post-feasibility specification was committed as `6cca40b` before systematic analysis. It is not a preregistration. All 136 primary monitor pairs are covered at three budgets; no pair was selected for producing a reversal.
 
 Key documents: [foundation](docs/empirical_foundation.md), [formal methodology](docs/formal_methodology.md), [analysis specification](docs/analysis_specification.md), [uncertainty](docs/statistical_uncertainty.md), [novelty review](literature/research_v1/novelty_review.md), [red team](docs/research_red_team.md), [reproduction status](docs/research_reproducibility.md), [decision log](docs/decision_log.md). Each figure's scientific question and exact source data appear in `results/research_v1/tables/figure_register.csv`.

@@ -1,8 +1,8 @@
 {
   "path": "results/research_v1/reproducibility_bundle.zip",
-  "files": 145,
-  "bytes": 19298864,
-  "sha256": "3e2b37d0f273a5346b4ba524322e68ac79b7460c48573521c5b275f7b9b185a0",
+  "files": 149,
+  "bytes": 19308990,
+  "sha256": "79d08bbfd8c04a7faed1a83c1bb1bdd1b5565d0e38ec5714546041ee963a6b96",
   "no_literature_fulltexts": true,
   "original_global_board_excluded": true
 }
