@@ -40,7 +40,7 @@ Only one implementation slice is active at a time: specification; tested utiliti
 | Slice | Status | Evidence |
 |---|---|---|
 | Specification | Frozen before execution | This file and configs/exploration_v2.json; commit recorded in execution manifest |
-| Utilities and tests | Pending | Nulls, enumeration, model limits, workload and reweighting |
-| Numerical exploration | Pending | Complete per-family tables, witness fields, solver diagnostics |
+| Utilities and tests | Complete | 12 new semantic tests; full suite 51 passed; prior technical-note claim replay passed |
+| Numerical exploration | Ready to run | Specification commit 0598113; utilities tested before new results |
 | Interpretation and figures | Pending | Full distributions, figure data, unsupported cells and limitations |
 | Completion | Pending | Integrity, test results, hashes and commit |
