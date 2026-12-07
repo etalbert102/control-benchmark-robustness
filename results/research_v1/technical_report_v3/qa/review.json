@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "date": "2026-12-06",
+  "scope": "Author-side AI claim and layout review; not human reader testing or peer review",
+  "rendered_and_visually_inspected_pages": {
+    "technical_report.pdf": 8,
+    "technical_note.pdf": 2
+  },
+  "regression_command": ".venv/bin/python -m pytest -q",
+  "regression_result": "71 passed in 8.20s",
+  "lint_command": ".venv/bin/ruff check scripts/technical_report.py",
+  "lint_result": "All checks passed",
+  "pdf_sha256": {
+    "technical_report.pdf": "aa8fb8d95eaed8519911f5d7eb06c2cb5e0288d46adcb2d7c30807835ab94d07",
+    "technical_note.pdf": "ee419af0304c29c583f3890d8c69f04049cac0981745a41eeb3f4cc18c771bc3"
+  },
+  "external_network_links_rechecked": false,
+  "new_empirical_analysis": false
+}

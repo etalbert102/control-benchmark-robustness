@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "protected_prior_files": 560,
+  "all_54_measurement_comparisons_checked": true,
+  "shared_examples_checked": true,
+  "task_support_and_margin_examples_checked": true,
+  "previous_note_unchanged": true,
+  "new_study_execution": false,
+  "source_analysis_commit": "e281800",
+  "pdf_pages": {
+    "technical_report.pdf": 8,
+    "technical_note.pdf": 2
+  },
+  "local_links_checked": {
+    "docs/technical_report.md": 22,
+    "docs/technical_note_v3.md": 2,
+    "README_RESEARCH.md": 29
+  },
+  "files": {
+    "results/research_v1/technical_report_v3/README.md": "25603d57f38e6c7bf82c0d45fcb5ead7a01114cb59750d57a6b2f76f47c0a28b",
+    "results/research_v1/technical_report_v3/figures/comparison_outcomes.pdf": "d3c69257a45bfa450fd8e881077d5df4eba4c96beafd674295870f3ceac7ae4d",
+    "results/research_v1/technical_report_v3/figures/comparison_outcomes.png": "752f82af4a2dc55a686ae8b8dd4a8a78052a10a13c6289cbd9d800216307e1f9",
+    "results/research_v1/technical_report_v3/figures/measurement_comparison.pdf": "4d9e39d78d36490ec35f80a4a9d15d3575cf459c7c709f8be9d359ab0f875163",
+    "results/research_v1/technical_report_v3/figures/measurement_comparison.png": "dcb7dd5e4af81404e1578bc9885caca5e09d5c815ac5703b42f75293451928e9",
+    "results/research_v1/technical_report_v3/tables/comparison_outcomes.csv": "d6695f13795b9a86ccf39c3c0177d1c6710ce8d57132fae609518670063cc393",
+    "results/research_v1/technical_report_v3/tables/measurement_comparison.csv": "511db7bc5485a2853bc6d0057a1ca46ea0bec77255d540a2be5684fe385702ba",
+    "results/research_v1/technical_report_v3/technical_note.pdf": "ee419af0304c29c583f3890d8c69f04049cac0981745a41eeb3f4cc18c771bc3",
+    "results/research_v1/technical_report_v3/technical_report.pdf": "aa8fb8d95eaed8519911f5d7eb06c2cb5e0288d46adcb2d7c30807835ab94d07"
+  },
+  "text_sources": {
+    "docs/technical_report.md": "598e4bc2abcc06453a21b401f83f81546eb7c8a9029a8bc5563d5c6d196157df",
+    "docs/technical_note_v3.md": "84d15eb607e8f4e1c7346bd5039245d3fbd7f9c60a811ca99d664240cbec402c",
+    "scripts/technical_report.py": "2419793a92298550308f1fe684c58a1b6fa8172ddcd44d785d578ac5e1a9512b"
+  },
+  "protected_prior_files_rechecked_after_render": 560
+}

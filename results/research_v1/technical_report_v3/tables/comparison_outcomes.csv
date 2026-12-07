@@ -1,0 +1,9 @@
+condition,preserved,reversal,unresolved
+"Recognition at least 90%
+Equal costs",126,10,0
+"Recognition at least 50%
+Equal costs",102,34,0
+"Cost ratio at most 2
+Perfect recognition",46,36,54
+"Both changes together
+Ratio 2; recognition ≥50%",37,77,22
