@@ -150,4 +150,3 @@ def composition_fields(hg, ag, variants, cfg):
                 np.ones(len(hg)),
                 np.where(np.asarray(variants) == variant, factor, 1.0),
             )
-

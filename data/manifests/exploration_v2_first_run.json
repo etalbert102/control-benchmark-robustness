@@ -1,0 +1,16 @@
+{
+  "execution_commit": "b4707c7aec0d70b5251be28b2cfab2674a570c8a",
+  "elapsed_seconds": 87.61034893989563,
+  "purpose": "Protect first numerical run against changes during pipeline integration; not a second dataset",
+  "sha256": {
+    "results/research_v1/exploration_v2/tables/joint_grid.csv": "76ff5110173135d2b41f81094c8bd0092bf119146a670bf3bbb9a9ec0fea6f6c",
+    "results/research_v1/exploration_v2/tables/composition.csv": "987ea6e8d42a28dfb35b23510b172f33f6666cf496377e746e10c7ff38c4be5a",
+    "results/research_v1/exploration_v2/tables/scenarios.csv": "b1e68183b2fd1faf379a8472031dace315e3a3265d3f4c50bfb5b4088ec7056a",
+    "results/research_v1/exploration_v2/tables/scenario_comparisons.csv": "88a0134cb713da6a6a940cd9f0943a9f3300946f9fd7755a5da65ae809a473d8",
+    "results/research_v1/exploration_v2/tables/scenario_outcomes.csv": "f52f2c348695e2f2973b6f9e67bdd73c65281307bb8f9989e9af2489a103ebce",
+    "results/research_v1/exploration_v2/tables/task_fields.csv": "496b41afe90836a0396b218c8a230ff2df3c17a6f0368f3349d6d61f075481bb",
+    "results/research_v1/exploration_v2/tables/composition_weights.csv": "269297388590759fab7363f34a08808ba5939beeeae52039500935eba2a0ee56",
+    "results/research_v1/exploration_v2/tables/workload.csv": "2860cc65b547f87512ae9daf02839d02fdd6991e90602c2d46b25f849f73a0f6",
+    "results/research_v1/exploration_v2/tables/policies.csv": "b0f259f8318a9db4c19a807c2286207a9a3641fbb73c9e728a9cf0577498102b"
+  }
+}

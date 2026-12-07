@@ -29,6 +29,18 @@ from research_v1.recognition import solve
 
 ROOT = Path("results/research_v1/exploration_v2")
 TABLES = ROOT / "tables"
+NUMERICAL_FILES = {
+    "joint_grid.csv",
+    "policies.csv",
+    "scenario_outcomes.csv",
+    "workload.csv",
+    "task_fields.csv",
+    "scenarios.csv",
+    "scenario_comparisons.csv",
+    "composition.csv",
+    "composition_weights.csv",
+    "joint_witness_q.npz",
+}
 
 
 def protected_integrity():
@@ -332,7 +344,7 @@ def main():
                 bytes=p.stat().st_size, sha256=hashlib.sha256(p.read_bytes()).hexdigest()
             )
             for p in sorted(ROOT.rglob("*"))
-            if p.is_file() and "figures" not in p.parts
+            if p.is_file() and p.name in NUMERICAL_FILES
         },
     )
     (ROOT / "execution_manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")

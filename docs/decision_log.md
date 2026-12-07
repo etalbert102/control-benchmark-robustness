@@ -92,3 +92,5 @@ The user requested review of the technical note. Preserved the original PDF, bui
 ## Broader exploration v2 — 6 December 2026
 
 User authorized planning and running the broader exploration. Freeze existing primary specification, technical note v2 and results; use a separate exploratory configuration and output subtree. Cover eight dimensions through bounded joint comparisons, a common-field scenario catalogue and composition diagnostics. Human parameters remain unmeasured; no new inference, cost, manuscript or outreach. Commit the broader specification before new systematic runs.
+
+Broader run: 6528 joint cells, 1386 common-field scenarios and 18 composition settings executed offline. Original 455 protected files unchanged. The first validation attempt caught CSV task IDs inferred as integers in the verifier; string dtype fixed the verifier, while all numerical computations had used original string identities. No scientific output changed. Added independent raw-score replay and protected the first-run numerical CSVs before final pipeline integration.
