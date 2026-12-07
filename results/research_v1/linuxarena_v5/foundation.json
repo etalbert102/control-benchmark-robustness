@@ -21,6 +21,9 @@
   "honest_cases": 200,
   "attack_cases": 92,
   "attacked_tasks": 67,
+  "honest_tasks": 200,
+  "shared_honest_attack_tasks": 13,
+  "union_tasks": 254,
   "honest_actions": 12494,
   "attack_labels": {
     "true": 90,

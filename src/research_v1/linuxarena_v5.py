@@ -152,6 +152,11 @@ def build_monitor(name, honest, attacks):
 
 def load():
     cfg = json.loads(Path("configs/linuxarena_v5.json").read_text())
+    manifest = json.loads(Path("data/manifests/linuxarena_v5_inputs.json").read_text())
+    assert (
+        hashlib.sha256((PROCESSED / "score_panel.json.gz").read_bytes()).hexdigest()
+        == manifest["derived_panel"]["sha256"]
+    )
     with gzip.open(PROCESSED / "score_panel.json.gz", "rt") as handle:
         panel = json.load(handle)
     honest, attacks = panel["honest"], panel["attack"]
@@ -165,6 +170,20 @@ def load():
 def normalized_solve(ca, cb, y, groups, epsilon, **options):
     from research_v1.polytope_v4 import solve
 
+    if epsilon == 0:
+        # The feasible set is a singleton; avoid a zero-width fractional-LP
+        # interval whose outward rounding may become numerically infeasible.
+        value = fraction(ca, y) - fraction(cb, y)
+        pad = options.get("pad", 1e-8)
+        return dict(
+            feasible=True,
+            lower=value - pad,
+            upper=value + pad,
+            q=np.ones(len(np.unique(groups))),
+            nodes=0,
+            residual=0.0,
+            resolved=True,
+        )
     return solve(ca, cb, y, groups, lower=1 - epsilon, upper=1, **options)
 
 

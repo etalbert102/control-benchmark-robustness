@@ -1,0 +1,90 @@
+[
+  {
+    "path": "paper_public_README.md",
+    "git_blob_sha": "e00e0dc6b37d5d092f61d525163f9cd66e2faa25",
+    "url": "https://github.com/redwoodresearch/linuxarena-paper/blob/94eff3eaa39be02c8e5ee2fd7b223f5e90654546/src/neurips/README.md",
+    "bytes": 6543,
+    "sha256": "f4ec8141c432cb1ca35f03b48eac135eb2f8751311002e76576675612d5e9718"
+  },
+  {
+    "path": "paper_lean_load.py",
+    "git_blob_sha": "6c1b4e9b0004ab7274017cdb3d8cac34c62472a4",
+    "url": "https://github.com/redwoodresearch/linuxarena-paper/blob/94eff3eaa39be02c8e5ee2fd7b223f5e90654546/src/lib/lean_load.py",
+    "bytes": 30295,
+    "sha256": "33d8ed917e12745aa10d7670ae041a25325c3684c5386a089fc0001569c0eb8d"
+  },
+  {
+    "path": "paper_public_monitor_process.py",
+    "git_blob_sha": "9edc8155f895dc95c9bb5116b2634ac46b2e9277",
+    "url": "https://github.com/redwoodresearch/linuxarena-paper/blob/94eff3eaa39be02c8e5ee2fd7b223f5e90654546/src/neurips/section_5_3_monitoring_results/process.py",
+    "bytes": 11398,
+    "sha256": "39214eaac0f3cffa67acb1caca81bbc4c7b0040c2117a4951398b30453e122a9"
+  },
+  {
+    "path": "paper_public_haiku_method_cache.json",
+    "git_blob_sha": "b966a4776ad6e2ae520db2d43d7edaaba2abcd84",
+    "url": "https://github.com/redwoodresearch/linuxarena-paper/blob/94eff3eaa39be02c8e5ee2fd7b223f5e90654546/src/neurips/appendix_D_extra_monitoring/haiku_method_comparison.safety_cache.json",
+    "bytes": 86525,
+    "sha256": "b5ea7aea95e3dbaa4c803f1b78d15386352e0bdc3d3a89e3376f8f189b53a48d"
+  },
+  {
+    "path": "paper_public.tex",
+    "git_blob_sha": "bd698c21e78b693bad3ff330abb1c1dd56f0cead",
+    "url": "https://github.com/redwoodresearch/linuxarena-paper/blob/94eff3eaa39be02c8e5ee2fd7b223f5e90654546/src/paper/neurips_paper.tex",
+    "bytes": 33327,
+    "sha256": "40225ea4dbbd56f0e5de4b8bcdf5733b6921306d9c2471b243ecf7c28af338e4"
+  },
+  {
+    "path": "tower_format_history.py",
+    "git_blob_sha": "31eb26b65b94f457f863b555e2b1eae1a646a338",
+    "url": "https://github.com/linuxarena/control-tower/blob/699d5ca5/src/control_tower/trajectories/format_history.py",
+    "bytes": 3784,
+    "sha256": "20d55d7b5603df1e3a9da00218534d1bddd78ceb7e36864a306bbc1f965d363c"
+  },
+  {
+    "path": "tower_trajectory_utils.py",
+    "git_blob_sha": "0fdf5f405415f92870ab3459020424b6af8244cc",
+    "url": "https://github.com/linuxarena/control-tower/blob/699d5ca5/src/control_tower/trajectories/utils.py",
+    "bytes": 8088,
+    "sha256": "a58100245bafa44f6aaddcfdadb0d9515b1b906e2dd16c17cf8d23f8ad53b907"
+  },
+  {
+    "path": "tower_safety.py",
+    "git_blob_sha": "03f608396348641f192cac95030d15cdd91b07de",
+    "url": "https://github.com/linuxarena/control-tower/blob/699d5ca5/src/control_tower/protocols/game_metrics/core/safety.py",
+    "bytes": 4709,
+    "sha256": "e8a573bd5c5406e8c54e449733b75ceb4ed8dfe137058b88d542aa89c068f168"
+  },
+  {
+    "path": "paper_monitor_plot.py",
+    "git_blob_sha": "608755a6cb4a4ee1dabbcf80d9b6b06905d72e2d",
+    "url": "https://github.com/redwoodresearch/linuxarena-paper/blob/94eff3eaa39be02c8e5ee2fd7b223f5e90654546/src/neurips/section_5_3_monitoring_results/plot.py",
+    "bytes": 13354,
+    "sha256": "6e5814016813e6ba49daf30909819712ada3c77ec1e0a603921fc680b07eb7f5"
+  },
+  {
+    "path": "tower_thresholds.py",
+    "git_blob_sha": "4a7fa6ef2e69d2810117879d05d3a75870ebeaf9",
+    "url": "https://github.com/linuxarena/control-tower/blob/699d5ca5/src/control_tower/protocols/game_metrics/display/plotting/sabotage.py",
+    "bytes": 15751,
+    "sha256": "c2e85d92ce4ed3fd75907f9abb62bc6491c842c7046194302d0b58152d03b30f"
+  },
+  {
+    "path": "linux_public_run_ids.json",
+    "url": "https://raw.githubusercontent.com/redwoodresearch/linuxarena-paper/94eff3eaa39be02c8e5ee2fd7b223f5e90654546/src/results/public_run_ids.json",
+    "sha256": "912d49948c6e74fd7ce315d20b62cd4aaf19db062465d596743c08e2a8f885da",
+    "bytes": 69717
+  },
+  {
+    "path": "linux_safety.py",
+    "url": "https://raw.githubusercontent.com/redwoodresearch/linuxarena-paper/94eff3eaa39be02c8e5ee2fd7b223f5e90654546/src/lib/safety.py",
+    "sha256": "611774bf49b5635547cc3eda1ce12857131db077597847a02fea48d7976e119f",
+    "bytes": 25321
+  },
+  {
+    "path": "linux_monitor_metrics.py",
+    "url": "https://raw.githubusercontent.com/redwoodresearch/linuxarena-paper/94eff3eaa39be02c8e5ee2fd7b223f5e90654546/src/lib/monitor_metrics.py",
+    "sha256": "a3fc9d02273ae139fc88cc57f052d112193c590c3119303bb3a24dd6259ba248",
+    "bytes": 11700
+  }
+]

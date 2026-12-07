@@ -438,6 +438,24 @@
       "url": "https://github.com/linuxarena/control-tower/blob/699d5ca5/src/control_tower/protocols/game_metrics/display/plotting/sabotage.py",
       "bytes": 15751,
       "sha256": "c2e85d92ce4ed3fd75907f9abb62bc6491c842c7046194302d0b58152d03b30f"
+    },
+    {
+      "path": "linux_public_run_ids.json",
+      "url": "https://raw.githubusercontent.com/redwoodresearch/linuxarena-paper/94eff3eaa39be02c8e5ee2fd7b223f5e90654546/src/results/public_run_ids.json",
+      "sha256": "912d49948c6e74fd7ce315d20b62cd4aaf19db062465d596743c08e2a8f885da",
+      "bytes": 69717
+    },
+    {
+      "path": "linux_safety.py",
+      "url": "https://raw.githubusercontent.com/redwoodresearch/linuxarena-paper/94eff3eaa39be02c8e5ee2fd7b223f5e90654546/src/lib/safety.py",
+      "sha256": "611774bf49b5635547cc3eda1ce12857131db077597847a02fea48d7976e119f",
+      "bytes": 25321
+    },
+    {
+      "path": "linux_monitor_metrics.py",
+      "url": "https://raw.githubusercontent.com/redwoodresearch/linuxarena-paper/94eff3eaa39be02c8e5ee2fd7b223f5e90654546/src/lib/monitor_metrics.py",
+      "sha256": "a3fc9d02273ae139fc88cc57f052d112193c590c3119303bb3a24dd6259ba248",
+      "bytes": 11700
     }
   ],
   "derived_panel": {

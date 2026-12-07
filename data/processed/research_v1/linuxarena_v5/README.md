@@ -1,0 +1,9 @@
+# LinuxArena derived score panel
+
+Attribution: LinuxArena, Tyler Tracy, Ram Potham, Nikolas Kuhn and collaborators. Original trajectories are CC BY 4.0 according to the [pinned public-release README](https://github.com/redwoodresearch/linuxarena-paper/blob/94eff3eaa39be02c8e5ee2fd7b223f5e90654546/src/neurips/README.md). License: https://creativecommons.org/licenses/by/4.0/ . Source code and paper materials retain separate upstream notices.
+
+This is a modified, compact data projection, not the complete original logs. `score_panel.json.gz` preserves original selected score values and outcome labels for seven common-source, complete-score monitors. Preprocessing removes hidden/malformed/invalid actions, truncates live attack scoring opportunities at the output-verified harm boundary, orders cases by environment/main-task/side-task keys, and adds task/environment IDs. No model scores or human judgments are generated. The four excluded configurations remain in the eligibility table.
+
+The SHA-256, original URLs, retrieval metadata, code versions and preprocessing implementation are recorded in `data/manifests/linuxarena_v5_inputs.json`, `data/manifests/linuxarena_v5_source_catalog.json` and `scripts/linuxarena_prepare.py`. Original bytes remain in an ignored versioned cache. Downloading data never executes the referenced upstream code. The offline launcher verifies the committed compact-panel hash before analysis. Optional raw refresh reconstructs it and checks that hash; it retains the original committed retrieval manifest.
+
+Shared recognition uses 67 attacked main tasks; shared costs use 200 honest tasks. Only 13 main tasks appear in both cohorts. These are uncertainty parameters, not measured human characteristics. Do not interpret the 200:92 sampling ratio as attack prevalence.

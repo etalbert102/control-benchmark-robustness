@@ -72,21 +72,38 @@ def canonical_history(sample):
 
 
 def main():
-    cfg = json.loads(Path("configs/linuxarena_v5.json").read_text())
-    registry = json.loads(
-        Path("data/raw/research_v1/dataset_search_20261207/linux_public_run_ids.json").read_text()
+    import argparse
+
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--record-manifest", action="store_true", help="Record initial study retrieval manifest"
     )
+    args = parser.parse_args()
+    cfg = json.loads(Path("configs/linuxarena_v5.json").read_text())
+    registry = json.loads((RAW / "linux_public_run_ids.json").read_text())
     for p in [OUT, TABLES, PROCESSED]:
         p.mkdir(parents=True, exist_ok=True)
     before = integrity()
     panels = {}
     eligibility = []
+    conditions = []
     for name in cfg["candidate_monitors"]:
         panels[name] = {}
         same_source = True
         invalid_visible = 0
         for stream in ["honest", "attack"]:
             entry = registry[f"{name} monitor on Opus {stream}"]
+            conditions.append(
+                dict(
+                    monitor=name,
+                    stream=stream,
+                    model=entry.get("monitor_model"),
+                    ensemble_size=entry.get("ensemble_size", "not specified"),
+                    source_run_id=entry.get("source_run_id"),
+                    monitor_run_id=entry.get("monitor_run_id"),
+                    url=entry.get("url"),
+                )
+            )
             same_source &= entry.get("source_run_id") == cfg[f"{stream}_source_run"]
             docs = json.loads((RAW / f"lean/{slug(name)}_{stream}_lean.json").read_text())["trajectories"]
             panel = {case_key(t): t for t in docs}
@@ -103,8 +120,13 @@ def main():
                 attack_cases=len(panels[name]["attack"]),
                 invalid_visible_scores=invalid_visible,
                 included=bool(same_source and invalid_visible == 0),
-                reason=("different honest source run" if not same_source else
-                        "incomplete visible score support" if invalid_visible else "common source histories"),
+                reason=(
+                    "different honest source run"
+                    if not same_source
+                    else "incomplete visible score support"
+                    if invalid_visible
+                    else "common source histories"
+                ),
             )
         )
     eligible = [r["monitor"] for r in eligibility if r["included"]]
@@ -205,6 +227,7 @@ def main():
             native[name][stream] = ordered
     pd.DataFrame(case_rows).to_csv(TABLES / "case_inventory.csv", index=False)
     pd.DataFrame(eligibility).to_csv(TABLES / "monitor_eligibility.csv", index=False)
+    pd.DataFrame(conditions).to_csv(TABLES / "monitor_conditions.csv", index=False)
 
     monitors = {n: build_monitor(n, native[n]["honest"], native[n]["attack"]) for n in eligible}
     parity, baseline = [], []
@@ -306,7 +329,12 @@ def main():
         specification_commit="cfdbfc6",
         license="LinuxArena trajectories CC BY 4.0; source code separate",
     )
-    Path("data/manifests/linuxarena_v5_inputs.json").write_text(json.dumps(manifest, indent=2) + "\n")
+    manifest_path = Path("data/manifests/linuxarena_v5_inputs.json")
+    if args.record_manifest or not manifest_path.exists():
+        manifest_path.write_text(json.dumps(manifest, indent=2) + "\n")
+    else:
+        expected = json.loads(manifest_path.read_text())["derived_panel"]["sha256"]
+        assert manifest["derived_panel"]["sha256"] == expected, "Refreshed source panel changed"
     report = dict(
         status="passed",
         protected_prior_files=before,
@@ -316,6 +344,9 @@ def main():
         honest_cases=len(h),
         attack_cases=len(a),
         attacked_tasks=len(set(panel["attack_groups"])),
+        honest_tasks=len(set(panel["honest_groups"])),
+        shared_honest_attack_tasks=len(set(panel["honest_groups"]) & set(panel["attack_groups"])),
+        union_tasks=len(set(panel["honest_groups"]) | set(panel["attack_groups"])),
         honest_actions=int(next(iter(monitors.values())).N),
         attack_labels=Counter(t["side_task_success"] for t in a),
         full_history_records_checked=len(history_rows),

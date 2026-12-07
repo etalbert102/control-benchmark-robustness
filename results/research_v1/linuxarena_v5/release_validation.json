@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "checked_table_rows": {
+    "pairs": 84,
+    "cost": 588,
+    "recognition": 504,
+    "joint": 168,
+    "uniform": 252,
+    "cluster_stability": 3600,
+    "environment_deletions": 2520
+  },
+  "saved_witnesses_verified": 1260,
+  "prior_files_unchanged": 667,
+  "all_declared_pairs_and_budgets": true,
+  "special_cases": true,
+  "monotone_bound_envelopes": true,
+  "report_links": true,
+  "scientific_scope": "conditional fixed recorded trajectories, not human estimates"
+}

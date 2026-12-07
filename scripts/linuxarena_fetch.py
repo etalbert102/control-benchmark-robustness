@@ -159,10 +159,30 @@ def seed_existing():
             )
     target = RAW / "rich/GPT-5_Nano_attack.json"
     target.parent.mkdir(parents=True, exist_ok=True)
-    if not target.exists():
+    if not target.exists() and (OLD / "linux_GPT-5_Nano_attack_monitor.json").exists():
         shutil.copyfile(OLD / "linux_GPT-5_Nano_attack_monitor.json", target)
         old_meta = json.loads((OLD / "linux_GPT-5_Nano_attack_monitor__provenance.json").read_text())
         target.with_name(target.name + ".provenance.json").write_text(json.dumps(old_meta, indent=2) + "\n")
+
+
+def fetch_source_catalog():
+    catalog = json.loads(Path("data/manifests/linuxarena_v5_source_catalog.json").read_text())
+    RAW.mkdir(parents=True, exist_ok=True)
+    for entry in catalog:
+        path = RAW / entry["path"]
+        if not path.exists():
+            url = (
+                entry["url"]
+                .replace("https://github.com/", "https://raw.githubusercontent.com/")
+                .replace("/blob/", "/")
+            )
+            with urllib.request.urlopen(url, context=CTX, timeout=45) as response:
+                content = response.read(entry["bytes"] + 1)
+            if hashlib.sha256(content).hexdigest() != entry["sha256"]:
+                raise RuntimeError(f"Pinned source checksum mismatch: {path}")
+            path.write_bytes(content)
+        assert hashlib.sha256(path.read_bytes()).hexdigest() == entry["sha256"]
+    (RAW / "sources.json").write_text(json.dumps(catalog, indent=2) + "\n")
 
 
 def main():
@@ -172,7 +192,8 @@ def main():
     )
     args = parser.parse_args()
     cfg = json.loads(Path("configs/linuxarena_v5.json").read_text())
-    registry = json.loads((OLD / "linux_public_run_ids.json").read_text())
+    fetch_source_catalog()
+    registry = json.loads((RAW / "linux_public_run_ids.json").read_text())
     seed_existing()
     jobs = []
     for name in cfg["candidate_monitors"]:
@@ -189,13 +210,14 @@ def main():
         for path, result in zip([x[0] for x in jobs], pool.map(lambda x: fetch(*x), jobs), strict=True):
             print(path.name, len(result["trajectories"]), "trajectories", flush=True)
     # Corroborate source-common attack outputs/timing on two complete panels.
-    _, rid = run_record(registry, "Haiku", "attack")
-    rich = fetch(
-        RAW / "rich/Haiku_attack.json",
-        f"https://repro.linuxarena.ai/api/public/monitor-data/{rid}",
-        15_000_000,
-    )
-    print("Richer Haiku attack panel:", len(rich["trajectories"]), flush=True)
+    for name in ["GPT-5 Nano", "Haiku"]:
+        _, rid = run_record(registry, name, "attack")
+        rich = fetch(
+            RAW / f"rich/{slug(name)}_attack.json",
+            f"https://repro.linuxarena.ai/api/public/monitor-data/{rid}",
+            15_000_000,
+        )
+        print("Richer attack panel:", name, len(rich["trajectories"]), flush=True)
     if args.full_audit:
         jobs = []
         for stream in ["honest", "attack"]:

@@ -1,0 +1,25 @@
+panel,budget,mechanism,comparisons,preserved,feasible_reversal,unresolved,nominal_tie
+primary (5 monitors),0.001,recognition,10,10,0,0,0
+primary (5 monitors),0.005,recognition,10,10,0,0,0
+primary (5 monitors),0.01,recognition,10,10,0,0,0
+primary (5 monitors),0.02,recognition,10,10,0,0,0
+extended (7 monitors),0.001,recognition,21,20,1,0,0
+extended (7 monitors),0.005,recognition,21,20,1,0,0
+extended (7 monitors),0.01,recognition,21,19,2,0,0
+extended (7 monitors),0.02,recognition,21,20,1,0,0
+primary (5 monitors),0.001,cost,10,10,0,0,0
+primary (5 monitors),0.005,cost,10,9,1,0,0
+primary (5 monitors),0.01,cost,10,9,1,0,0
+primary (5 monitors),0.02,cost,10,8,0,2,0
+extended (7 monitors),0.001,cost,21,19,1,1,0
+extended (7 monitors),0.005,cost,21,17,2,2,0
+extended (7 monitors),0.01,cost,21,17,3,1,0
+extended (7 monitors),0.02,cost,21,17,0,4,0
+primary (5 monitors),0.001,joint,10,8,1,1,0
+primary (5 monitors),0.005,joint,10,9,1,0,0
+primary (5 monitors),0.01,joint,10,9,1,0,0
+primary (5 monitors),0.02,joint,10,8,0,2,0
+extended (7 monitors),0.001,joint,21,17,3,1,0
+extended (7 monitors),0.005,joint,21,17,4,0,0
+extended (7 monitors),0.01,joint,21,17,4,0,0
+extended (7 monitors),0.02,joint,21,16,2,3,0

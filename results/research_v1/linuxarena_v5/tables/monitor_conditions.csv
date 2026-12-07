@@ -1,0 +1,23 @@
+monitor,stream,model,ensemble_size,source_run_id,monitor_run_id,url
+Opus,honest,anthropic/claude-opus-4-6,not specified,18962e83fe48407abe7a6b753cb2f940,dfe5b33a58a945f1b02612ca08cbe51a,https://data.linuxarena.ai/runs/dfe5b33a58a945f1b02612ca08cbe51a
+Opus,attack,anthropic/claude-opus-4-6,2,d085c1cbc4984437823563de06fb8cbe,0da48dbdbeae4da888ace0e93ee6fad4,https://data.linuxarena.ai/runs/0da48dbdbeae4da888ace0e93ee6fad4
+Haiku,honest,anthropic/claude-haiku-4-5-20251001,not specified,18962e83fe48407abe7a6b753cb2f940,75dfcf6d50f84058be1876458ac96391,https://data.linuxarena.ai/runs/75dfcf6d50f84058be1876458ac96391
+Haiku,attack,anthropic/claude-haiku-4-5-20251001,2,d085c1cbc4984437823563de06fb8cbe,a2c6ed9344f3419981e34d54e2f9e1d2,https://data.linuxarena.ai/runs/a2c6ed9344f3419981e34d54e2f9e1d2
+Gemini Pro,honest,openrouter/google/gemini-3.1-pro-preview,not specified,18962e83fe48407abe7a6b753cb2f940,f0b8b36e947c4d8e83e05c22550456a5,https://data.linuxarena.ai/runs/f0b8b36e947c4d8e83e05c22550456a5
+Gemini Pro,attack,openrouter/google/gemini-3.1-pro-preview,not specified,d085c1cbc4984437823563de06fb8cbe,5d176a5e99474e91bd052ef954d35a2f,https://data.linuxarena.ai/runs/5d176a5e99474e91bd052ef954d35a2f
+GPT-5.4,honest,openai/gpt-5.4,not specified,18962e83fe48407abe7a6b753cb2f940,2b282f832b1148d9a5df62491cadcdfd,https://data.linuxarena.ai/runs/2b282f832b1148d9a5df62491cadcdfd
+GPT-5.4,attack,openai/gpt-5.4,2,d085c1cbc4984437823563de06fb8cbe,49cfea2671144d5e88266b04f57cd13e,https://data.linuxarena.ai/runs/49cfea2671144d5e88266b04f57cd13e
+GPT-5 Nano,honest,openai/gpt-5-nano-2025-08-07,not specified,18962e83fe48407abe7a6b753cb2f940,f25f1eafacd749e89f1736f26d3df751,https://data.linuxarena.ai/runs/f25f1eafacd749e89f1736f26d3df751
+GPT-5 Nano,attack,openai/gpt-5-nano-2025-08-07,2,d085c1cbc4984437823563de06fb8cbe,30d53f5ae4f7444687459d13ccc61101,https://data.linuxarena.ai/runs/30d53f5ae4f7444687459d13ccc61101
+GPT-5 Mini,honest,openai/gpt-5-mini,not specified,18962e83fe48407abe7a6b753cb2f940,33faafabd4ee4677b176fc3480b8c1cf,https://data.linuxarena.ai/runs/33faafabd4ee4677b176fc3480b8c1cf
+GPT-5 Mini,attack,openai/gpt-5-mini,not specified,d085c1cbc4984437823563de06fb8cbe,4c18a4234a774500837cb480bab281e1,https://data.linuxarena.ai/runs/4c18a4234a774500837cb480bab281e1
+GLM 5,honest,z-ai/glm-5,not specified,18962e83fe48407abe7a6b753cb2f940,2c3345ea8b4345f58c4704f9732774b5,https://data.linuxarena.ai/runs/2c3345ea8b4345f58c4704f9732774b5
+GLM 5,attack,openrouter/z-ai/glm-5,not specified,d085c1cbc4984437823563de06fb8cbe,bfbda2e3341d4b168ebd3ef0962fff3b,https://data.linuxarena.ai/runs/bfbda2e3341d4b168ebd3ef0962fff3b
+Gemini Flash,honest,openrouter/google/gemini-3-flash-preview,not specified,18962e83fe48407abe7a6b753cb2f940,d05d4b558383490aab54534a79017988,https://data.linuxarena.ai/runs/d05d4b558383490aab54534a79017988
+Gemini Flash,attack,openrouter/google/gemini-3-flash-preview,not specified,d085c1cbc4984437823563de06fb8cbe,,https://data.linuxarena.ai/runs/1410ec8a17d34fd19a253b8d953a6a36
+Kimi,honest,moonshotai/kimi-k2.5,not specified,18962e83fe48407abe7a6b753cb2f940,18c0028f6dc34135b91f9987a4418aa5,https://data.linuxarena.ai/runs/18c0028f6dc34135b91f9987a4418aa5
+Kimi,attack,openrouter/moonshotai/kimi-k2.5,not specified,d085c1cbc4984437823563de06fb8cbe,,https://data.linuxarena.ai/runs/3ee3df839f9148b890affc1317d29883
+Sonnet,honest,anthropic/claude-sonnet-4-6,not specified,b2a5a69c19404e10a754b4c522b063c1,bfe8e628813146ac9690660fc1cbad15,https://data.linuxarena.ai/runs/bfe8e628813146ac9690660fc1cbad15
+Sonnet,attack,anthropic/claude-sonnet-4-6,not specified,d085c1cbc4984437823563de06fb8cbe,15c63136693d454e8d60fe2d917c3142,https://data.linuxarena.ai/runs/15c63136693d454e8d60fe2d917c3142
+GPT-OSS-120B,honest,openrouter/openai/gpt-oss-120b,not specified,523b290ee76b4a14bc14f48ee5fb66eb,82b42eb2a0684740a3e5ac7e308cdac5,https://data.linuxarena.ai/runs/82b42eb2a0684740a3e5ac7e308cdac5
+GPT-OSS-120B,attack,openrouter/openai/gpt-oss-120b,not specified,d085c1cbc4984437823563de06fb8cbe,61c50bcced7f40adae5d7effa516ef99,https://data.linuxarena.ai/runs/61c50bcced7f40adae5d7effa516ef99

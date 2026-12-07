@@ -1,0 +1,4 @@
+figure,question,supported_claim,data
+baseline,Does the second corpus recover the source monitor comparison?,All 7 eligible monitors agree with rounded publication values at its nearby display-grid budget.,tables/baseline.csv; tables/publication_parity.csv
+robustness_by_budget,Does robustness transfer across monitors and budgets?,The primary panel is largely preserved; the secondary panel contains additional joint fragility.,tables/classification_summary.csv; tables/recognition.csv; tables/cost.csv; tables/joint.csv
+composition_stability,Are certificates stable to task composition?,Some comparisons lose guarantees under resampling; this is not a human-performance probability or CI.,tables/cluster_stability.csv; tables/cluster_stability_summary.csv; bootstrap_draws.json
