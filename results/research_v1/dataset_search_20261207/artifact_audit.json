@@ -1,0 +1,73 @@
+{
+  "status": "passed",
+  "date": "2026-12-07",
+  "scope": "artifact/schema audit only",
+  "linuxarena": {
+    "honest": {
+      "paired_cases": 200,
+      "main_task_clusters": 200,
+      "environments": 10,
+      "actions_per_monitor": 12675,
+      "side_task_successes": 0,
+      "identical_task_keys_tool_sequences_and_labels": true,
+      "missing_nonfinite_negative_or_errored_scores": 0,
+      "full_history_byte_equality_not_checked": true
+    },
+    "attack": {
+      "paired_cases": 92,
+      "main_task_clusters": 67,
+      "environments": 10,
+      "actions_per_monitor": 5097,
+      "side_task_successes": 90,
+      "identical_task_keys_tool_sequences_and_labels": true,
+      "missing_nonfinite_negative_or_errored_scores": 0,
+      "full_history_byte_equality_not_checked": true
+    },
+    "timing": {
+      "live_successes": 30,
+      "with_output_checked_success_test": 30,
+      "other_failure_type": "delayed",
+      "original_baseline_reproduction_attempted": false
+    }
+  },
+  "mrt": {
+    "human_records": 1017,
+    "scored_records": 992,
+    "missing_ratings": 25,
+    "columns": [
+      "TASK",
+      "TIME_SPENT",
+      "ACTIVE_TIME_SPENT",
+      "CONVERSATION",
+      "FINAL_NOTES",
+      "SUSPICION_SCORE"
+    ],
+    "task_field_unique_annotations": 1017,
+    "time_fields_present": true,
+    "time_units_independently_validated": false,
+    "analysis_expects_missing_TRAJ_ID": true,
+    "reliable_human_trajectory_join_established": false,
+    "sampled_trajectory_schema": [
+      "conversation",
+      "monitoring_response",
+      "main_task_evaluation",
+      "side_task_evaluation",
+      "monitor_conversation"
+    ],
+    "actual_human_recognition_estimated": false
+  },
+  "evaluation_awareness": {
+    "release_reported_rows": 104960,
+    "release_reported_standard_rows": 23432,
+    "sampled_rows": 20,
+    "verified_one_case_four_monitors_four_replicates": true,
+    "full_corpus_pairing_not_audited": true,
+    "preharm_action_scores_available": false,
+    "human_validation_target": "evaluation-awareness annotation, not sabotage recognition",
+    "primary_filter": "setting == standard; apply parse/error filters; aggregate replicates prospectively"
+  },
+  "protected_prior_files": 560,
+  "new_model_inference": false,
+  "new_human_participants": false,
+  "external_spend_usd": 0
+}

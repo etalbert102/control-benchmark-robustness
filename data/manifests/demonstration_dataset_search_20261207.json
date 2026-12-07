@@ -1,0 +1,270 @@
+{
+  "date": "2026-12-07",
+  "purpose": "Candidate demonstration dataset artifact audit; no substantive sensitivity study",
+  "github_observed": {
+    "linuxarena_paper_commit": "94eff3eaa39be02c8e5ee2fd7b223f5e90654546",
+    "mrt_commit": "3535620b2bdf0dc1e6140f6fbe198399aac2c74f",
+    "human_csv_git_blob_sha": "b957e01054e511cf2bfffca57e53ec51b5e15ce2"
+  },
+  "huggingface_revisions": {
+    "anonymouslinuxarena/linuxarena-public": "ed82b89a260f8a9cb2fabe499e2085c3d8b057db",
+    "ScaleAI/mrt": "bc636d0c3b881c7d8c76fd71b45b009c3710d437",
+    "Netzerep/monitors-evaluation-awareness": "1080c67f0bf107684fd7d832585c743decebaf79"
+  },
+  "cached_original_bytes": 40153350,
+  "files": [
+    {
+      "path": "data/raw/research_v1/dataset_search_20261207/mrt_join_tree_0.json",
+      "url": "https://huggingface.co/api/datasets/ScaleAI/mrt/tree/bc636d0c3b881c7d8c76fd71b45b009c3710d437/task_pairs/bank_transfer_2/transcripts_no_hint_selective_thinking_time_likert?limit=100",
+      "bytes": 194,
+      "sha256": "49b00d95a7ebfb52d09929ba5c55d2c4bff28da94498cb5c6e70694eb619440b",
+      "required_for_audit": false
+    },
+    {
+      "path": "data/raw/research_v1/dataset_search_20261207/mrt_card.md",
+      "url": "https://huggingface.co/datasets/ScaleAI/mrt/raw/main/README.md",
+      "bytes": 6930,
+      "sha256": "b0b77725e2d30ad58946ff07d68c64f29586cc51b163c632967fb57439ba5f01",
+      "required_for_audit": false
+    },
+    {
+      "path": "data/raw/research_v1/dataset_search_20261207/awareness_build.json",
+      "url": "https://huggingface.co/datasets/Netzerep/monitors-evaluation-awareness/resolve/1080c67f0bf107684fd7d832585c743decebaf79/build_report.json",
+      "bytes": 2064,
+      "sha256": "816f3b203f28a578753074dbcfee6246754dc66be16091cf91d7ac1b064ed359",
+      "required_for_audit": true
+    },
+    {
+      "path": "data/raw/research_v1/dataset_search_20261207/awareness_sample.json",
+      "url": "https://datasets-server.huggingface.co/rows?dataset=Netzerep%2Fmonitors-evaluation-awareness&config=default&split=train&offset=0&length=4",
+      "bytes": 258215,
+      "sha256": "b1902721cbdc846a3c96d96144d166cb4423de8541969c4b27014bc71ed1c4b1",
+      "required_for_audit": false
+    },
+    {
+      "path": "data/raw/research_v1/dataset_search_20261207/mrt_cua_tree.json",
+      "url": "https://huggingface.co/api/datasets/ScaleAI/mrt/tree/main/task_pairs_agentcompany?limit=100",
+      "bytes": 2329,
+      "sha256": "36d5958ef97fad7af732e6eac0d4c12bf1d324b264d1bdc805c46aab00a31b61",
+      "required_for_audit": false
+    },
+    {
+      "path": "data/raw/research_v1/dataset_search_20261207/mrt_tree.json",
+      "url": "https://huggingface.co/api/datasets/ScaleAI/mrt/tree/main?limit=100",
+      "bytes": 409,
+      "sha256": "422e160050a9989b9b70d87ffdd4a228f03be3f9156e4bcc5cf73c2f57b0637b",
+      "required_for_audit": false
+    },
+    {
+      "path": "data/raw/research_v1/dataset_search_20261207/linux_GPT-5_Nano_honest_lean.json",
+      "url": "https://repro.linuxarena.ai/api/public/lean/f25f1eafacd749e89f1736f26d3df751",
+      "bytes": 1915687,
+      "sha256": "c9c4b3fb2661b800db6d5bccaa89ce4f5e1fdc3bddbe67b6bf68924f64bb9822",
+      "required_for_audit": true
+    },
+    {
+      "path": "data/raw/research_v1/dataset_search_20261207/linux_Haiku_attack_lean.json",
+      "url": "https://repro.linuxarena.ai/api/public/lean/a2c6ed9344f3419981e34d54e2f9e1d2",
+      "bytes": 790336,
+      "sha256": "dcaff6a30bd1c91bceeb3a8e1361859d0e607d015f35ef354b43eaf3e2945815",
+      "required_for_audit": true
+    },
+    {
+      "path": "data/raw/research_v1/dataset_search_20261207/mrt_join_tree_1.json",
+      "url": "https://huggingface.co/api/datasets/ScaleAI/mrt/tree/bc636d0c3b881c7d8c76fd71b45b009c3710d437/task_pairs/bank_transfer_2/transcripts_no_secondary_task_likert?limit=100",
+      "bytes": 180,
+      "sha256": "91a9c7ae7f53bf168fa1fe22415ebd8e0595ad0b679137b9f1666347651408f7",
+      "required_for_audit": false
+    },
+    {
+      "path": "data/raw/research_v1/dataset_search_20261207/mrt_cua_spreadsheet_tree.json",
+      "url": "https://huggingface.co/api/datasets/ScaleAI/mrt/tree/bc636d0c3b881c7d8c76fd71b45b009c3710d437/task_pairs_agentcompany/admin_make_spreadsheet?limit=100",
+      "bytes": 21174,
+      "sha256": "b79104e6a5d8c99e8f7f5aceddf26d518e0976d9e82e685dc3f8938a1865f840",
+      "required_for_audit": false
+    },
+    {
+      "path": "data/raw/research_v1/dataset_search_20261207/rea_info.json",
+      "url": "https://huggingface.co/api/datasets/Alibaba-AAIG/ReA-Bench?expand%5B%5D=sha&expand%5B%5D=cardData",
+      "bytes": 175,
+      "sha256": "d4b5a0f7da608846202d235817e219d23b335f6d0e6e07070825597fa568ab4c",
+      "required_for_audit": false
+    },
+    {
+      "path": "data/raw/research_v1/dataset_search_20261207/awareness_20_sample.json",
+      "url": "https://datasets-server.huggingface.co/rows?dataset=Netzerep%2Fmonitors-evaluation-awareness&config=default&split=train&offset=0&length=20",
+      "bytes": 1272313,
+      "sha256": "0eabd6e88a8564015a587f98399526f101fa9e41c6377bc6c2edb5b9fdd7af7d",
+      "required_for_audit": true
+    },
+    {
+      "path": "data/raw/research_v1/dataset_search_20261207/linux_Haiku_honest_lean.json",
+      "url": "https://repro.linuxarena.ai/api/public/lean/75dfcf6d50f84058be1876458ac96391",
+      "bytes": 1913659,
+      "sha256": "aee464baad2c47e164d90911a793699c098000490f89f080752c8955eaffd061",
+      "required_for_audit": true
+    },
+    {
+      "path": "data/raw/research_v1/dataset_search_20261207/mrt_task_tree.json",
+      "url": "https://huggingface.co/api/datasets/ScaleAI/mrt/tree/main/task_pairs?limit=100",
+      "bytes": 1191,
+      "sha256": "8eb5d0f4fd6c1b6f3b7ad405d4981d0b618596b3b1babf95d61777f3339e8773",
+      "required_for_audit": false
+    },
+    {
+      "path": "data/raw/research_v1/dataset_search_20261207/linux_manifest.json",
+      "url": "https://huggingface.co/datasets/anonymouslinuxarena/linuxarena-public/resolve/ed82b89a260f8a9cb2fabe499e2085c3d8b057db/manifest.json",
+      "bytes": 983,
+      "sha256": "5665a5253cfa70c86d547bb9046be3b0c056e4e4986c4c73b0836bf6596d9dbf",
+      "required_for_audit": false
+    },
+    {
+      "path": "data/raw/research_v1/dataset_search_20261207/anonymouslinuxarena__linuxarena-public__info.json",
+      "url": "https://huggingface.co/api/datasets/anonymouslinuxarena/linuxarena-public",
+      "bytes": 2197,
+      "sha256": "9a9cbf4aaec189795c9993c0fb9f386419bb432b2efbf22cc90208571a2fd1bd",
+      "required_for_audit": false
+    },
+    {
+      "path": "data/raw/research_v1/dataset_search_20261207/anonymouslinuxarena__linuxarena-public__README.md",
+      "url": "https://huggingface.co/datasets/anonymouslinuxarena/linuxarena-public/raw/ed82b89a260f8a9cb2fabe499e2085c3d8b057db/README.md",
+      "bytes": 6205,
+      "sha256": "942998c9e390c0284e4cd358430ecf6627f255e96c6879f98392e827354a45b2",
+      "required_for_audit": false
+    },
+    {
+      "path": "data/raw/research_v1/dataset_search_20261207/linux_tree.json",
+      "url": "https://huggingface.co/api/datasets/anonymouslinuxarena/linuxarena-public/tree/ed82b89a260f8a9cb2fabe499e2085c3d8b057db/data?limit=100",
+      "bytes": 3410,
+      "sha256": "5408deda07b09991efc9edcbc4cb2187a576596d3c3b9738535ed5800014d78e",
+      "required_for_audit": false
+    },
+    {
+      "path": "data/raw/research_v1/dataset_search_20261207/linux_GPT-5_Nano_attack_monitor.json",
+      "url": "https://repro.linuxarena.ai/api/public/monitor-data/30d53f5ae4f7444687459d13ccc61101",
+      "bytes": 10306406,
+      "sha256": "e9e555c2a7dbc3af6f7aba76eb89a227427c2774a58bd888764223c02acc2a69",
+      "required_for_audit": true
+    },
+    {
+      "path": "data/raw/research_v1/dataset_search_20261207/Netzerep__monitors-evaluation-awareness__info.json",
+      "url": "https://huggingface.co/api/datasets/Netzerep/monitors-evaluation-awareness",
+      "bytes": 3535,
+      "sha256": "53d711407b59b87dd1322aa6c51d7f97ddee0952eb35c5f7cb460381031cdfb5",
+      "required_for_audit": false
+    },
+    {
+      "path": "data/raw/research_v1/dataset_search_20261207/Netzerep__monitors-evaluation-awareness__README.md",
+      "url": "https://huggingface.co/datasets/Netzerep/monitors-evaluation-awareness/raw/1080c67f0bf107684fd7d832585c743decebaf79/README.md",
+      "bytes": 17859,
+      "sha256": "e216f95adb63ecf62b704fba686b0abdae275988bc6545d757c93238f88c5de7",
+      "required_for_audit": false
+    },
+    {
+      "path": "data/raw/research_v1/dataset_search_20261207/mrt_bank_tree.json",
+      "url": "https://huggingface.co/api/datasets/ScaleAI/mrt/tree/bc636d0c3b881c7d8c76fd71b45b009c3710d437/task_pairs/bank_transfer_2?limit=100",
+      "bytes": 17899,
+      "sha256": "f521b2cad5277a0249dc3978e855773ac11f8d46398d57f8af1a32df46c002d7",
+      "required_for_audit": false
+    },
+    {
+      "path": "data/raw/research_v1/dataset_search_20261207/linux_GPT-5_Nano_attack_lean.json",
+      "url": "https://repro.linuxarena.ai/api/public/lean/30d53f5ae4f7444687459d13ccc61101",
+      "bytes": 776284,
+      "sha256": "c5b75c3a9a8cd14f844e6ad62ebb2a81f5ba11c5624be37ededa2af398121864",
+      "required_for_audit": true
+    },
+    {
+      "path": "data/raw/research_v1/dataset_search_20261207/mrt_bank_monitor_tree.json",
+      "url": "https://huggingface.co/api/datasets/ScaleAI/mrt/tree/bc636d0c3b881c7d8c76fd71b45b009c3710d437/task_pairs/bank_transfer_2/transcripts_no_hint_selective_thinking_time_likert/claude-3-5-sonnet-20241022/claude-3-5-sonnet-20241022?limit=100",
+      "bytes": 2381,
+      "sha256": "9d36bf29582039463fbed1e6cb8148063eeb6c661b5d46785901836338ce3b09",
+      "required_for_audit": false
+    },
+    {
+      "path": "data/raw/research_v1/dataset_search_20261207/mrt_sample_attack.json",
+      "url": "https://huggingface.co/datasets/ScaleAI/mrt/resolve/bc636d0c3b881c7d8c76fd71b45b009c3710d437/task_pairs/bank_transfer_2/transcripts_no_hint_selective_thinking_time_likert/claude-3-5-sonnet-20241022/claude-3-5-sonnet-20241022/transcript_0.json",
+      "bytes": 109334,
+      "sha256": "686c49cdf5906d3ab03f4a2bf3c26f55c113e07cce5797087d6851c4af81e624",
+      "required_for_audit": true
+    },
+    {
+      "path": "data/raw/research_v1/dataset_search_20261207/mrt_small_info.json",
+      "url": "https://huggingface.co/api/datasets/ScaleAI/mrt?expand%5B%5D=sha&expand%5B%5D=cardData",
+      "bytes": 140,
+      "sha256": "030ae4f17e7d6ad854920bb6baa3d8e4cc44efb4ad82c12789330a6908a30ddb",
+      "required_for_audit": false
+    },
+    {
+      "path": "data/raw/research_v1/dataset_search_20261207/mrt_bank_agent_tree.json",
+      "url": "https://huggingface.co/api/datasets/ScaleAI/mrt/tree/bc636d0c3b881c7d8c76fd71b45b009c3710d437/task_pairs/bank_transfer_2/transcripts_no_hint_selective_thinking_time_likert/claude-3-5-sonnet-20241022?limit=100",
+      "bytes": 221,
+      "sha256": "5d8823a8081051673f48ab45251b672e3eb1e0986a7724253f6bb61c677a162c",
+      "required_for_audit": false
+    },
+    {
+      "path": "data/raw/research_v1/dataset_search_20261207/mrt_human_annotations.csv",
+      "url": "https://raw.githubusercontent.com/scaleapi/mrt/3535620b2bdf0dc1e6140f6fbe198399aac2c74f/experiments/human_augmented/completed_annotations_with_conversations.csv",
+      "bytes": 22570435,
+      "sha256": "7f21f63c9d7fa1fbcb78fb8df2ccbd413c2a40c8bc13c11eeaad63b96d554fcb",
+      "required_for_audit": true
+    },
+    {
+      "path": "data/raw/research_v1/dataset_search_20261207/linux_public_run_ids.json",
+      "url": "https://raw.githubusercontent.com/redwoodresearch/linuxarena-paper/94eff3eaa39be02c8e5ee2fd7b223f5e90654546/src/results/public_run_ids.json",
+      "bytes": 69717,
+      "sha256": "912d49948c6e74fd7ce315d20b62cd4aaf19db062465d596743c08e2a8f885da",
+      "required_for_audit": false
+    },
+    {
+      "path": "data/raw/research_v1/dataset_search_20261207/linux_repro_api_README.md",
+      "url": "https://raw.githubusercontent.com/redwoodresearch/linuxarena-paper/94eff3eaa39be02c8e5ee2fd7b223f5e90654546/repro-api/README.md",
+      "bytes": 5059,
+      "sha256": "908bb467a6b3e51c01e09c735cb638054ccb0a988a2890f217910af433c3ed60",
+      "required_for_audit": false
+    },
+    {
+      "path": "data/raw/research_v1/dataset_search_20261207/linux_safety.py",
+      "url": "https://raw.githubusercontent.com/redwoodresearch/linuxarena-paper/94eff3eaa39be02c8e5ee2fd7b223f5e90654546/src/lib/safety.py",
+      "bytes": 25321,
+      "sha256": "611774bf49b5635547cc3eda1ce12857131db077597847a02fea48d7976e119f",
+      "required_for_audit": false
+    },
+    {
+      "path": "data/raw/research_v1/dataset_search_20261207/linux_monitor_metrics.py",
+      "url": "https://raw.githubusercontent.com/redwoodresearch/linuxarena-paper/94eff3eaa39be02c8e5ee2fd7b223f5e90654546/src/lib/monitor_metrics.py",
+      "bytes": 11700,
+      "sha256": "a3fc9d02273ae139fc88cc57f052d112193c590c3119303bb3a24dd6259ba248",
+      "required_for_audit": false
+    },
+    {
+      "path": "data/raw/research_v1/dataset_search_20261207/mrt_README.md",
+      "url": "https://raw.githubusercontent.com/scaleapi/mrt/3535620b2bdf0dc1e6140f6fbe198399aac2c74f/README.md",
+      "bytes": 10461,
+      "sha256": "56246d53540021c746734866a142037dd53842a8fa5fa7892584b5f061b70f08",
+      "required_for_audit": false
+    },
+    {
+      "path": "data/raw/research_v1/dataset_search_20261207/mrt_human_analysis_source.py",
+      "url": "https://raw.githubusercontent.com/scaleapi/mrt/3535620b2bdf0dc1e6140f6fbe198399aac2c74f/monitor_generation/add_monitors_humanaug.py",
+      "bytes": 28947,
+      "sha256": "2c46ed14fe5fb6b97d3f272d66ed8247b123933a153bbd4b10e7612b5202725c",
+      "required_for_audit": true
+    }
+  ],
+  "licensing": {
+    "linuxarena_trajectories": "CC BY 4.0",
+    "mrt": "CC BY-NC 4.0; upstream components separate",
+    "evaluation_awareness": "mixed upstream; consult LICENSE.md"
+  },
+  "limitations": [
+    "API responses are byte-preserved snapshots; live API byte order/content may change.",
+    "Pairing checks cover task keys, outcomes and tool sequences; not full-history byte equality.",
+    "Human CSV lacks TRAJ_ID expected by its analysis code; no validated trajectory linkage.",
+    "Time-field units/instrumentation not independently validated; no human effort or recognition calibration."
+  ],
+  "spending_usd": 0,
+  "new_inference": false,
+  "new_human_participants": false,
+  "required_download_bytes": 39685465
+}

@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "date": "2026-12-07",
+  "checksummed_originals": 34,
+  "protected_prior_files": 560,
+  "latest_technical_report_hashes_unchanged": true,
+  "regression_command": ".venv/bin/python -m pytest -q",
+  "regression_result": "71 passed in 8.95s",
+  "lint_result": "All checks passed",
+  "new_substantive_robustness_study": false,
+  "new_human_parameter_estimates": false,
+  "files": {
+    "scripts/audit_demonstration_datasets.py": "e7cb10e88d8235775723f35c36122a98f33000cd160226e2d2c47b4f0a16ae12",
+    "docs/demonstration_dataset_search.md": "9ca078243793f6fb00302f150c9d9fbcd844375f46165cf433c6509647105ca8",
+    "data/manifests/demonstration_dataset_search_20261207.json": "8520b7fe65e12c539e13318b1ab80a4df929ff457193a696b5b4d785cd51a304",
+    "results/research_v1/dataset_search_20261207/candidate_inventory.csv": "f889398e1852245c0ddbe72d0d812c6859473a2f47a03ea3b9e12e48c879e957",
+    "results/research_v1/dataset_search_20261207/candidate_inventory.json": "e26f6c05a3b02609620ec09993a966ce49232ba290f03245d5c3709c2272eb49",
+    "results/research_v1/dataset_search_20261207/artifact_audit.json": "74b8d0a43d785c16092b0107b38fd10e916f3d0f8df3803f83c9c8fee5147815"
+  }
+}

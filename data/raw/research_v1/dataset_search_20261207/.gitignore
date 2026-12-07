@@ -1,0 +1,5 @@
+# Original artifacts are cached locally; pinned URLs/checksums are tracked in
+# data/manifests/demonstration_dataset_search_20261207.json.
+*
+!.gitignore
+!README.md
