@@ -1,0 +1,27 @@
+{
+  "version": "structural-exploratory-v3",
+  "seed": 20261208,
+  "budgets": [0.001, 0.005, 0.02],
+  "primary_budget": 0.005,
+  "strict_tolerance": 1e-6,
+  "margin_matching_caliper": 0.005,
+  "margin_inversion_min_gap": 0.01,
+  "local_budget_fraction": 0.1,
+  "logistic_C": 1,
+  "ridge_alpha": 10,
+  "regularization_C_checks": [0.1, 10],
+  "regularization_ridge_checks": [100, 1],
+  "alignment_replicates": 32,
+  "alignment_steps": [0, 0.25, 0.5, 0.75, 1],
+  "recognition_epsilon": 0.5,
+  "cost_K": 2,
+  "joint_K": [1.5, 2],
+  "feature_sets": {
+    "A": ["nominal_margin", "log_budget"],
+    "A_flexible": ["nominal_margin", "log_budget", "margin_squared", "margin_budget_product"],
+    "B": ["nominal_margin", "log_budget", "attack_overlap", "positive_task_hhi", "task_contrast_sd"],
+    "C": ["nominal_margin", "log_budget", "attack_overlap", "positive_task_hhi", "task_contrast_sd", "honest_audit_tv", "boundary_mass_max", "budget_response_max"],
+    "D_failed": ["nominal_margin", "log_budget", "attack_overlap", "positive_task_hhi", "task_contrast_sd", "honest_audit_tv", "boundary_mass_max", "budget_response_max", "failed_metric_correction"]
+  },
+  "population_inference": false
+}
