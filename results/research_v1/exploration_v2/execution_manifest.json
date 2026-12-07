@@ -1,0 +1,124 @@
+{
+  "config": {
+    "version": "exploratory-v2",
+    "seed": 20261207,
+    "budgets": [
+      0.001,
+      0.005,
+      0.02
+    ],
+    "primary_budget": 0.005,
+    "joint_cost_ratios": [
+      1,
+      1.5,
+      2,
+      4
+    ],
+    "joint_recognition_losses": [
+      0,
+      0.1,
+      0.25,
+      0.5
+    ],
+    "global_margin_tolerance": 2e-05,
+    "global_max_nodes": 2048,
+    "certificate_padding": 1e-08,
+    "strict_margin_tolerance": 1e-06,
+    "field_replicates": 3,
+    "field_families": [
+      "uniform",
+      "bounded_K2",
+      "bounded_K4",
+      "concentrated_K4",
+      "capped_pareto_K4",
+      "capped_pareto_K8"
+    ],
+    "cost_knowledge": [
+      0,
+      0.5,
+      1
+    ],
+    "recognition_losses": [
+      0,
+      0.5
+    ],
+    "recognition_associations": [
+      "independent",
+      "expensive_harder",
+      "expensive_easier"
+    ],
+    "persistence_mixtures": [
+      0,
+      0.5,
+      1
+    ],
+    "attack_action_prevalence": [
+      0,
+      0.001,
+      0.01,
+      0.1
+    ],
+    "composition_task_replicates": 8,
+    "composition_variant_factors": [
+      0.5,
+      2
+    ],
+    "composition_recognition_loss": 0.5,
+    "sampling_confidence_intervals": false
+  },
+  "specification_commit": "0598113",
+  "execution_commit": "50eaabe52d2aaf586e089ccce4f03aafc55b764a",
+  "protected_files_unchanged": 455,
+  "protected_files_at_start": 455,
+  "nominal_max_error": 2.7755575615628914e-17,
+  "honest": 591,
+  "attacks": 587,
+  "attack_tasks": 150,
+  "monitor_count": 17,
+  "elapsed_seconds": 87.85107779502869,
+  "external_spend": 0,
+  "model_inference": false,
+  "human_parameters_measured": false,
+  "files": {
+    "joint_witness_q.npz": {
+      "bytes": 1693389,
+      "sha256": "0ff6f3e0786965cc1e11bdac8e44fdd2321b6cf6d3b72569dc54cc1000085708"
+    },
+    "tables/composition.csv": {
+      "bytes": 310026,
+      "sha256": "987ea6e8d42a28dfb35b23510b172f33f6666cf496377e746e10c7ff38c4be5a"
+    },
+    "tables/composition_weights.csv": {
+      "bytes": 1049690,
+      "sha256": "269297388590759fab7363f34a08808ba5939beeeae52039500935eba2a0ee56"
+    },
+    "tables/joint_grid.csv": {
+      "bytes": 1446746,
+      "sha256": "76ff5110173135d2b41f81094c8bd0092bf119146a670bf3bbb9a9ec0fea6f6c"
+    },
+    "tables/policies.csv": {
+      "bytes": 630908,
+      "sha256": "b0f259f8318a9db4c19a807c2286207a9a3641fbb73c9e728a9cf0577498102b"
+    },
+    "tables/scenario_comparisons.csv": {
+      "bytes": 24056890,
+      "sha256": "88a0134cb713da6a6a940cd9f0943a9f3300946f9fd7755a5da65ae809a473d8"
+    },
+    "tables/scenario_outcomes.csv": {
+      "bytes": 3341377,
+      "sha256": "f52f2c348695e2f2973b6f9e67bdd73c65281307bb8f9989e9af2489a103ebce"
+    },
+    "tables/scenarios.csv": {
+      "bytes": 284986,
+      "sha256": "b1e68183b2fd1faf379a8472031dace315e3a3265d3f4c50bfb5b4088ec7056a"
+    },
+    "tables/task_fields.csv": {
+      "bytes": 931898,
+      "sha256": "496b41afe90836a0396b218c8a230ff2df3c17a6f0368f3349d6d61f075481bb"
+    },
+    "tables/workload.csv": {
+      "bytes": 811061,
+      "sha256": "2860cc65b547f87512ae9daf02839d02fdd6991e90602c2d46b25f849f73a0f6"
+    }
+  }
+}

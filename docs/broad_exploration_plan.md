@@ -41,6 +41,6 @@ Only one implementation slice is active at a time: specification; tested utiliti
 |---|---|---|
 | Specification | Frozen before execution | This file and configs/exploration_v2.json; commit recorded in execution manifest |
 | Utilities and tests | Complete | 12 new semantic tests; full suite 51 passed; prior technical-note claim replay passed |
-| Numerical exploration | Ready to run | Specification commit 0598113; utilities tested before new results |
-| Interpretation and figures | Pending | Full distributions, figure data, unsupported cells and limitations |
-| Completion | Pending | Integrity, test results, hashes and commit |
+| Numerical exploration | Complete | 6528 joint cells; 1386 common-field scenarios; 2448 composition comparisons; first-run CSVs reproduced byte-for-byte |
+| Interpretation and figures | Complete | Findings and models reports, three visually inspected PDF/PNG figures, complete dimension coverage and explicit uncomputed claims |
+| Completion | Complete | Integrated offline runner passed: 51 tests, 6528 witness replays, 1241 raw-score checks, 455 prior files unchanged; results and completion report committed after validation |

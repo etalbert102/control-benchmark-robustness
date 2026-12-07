@@ -1,0 +1,4 @@
+figure,question,sources,limitation
+01_joint_coverage,Which joint comparisons are certified or reversed?,joint_summary.csv;joint_classifications.csv,Bounds conservative; unresolved regions retained
+02_calibration_effort,Do knowledge modes spend the same true effort?,calibration_effort_summary.csv;policies.csv,Finite hypothetical fields; ranges are not CIs
+03_recognition_models,Do rankings depend on repeated-review assumptions and coupling?,persistence_figure_data.csv;scenario_summary.csv;scenarios.csv,Constructed models; effort differs across knowledge modes

@@ -1,0 +1,5 @@
+budget,K,epsilon,pairs,robust,reversal,unresolved,separately_robust,joint_only_reversal
+0.005,1.5,0.25,136,67,35,34,86,0
+0.005,1.5,0.5,136,49,57,30,86,10
+0.005,2.0,0.25,136,41,55,40,46,0
+0.005,2.0,0.5,136,37,77,22,46,2

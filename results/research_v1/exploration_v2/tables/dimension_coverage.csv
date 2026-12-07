@@ -1,0 +1,9 @@
+dimension,source_tables,computed_conditions,limit
+investigation_cost,joint_grid.csv;task_fields.csv,"bounded, concentrated, capped-tail fields",unmeasured per-flag costs
+recognition_effectiveness,joint_grid.csv;scenarios.csv,"perfect, heterogeneous; v1 uniform reference",unmeasured recognition and evidence equivalence
+cost_recognition_dependence,scenarios.csv;task_fields.csv,separate ranks and two monotone couplings,not an estimated correlation
+recognition_persistence,scenario_outcomes.csv,"persistent, independent review, 50/50 mixture",not measured repeated judgments
+audit_budget,policies.csv;joint_grid.csv,expected honest action count versus effort at three budgets,no hard count or clock-time cap
+threshold_calibration,policies.csv,"fixed, interpolated-cost, true-cost",known normalized mean; no learned estimator
+attack_prevalence,workload.csv,four recorded-action prevalence scenarios,"accounting only, no new deployment safety estimand"
+task_composition,composition.csv;composition_weights.csv,18 weighted distributions with shared-q optimization,uniform costs; no estimated population shift

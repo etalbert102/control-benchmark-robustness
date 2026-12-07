@@ -1,0 +1,19 @@
+{
+  "joint_rows": 6528,
+  "joint_only_reversal_cells": 30,
+  "joint_only_reversal_pair_budgets": 30,
+  "primary_K2_e05": {
+    "robust": 37,
+    "reversal": 77,
+    "unresolved": 22,
+    "joint_only_reversal": 2
+  },
+  "common_field_scenarios": 1386,
+  "scenario_pair_rows": 188496,
+  "policy_rows": 2448,
+  "composition_rows": 2448,
+  "max_lp_residual": 8.787116298264105e-12,
+  "max_outer_optimization_width": 1.9518137047411233e-05,
+  "max_budget_error": 9.71445146547012e-17,
+  "max_fixed_threshold_effort_ratio": 1.9777059821243625
+}
