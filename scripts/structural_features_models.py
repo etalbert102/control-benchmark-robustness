@@ -354,7 +354,8 @@ def main():
         elapsed_seconds=time.time() - start,
         original_protected_count=protected,
         external_spend=0,
-        inference=False,
+        new_llm_inference=False,
+        local_statistical_model_fitting=True,
     )
     encoding = {
         name: dict(

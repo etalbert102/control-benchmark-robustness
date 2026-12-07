@@ -432,7 +432,7 @@ def main():
 
 Controlled allocation results also qualify the earlier worst-case narrative. Larger-gap and joint-only reversals are much less common in the tested block-random and input-footprint controls than at saved targeted endpoints. Some occur under partial restoration; many require substantial restoration in this path family. No result estimates human plausibility or globally minimum targeting.
 
-This post-exploration specification was committed as `9f8e06e` before new features/fits. All 501 pre-existing protected files, including the broader exploration and the two-page technical note, are preserved. No new inference, external spend or human observations. See `structural_analysis_derivations.md` for proofs and precise limits, and `structural_analysis_specification.md` for the frozen design.
+This post-exploration specification was committed as `9f8e06e` before new features/fits. All 501 pre-existing protected files, including the broader exploration and the two-page technical note, are preserved. No new LLM inference, external spend or human observations. See `structural_analysis_derivations.md` for proofs and precise limits, and `structural_analysis_specification.md` for the frozen design.
 
 ## 1. Does nominal performance explain robustness?
 
