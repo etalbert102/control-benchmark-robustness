@@ -5,8 +5,8 @@ import gzip
 import hashlib
 import itertools
 import json
-import subprocess
 import os
+import subprocess
 import time
 from pathlib import Path
 
