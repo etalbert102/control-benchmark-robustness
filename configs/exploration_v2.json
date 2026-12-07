@@ -1,0 +1,23 @@
+{
+  "version": "exploratory-v2",
+  "seed": 20261207,
+  "budgets": [0.001, 0.005, 0.02],
+  "primary_budget": 0.005,
+  "joint_cost_ratios": [1, 1.5, 2, 4],
+  "joint_recognition_losses": [0, 0.1, 0.25, 0.5],
+  "global_margin_tolerance": 0.00002,
+  "global_max_nodes": 2048,
+  "certificate_padding": 1e-8,
+  "strict_margin_tolerance": 1e-6,
+  "field_replicates": 3,
+  "field_families": ["uniform", "bounded_K2", "bounded_K4", "concentrated_K4", "capped_pareto_K4", "capped_pareto_K8"],
+  "cost_knowledge": [0, 0.5, 1],
+  "recognition_losses": [0, 0.5],
+  "recognition_associations": ["independent", "expensive_harder", "expensive_easier"],
+  "persistence_mixtures": [0, 0.5, 1],
+  "attack_action_prevalence": [0, 0.001, 0.01, 0.1],
+  "composition_task_replicates": 8,
+  "composition_variant_factors": [0.5, 2],
+  "composition_recognition_loss": 0.5,
+  "sampling_confidence_intervals": false
+}

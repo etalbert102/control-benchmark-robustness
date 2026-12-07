@@ -88,3 +88,7 @@ Changed current verdict from NO-GO to CONDITIONAL GO for narrowed Design B. The 
 ## Technical note review (version 2)
 
 The user requested review of the technical note. Preserved the original PDF, builder, companion archive and manifest under results/research_v1/technical_note_versions/v1. Checked numerical claims against the saved tables and replayed the already-selected Simple/Strong joint witness through the historical reconstruction. Clarified persistent recognition, per-flagged-action cost units, scenario-specific threshold fitting, numerical certificates, seven-pair resampling scope and non-nested alternative recognition models. Replaced the overprecise standalone breakdown example with the verified joint result. This changes exposition, not estimands, parameter sets or scientific tables; no new inference, participants, paid services or full manuscript. The review is author-side, not independent peer review.
+
+## Broader exploration v2 — 6 December 2026
+
+User authorized planning and running the broader exploration. Freeze existing primary specification, technical note v2 and results; use a separate exploratory configuration and output subtree. Cover eight dimensions through bounded joint comparisons, a common-field scenario catalogue and composition diagnostics. Human parameters remain unmeasured; no new inference, cost, manuscript or outreach. Commit the broader specification before new systematic runs.
