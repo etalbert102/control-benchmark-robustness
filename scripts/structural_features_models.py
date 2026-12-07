@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """Reproduce features, cheap mathematical diagnostics and monitor-aware fits."""
 
+import gzip
 import hashlib
 import itertools
 import json
+import subprocess
 import os
 import time
 from pathlib import Path
@@ -175,8 +177,10 @@ def modeling(data, features, cfg):
                 )
             print(f"prediction {family}: {scheme}/{model}/{setting}", flush=True)
     predictions = pd.concat(all_predictions, ignore_index=True)
-    predictions.to_csv(T / "fold_predictions.csv", index=False)
-    pd.DataFrame(coefficients).to_csv(T / "coefficients.csv", index=False)
+    predictions.to_csv(T / "fold_predictions.csv.gz", index=False, compression={"method": "gzip", "mtime": 0})
+    pd.DataFrame(coefficients).to_csv(
+        T / "coefficients.csv.gz", index=False, compression={"method": "gzip", "mtime": 0}
+    )
     pd.DataFrame(audits).to_csv(T / "fold_audit.csv", index=False)
     metrics = []
     for key, frame in predictions.groupby(["family", "scheme", "model", "setting", "fold"]):
@@ -209,7 +213,9 @@ def modeling(data, features, cfg):
         .mean()
         .reset_index()
     )
-    averaged.to_csv(T / "averaged_predictions.csv", index=False)
+    averaged.to_csv(
+        T / "averaged_predictions.csv.gz", index=False, compression={"method": "gzip", "mtime": 0}
+    )
     aggregated = []
     for key, frame in averaged.groupby(["family", "scheme", "model", "setting"]):
         for scope, part in [("all_grid", frame), ("primary_condition", frame[frame.primary_condition])]:
@@ -339,6 +345,8 @@ def main():
     matched_and_censored(data, features, cfg)
     modeling(data, features, cfg)
     result = dict(
+        execution_commit=subprocess.check_output(["git", "rev-parse", "HEAD"]).decode().strip(),
+        specification_commit="9f8e06e",
         protected_files_unchanged=integrity(),
         source_pair_budgets=len(pairs),
         grid_rows=len(data),
@@ -348,6 +356,13 @@ def main():
         external_spend=0,
         inference=False,
     )
+    encoding = {
+        name: dict(
+            uncompressed_sha256=hashlib.sha256(gzip.decompress((T / (name + ".gz")).read_bytes())).hexdigest()
+        )
+        for name in ["fold_predictions.csv", "averaged_predictions.csv", "coefficients.csv"]
+    }
+    (ROOT / "prediction_encoding.json").write_text(json.dumps(encoding, indent=2) + "\n")
     (ROOT / "features_models_execution.json").write_text(json.dumps(result, indent=2) + "\n")
     print(json.dumps(result, indent=2), flush=True)
 

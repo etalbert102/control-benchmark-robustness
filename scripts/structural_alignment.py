@@ -3,6 +3,7 @@
 
 import csv
 import json
+import subprocess
 import time
 from contextlib import ExitStack
 from pathlib import Path
@@ -227,6 +228,8 @@ def main():
                 )
     pd.DataFrame(endpoints).to_csv(T / "alignment_endpoints.csv", index=False)
     report = dict(
+        execution_commit=subprocess.check_output(["git", "rev-parse", "HEAD"]).decode().strip(),
+        specification_commit="9f8e06e",
         rows=counts,
         pair_budgets=len(pairs),
         replicates=cfg["alignment_replicates"],

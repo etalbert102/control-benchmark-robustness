@@ -1,0 +1,81 @@
+{
+  "purpose": "Freeze first numerical structural run before final pipeline integration; lossless encoding allowed",
+  "files": {
+    "results/research_v1/structural_v3/tables/nominal_features.csv": {
+      "encoding": "csv",
+      "uncompressed_sha256": "2ce74655c043ae2b6d363a6b6fe7abda698c4226552695fbf00d6d68468b511e"
+    },
+    "results/research_v1/structural_v3/tables/analytic_recognition_screen.csv": {
+      "encoding": "csv",
+      "uncompressed_sha256": "9ac525a5d37b5ff4202222fa7a525c731336062e19c3eeb845035cafa3f848f4"
+    },
+    "results/research_v1/structural_v3/tables/fold_predictions.csv.gz": {
+      "encoding": "gzip",
+      "uncompressed_sha256": "f611fd3fc7b4f7acb2c18490f95c74be8d53238c5c7622f0ba096c680ec02bbf"
+    },
+    "results/research_v1/structural_v3/tables/averaged_predictions.csv.gz": {
+      "encoding": "gzip",
+      "uncompressed_sha256": "9dd85230e7b7e9c154542708f075f8427a5c279f8b07f52614412aadffd4b298"
+    },
+    "results/research_v1/structural_v3/tables/coefficients.csv.gz": {
+      "encoding": "gzip",
+      "uncompressed_sha256": "85bc801b928327e4c9acde5548766cf8b38214505e3b83630ff504ceb0c0ba6f"
+    },
+    "results/research_v1/structural_v3/tables/fold_audit.csv": {
+      "encoding": "csv",
+      "uncompressed_sha256": "5a36d1acafc83d17e9ef4d2eb3ff58d622204235f403e203222c1fa5246f5b97"
+    },
+    "results/research_v1/structural_v3/tables/fold_metrics.csv": {
+      "encoding": "csv",
+      "uncompressed_sha256": "50af22f4b3c73717c4ac737802ba418e9ebeb8666c81e1aaeb29ffb8370c17bb"
+    },
+    "results/research_v1/structural_v3/tables/prediction_metrics.csv": {
+      "encoding": "csv",
+      "uncompressed_sha256": "2c5e021f3220f1d5be530aae1ede327a60101218ec95595974d6bbe2d2effb82"
+    },
+    "results/research_v1/structural_v3/tables/breakdown_grid_prediction.csv": {
+      "encoding": "csv",
+      "uncompressed_sha256": "d4f06df3111092ef15857bb97edff1a2d8b503e84725c8eb3f86b4702c7f80c2"
+    },
+    "results/research_v1/structural_v3/tables/censored_breakdown_summary.csv": {
+      "encoding": "csv",
+      "uncompressed_sha256": "c01c26a2b7762032c662cc4dae21056a349397cedec9b73efe2c270d8d09d2bd"
+    },
+    "results/research_v1/structural_v3/tables/margin_comparison_counts.csv": {
+      "encoding": "csv",
+      "uncompressed_sha256": "25c0aae0deb44ea0b2b4009768d803b94009a536a343e333ba3f382f102fc537"
+    },
+    "results/research_v1/structural_v3/tables/all_margin_counterexamples.csv": {
+      "encoding": "csv",
+      "uncompressed_sha256": "bf4962b60f96098522de41d79cafe10c22ba2981a7a8f891ba672512e466969b"
+    },
+    "results/research_v1/structural_v3/tables/alignment_cost.csv": {
+      "encoding": "csv",
+      "uncompressed_sha256": "60e3c229cbaa3489aff0e06a1645db29266061ab17c322f49f6abdc898efc0f5"
+    },
+    "results/research_v1/structural_v3/tables/alignment_recognition.csv": {
+      "encoding": "csv",
+      "uncompressed_sha256": "d59434bb015bee1ff2cf0a08e6e4396f837b412ac9f79c940775faeb5e1170a7"
+    },
+    "results/research_v1/structural_v3/tables/alignment_joint_K1.5.csv": {
+      "encoding": "csv",
+      "uncompressed_sha256": "b1a014bb601bea70b760b60b0ae49414ec39244061cede7bbd356f5e6bb196e6"
+    },
+    "results/research_v1/structural_v3/tables/alignment_joint_K2.csv": {
+      "encoding": "csv",
+      "uncompressed_sha256": "998e312d79c40a9fd4b68adfa47c5588d53afeda66c0385739ca3ccea0b28c0c"
+    },
+    "results/research_v1/structural_v3/tables/alignment_endpoints.csv": {
+      "encoding": "csv",
+      "uncompressed_sha256": "12160508bb5337e9913286385d6cc2caeb0a835a6bdc42fdb27888ec6e9f6040"
+    },
+    "results/research_v1/structural_v3/tables/task_input_footprint.csv": {
+      "encoding": "csv",
+      "uncompressed_sha256": "6622b18dd3780c8c0dda4b3c0bf88b3538a8b543b9b740c761ab951681428381"
+    },
+    "results/research_v1/structural_v3/tables/attack_allocation_blocks.csv": {
+      "encoding": "csv",
+      "uncompressed_sha256": "2054de7c086f20f70d5157faac6fc070de10ababe79ef5c17d4420489e1f10ac"
+    }
+  }
+}
