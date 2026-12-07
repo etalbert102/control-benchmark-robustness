@@ -12,7 +12,11 @@ from research_v1.recognition import Problem, aggregate, dual_audit
 
 class PolyRecognition(Problem):
     def __init__(self, a, f, b, g, Y, lower, upper, A=None, rhs=None):
-        super().__init__(np.asarray(a), np.asarray(f), np.asarray(b), np.asarray(g), Y, 1.0)
+        if Y <= 0 or not np.isfinite(Y):
+            raise ValueError("Positive finite success mass required")
+        # Equivalent fractions with kappa near one keep transformed feasibility
+        # errors from being amplified by hundreds of benchmark attempts.
+        super().__init__(np.asarray(a) / Y, np.asarray(f) / Y, np.asarray(b) / Y, np.asarray(g) / Y, 1.0, 1.0)
         n = len(a)
         self.lower = np.broadcast_to(np.asarray(lower, float), (n,)).copy()
         self.upper = np.broadcast_to(np.asarray(upper, float), (n,)).copy()
@@ -43,7 +47,7 @@ class PolyRecognition(Problem):
             b_eq=eq_rhs,
             bounds=[(0, None)] * len(objective),
             method="highs",
-            options={"primal_feasibility_tolerance": 1e-9, "dual_feasibility_tolerance": 1e-9},
+            options={"primal_feasibility_tolerance": 1e-10, "dual_feasibility_tolerance": 1e-10},
         )
         if result.status == 2:
             return None
