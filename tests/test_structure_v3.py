@@ -139,3 +139,18 @@ def test_prediction_scaling_uses_training_only_and_handles_degenerate_classes():
     train.label = 2
     p, _, _, _, _ = fit_predict(train, test, ["x"])
     assert np.array_equal(p, [[0.0, 0.0, 1.0]])
+
+
+def test_alignment_correlation_bounds_against_all_permutations():
+    from research_v1.structure import alignment_requirements, correlation
+
+    a, b, y = np.array([0.9, 0.5, 0.2, 0.3]), np.array([0.2, 0.6, 0.7, 0.2]), np.array([1, 1, 1, 0])
+    groups, target = np.arange(4), np.array([0.5, 0.5, 1, 1])
+    limits, gradient = alignment_requirements(a, b, y, groups, target)
+    for q in map(np.array, set(itertools.permutations(target))):
+        rho = correlation(1 - q, gradient)
+        actual = safety(a * q, y) - safety(b * q, y)
+        if actual < -1e-6:
+            assert rho > limits["q_necessary_correlation"] - 1e-12
+        if rho > limits["q_sufficient_correlation"] + 1e-12:
+            assert actual < -1e-6 + 1e-12

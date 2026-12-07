@@ -199,3 +199,26 @@ def input_lengths(honest, attacks, hg, ag):
 def correlation(x, y):
     x, y = np.asarray(x, float), np.asarray(y, float)
     return float(np.corrcoef(x, y)[0, 1]) if np.std(x) > 1e-14 and np.std(y) > 1e-14 else np.nan
+
+
+def alignment_requirements(ca, cb, y, groups, q, epsilon=0.5, tolerance=1e-6):
+    """Necessary/sufficient Pearson alignment for strict source reversal.
+
+    These are conditional bounds at a fixed cost policy and a fixed q multiset;
+    neither measures human plausibility nor is necessarily attainable in blocks.
+    """
+    ga, _ = source_gradient(ca, y, groups)
+    gb, _ = source_gradient(cb, y, groups)
+    gradient = ga - gb
+    r = 1 - np.asarray(q)
+    screen = recognition_screen(ca, cb, y, groups, epsilon)
+    center = screen["nominal"] - r.mean() * gradient.sum()
+    scale = len(r) * np.std(r) * np.std(gradient)
+    necessary = (center + tolerance - screen["remainder_A"]) / scale if scale > 1e-15 else np.nan
+    sufficient = (center + tolerance + screen["remainder_B"]) / scale if scale > 1e-15 else np.nan
+    return dict(
+        q_necessary_correlation=float(necessary),
+        q_sufficient_correlation=float(sufficient),
+        q_alignment_scale=float(scale),
+        q_linear_center=float(center),
+    ), gradient
