@@ -1,0 +1,20 @@
+{
+  "commit": "6cca40b",
+  "commit_metadata": [
+    "6cca40b1cd80523188519d3a0d0ec56b8f33c596",
+    "2026-12-06T18:06:55-05:00",
+    "Specify post-feasibility estimands, shared sensitivity sets and analysis before systematic comparisons"
+  ],
+  "files": [
+    {
+      "path": "docs/analysis_specification.md",
+      "sha256": "22b138246505b5df6608ea46e944ac9871f92d335016f4caa2e65f8e216e8bc8",
+      "unchanged_since_specification": true
+    },
+    {
+      "path": "configs/research_v1.json",
+      "sha256": "557939e87f7b98857ba63da4ef2cad3de910b9971f64e9c61a7664a844211057",
+      "unchanged_since_specification": true
+    }
+  ]
+}

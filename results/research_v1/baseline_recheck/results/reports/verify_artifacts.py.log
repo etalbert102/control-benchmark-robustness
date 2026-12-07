@@ -1,0 +1,31 @@
+{
+  "passed_checks": 184,
+  "failures": [],
+  "repositories": {
+    "rgreenblatt__control-evaluations": {
+      "sha": "f8076e28863a560222ae7ddcc4442118e09d023d",
+      "local_blobs_checked": 4,
+      "tree_entries": 93
+    },
+    "ejcgan__auditing-sabotage-bench": {
+      "sha": "38de58ca78f4881c71b59a12031ab9ee6dfc18d7",
+      "local_blobs_checked": 8,
+      "tree_entries": 20507
+    },
+    "redwoodresearch__basharena_public": {
+      "sha": "86082fd9111ec58b39c078c628323431e608cfd2",
+      "local_blobs_checked": 2,
+      "tree_entries": 5830
+    },
+    "UKGovernmentBEIS__control-arena": {
+      "sha": "d78ea86c79195e92171c87b1e8c7727673515ab1",
+      "local_blobs_checked": 8,
+      "tree_entries": 1389
+    },
+    "JoachimSchaeffer__AttackSelection": {
+      "sha": "1a0b4c6bf5a125a55b7512fb5ff910da437ad041",
+      "local_blobs_checked": 23,
+      "tree_entries": 237
+    }
+  }
+}

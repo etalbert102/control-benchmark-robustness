@@ -1,0 +1,8 @@
+figure,scientific_question,supported_claim,source_tables
+01_nominal_leaderboard,What are the original comparisons?,Nominal performance differs greatly; audit budget excludes model dollars.,nominal.csv
+02_cost_breakdown,How tightly can cost breakdown be located?,"Many cost thresholds remain bracketed, not sharply identified.",pairs.csv;breakdown_brackets.csv
+03_recognition_breakdown,How much bounded recognition loss eliminates nominal advantages?,Different comparisons have different global grid brackets.,pairs.csv;breakdown_brackets.csv
+04_robustness_coverage,Are conclusions broadly robust or fragile?,Both guarantees and reversals occur; all136 pairs are counted.,coverage_summary.csv
+05_margin_breakdown,Is fragility confined to negligible gaps?,Descriptive relation; some larger nominal gaps admit reversals.,pairs.csv;breakdown_brackets.csv
+06_joint_grid,How do the two uncertainties interact?,Outer guarantees and witnesses leave an unresolved joint region.,joint_shared_q_frontiers.csv
+07_cluster_stability,Are nominal orders stable to task composition?,Small-gap and large-gap comparisons behave differently in resampling.,cluster_stability_summary.csv;cluster_stability.csv

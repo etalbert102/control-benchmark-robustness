@@ -1,0 +1,11 @@
+# Scientific binary artifacts should not be interpreted as text diffs.
+*.pdf binary
+*.parquet binary
+*.npz binary
+*.bin binary
+*.zip binary
+*.png binary
+# CRLF is valid in generated CSV; preserve original downloaded bytes.
+*.csv whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+data/raw/** -whitespace
+literature/research_v1/raw/** -whitespace

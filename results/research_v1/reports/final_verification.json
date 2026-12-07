@@ -1,0 +1,12 @@
+{
+  "checksummed_files": 20,
+  "protected_historical_outputs": 30,
+  "raw_score_positions": 458235,
+  "missing_scores_preserved": 85,
+  "recognition_witnesses": 2448,
+  "maximum_witness_upper_difference": 1.0000000327803349e-08,
+  "maximum_global_bracket_width": 1.865217720943991e-05,
+  "maximum_effort_error": 9.71445146547012e-17,
+  "no_model_inference": true,
+  "external_spend_usd": 0
+}

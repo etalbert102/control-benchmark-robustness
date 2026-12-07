@@ -1,0 +1,25 @@
+# AI control robustness: methodological research phase
+
+Start with [empirical report](docs/empirical_research_report.md), [two-page note](results/research_v1/technical_note.pdf) and [publication assessment](docs/publication_readiness.md). This is a conditional fixed-trace evaluation study; human oversight parameters are unmeasured. No full manuscript has been drafted.
+
+The original feasibility results and raw artifacts are retained. New outputs live under `results/research_v1/`. The post-feasibility specification was committed as `6cca40b` before systematic analysis. It is not a preregistration. All 136 primary monitor pairs are covered at three budgets; no pair was selected for producing a reversal.
+
+Key documents: [foundation](docs/empirical_foundation.md), [formal methodology](docs/formal_methodology.md), [analysis specification](docs/analysis_specification.md), [uncertainty](docs/statistical_uncertainty.md), [novelty review](literature/research_v1/novelty_review.md), [red team](docs/research_red_team.md), [reproduction status](docs/research_reproducibility.md), [decision log](docs/decision_log.md). Each figure's scientific question and exact source data appear in `results/research_v1/tables/figure_register.csv`.
+
+## Reproduce locally
+
+Reference interpreter: Python 3.14.4. Install pinned dependencies in an isolated environment, then run:
+
+```sh
+python3.14 -m venv .venv
+.venv/bin/pip install -r requirements-lock.txt
+sh scripts/run_research_v1.sh
+```
+
+This pipeline is offline after dependency installation. It reruns scientific tables, paired task stability, composition/constraint checks, external reconstruction, figures, reports, note and integrity checks. No LLM/API/model service is called. Tests in the full repository cover the original pipeline as well. The shareable bundle includes the research integration tests; historical feasibility tests/results are retained only in the full repository.
+
+The local companion archive `results/research_v1/reproducibility_bundle.zip` includes scientific code, configuration, tests, source summaries, a derived two-corpus data subset and provenance; no copyrighted literature PDFs or unrelated datasets. Original `monitors.json` remains unchanged in the full repository. When that original is absent, the research loader explicitly uses `data/processed/research_v1/board_subset.json`, whose selection operation and original hash are recorded. This subset preserves the selected score/outcome values and released parity entries. Input SHA-256 files are verified before trusting results.
+
+Optional source retrieval (`research_external_fetch.py`) is separate and not required for reproduction. It preserves public original members and validated range manifests; two unavailable monitor endpoints are documented. The original BashArena raw-score audit is strong; the external MonitoringBench application has source-task provenance and exact board parity but no original monitor-score reconciliation. Data rights differ: BashArena CC BY-SA4.0, MonitoringBench and Palaestra honest release CC BY4.0; see embedded source catalog/cards and provenance. Code bundle preparation is local, not public hosting or permission to ignore upstream notices.
+
+Main outputs: nominal/pair tables, cost certificate/witness rows, global recognition brackets and witness arrays, grid breakdown brackets, constraint alternatives, task-cluster stability and deletion tables, selected joint grids and external comparisons. Costs concern honest action effort, not equal total model+human operating cost. The complete numerical claims are in the reports, including unresolved and robust results.

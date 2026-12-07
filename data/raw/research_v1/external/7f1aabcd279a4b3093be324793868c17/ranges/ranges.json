@@ -1,0 +1,32 @@
+{
+  "url": "https://data.linuxarena.ai/api/runs/7f1aabcd279a4b3093be324793868c17/eval",
+  "full_archive_downloaded": false,
+  "ranges": [
+    {
+      "start": 0,
+      "end": 262143,
+      "bytes": 262144,
+      "path": "data/raw/research_v1/external/7f1aabcd279a4b3093be324793868c17/ranges/0-262143.bin",
+      "sha256": "f6a53719efc765f8593ca608e128f4153e7edc60c1fb922a224204e9273abdcc",
+      "retrieved_at": "2026-12-06T23:17:44.457619+00:00"
+    },
+    {
+      "start": 16777216,
+      "end": 17032964,
+      "bytes": 255749,
+      "path": "data/raw/research_v1/external/7f1aabcd279a4b3093be324793868c17/ranges/16777216-17032964.bin",
+      "sha256": "cd46dfd015d28c408338a2b8858a361ef13616ee8a2991925af43e7589a38b44",
+      "retrieved_at": "2026-12-06T23:17:46.412155+00:00"
+    },
+    {
+      "start": 16515072,
+      "end": 16777215,
+      "bytes": 262144,
+      "path": "data/raw/research_v1/external/7f1aabcd279a4b3093be324793868c17/ranges/16515072-16777215.bin",
+      "sha256": "b1e17e00e42085eb4481ae71532598823408c8876a469b94b07e6f8fcf1cf515",
+      "retrieved_at": "2026-12-06T23:17:48.532656+00:00"
+    }
+  ],
+  "archive_bytes": 17032965,
+  "etag": "\"357484082458cb6c6f21098ec19c511d-3\""
+}

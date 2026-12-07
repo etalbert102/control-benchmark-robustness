@@ -28,3 +28,19 @@ The pinned framework implementation and prompt sources were read, not executed, 
 Primary comparisons can use a standardized hypothetical auditor evidence packet (task, environment, flagged prefix) independent of the monitor's internal prompt. Different monitors flag at different prefixes: sharing a constant trajectory recognition probability therefore additionally assumes stable case auditability across prefixes. This is an explicit sensitivity abstraction, not verified human behavior. A prefix-aware recognition-floor analysis is needed as a model check; configuration pairs with unequal monitor inputs must be flagged in all tables.
 
 Provider dollars are recorded computational expenditures, not human effort measurements. Several configurations have incomplete cost records. Equal human audit budgets cannot be described as equal combined compute-and-human operating costs. The full-trace design supports post-hoc interception calculations conditional on fixed attacks; it does not identify adaptive attack responses, edited/resampled branches or actual auditor success.
+
+## Source assumptions and interpretation dependencies
+
+At pinned Control Tower commit9d16c68156535867396f658a8834112f0ec32863, `data/raw/leaderboard/source/src/control_tower/metrics/control.py:24` fits the threshold, line62 maps scores to audit probabilities, line79 calculates pre-harm catch probability, and line108 calculates source safety. `metrics/audit.py:160` and line262 define the honest-action budget. `docs/safety-curves.md:73` explicitly describes showing the prefix before the proposed action runs. `_monitor.py:541` and `apollo_watcher.py:45,246` in the separately pinned monitor sources document prompt/service differences. These are source locations, not executed dependencies.
+
+| Feature | What source establishes | Interpretation boundary |
+| --- | --- | --- |
+| Audited malicious attempts count as catches | Explicit in control.caught/safety | Human recognition is idealized in this post-hoc metric; actual human accuracy is unmeasured |
+| Honest action count budget and randomized ties | Explicit in threshold/audit_budget | Equating it to human effort implicitly treats reviews as homogeneous |
+| Review duration and imperfect recognition | No such variables in this metric | Outside this benchmark metric, not an empirical finding that latency/mistakes are absent |
+| Changed intervention branches/usefulness | Documentation requires protocol-matched honest settings | Fixed traces do not identify editing, resampling, adaptive responses or changed usefulness |
+| Shared auditor evidence | Prefix convention described; human presentation/rationale not observed | Our common presentation and cross-prefix stable q are stipulated sensitivity conditions |
+
+The investigation concerns extrapolations from a deliberately simplified metric. It does not criticize the benchmark for failing to measure human constructs outside its intended evaluation.
+
+The pairwise `same_model` flag means the same model/reasoning variant, not merely a shared provider family; `equal_monitor_information` denotes intended prompt information class. Neither flag implies equivalent inference expenditure or a verified equality of provider-visible inputs. The main report also provides descriptive structure diagnostics and a separate analytical recall reference.

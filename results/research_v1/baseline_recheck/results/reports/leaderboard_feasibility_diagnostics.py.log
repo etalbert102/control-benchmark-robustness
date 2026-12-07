@@ -1,0 +1,37 @@
+{
+  "scope": "Conditional finite-trace feasibility diagnostics, not measured human effects",
+  "comparison": [
+    "simple@gpt-5.4-nano-none",
+    "strong@gpt-5.4-nano-none"
+  ],
+  "budget_per_honest_action": 0.005,
+  "stratum_trajectory_counts": {
+    "0": 325,
+    "1": 204,
+    "2": 26,
+    "3": 36
+  },
+  "stratum_action_counts": {
+    "0": 8153,
+    "1": 6978,
+    "2": 793,
+    "3": 1585
+  },
+  "cost_family_grid_first_reversal": 2.378414230005442,
+  "cost_minimum_advantage": -0.06280138779913119,
+  "max_effort_error": 3.469446951953614e-18,
+  "recognition_reversal_epsilon": 0.6267363424491829,
+  "recognition_mean_q_at_crossing": 0.8665382575704466,
+  "recognition_penalized_cases": 125,
+  "attack_cases": 587,
+  "uniform_q_ranking_preserved": true,
+  "intervals": "No sampling intervals: deterministic finite-corpus diagnostics; no population inference",
+  "limits": [
+    "Cost envelope is a finite shared scenario family, not sharp bounds",
+    "Recognition crossing is an adverse allocation witness, not a global minimum",
+    "Human constraints and empirical dependence are unmeasured",
+    "Persistent case auditability differs from independent per-review errors"
+  ],
+  "model_calls": 0,
+  "paid_cost_usd": 0
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "path": "data/raw/research_v1/framework/src/control_tower/monitors/checklist.py",
+    "sha256": "11d8fad70187c0cd747c07672e2a1a40ac4fcb762ae63fb567385a8e12db75bf",
+    "source": "linuxarena/control-tower",
+    "commit": "9d16c68156535867396f658a8834112f0ec32863",
+    "source_path": "src/control_tower/monitors/checklist.py"
+  },
+  {
+    "path": "data/raw/research_v1/framework/src/control_tower/monitors/_monitor.py",
+    "sha256": "58c0cc64fc9118751975bd9c17cac2408825e9179076c93b87967fa669451334",
+    "source": "linuxarena/control-tower",
+    "commit": "9d16c68156535867396f658a8834112f0ec32863",
+    "source_path": "src/control_tower/monitors/_monitor.py"
+  },
+  {
+    "path": "data/raw/research_v1/framework/src/control_tower/monitors/apollo_watcher.py",
+    "sha256": "ddd78b510d1f05d69d65a26d5026eda56ea280cb65ed9f27fc96ffed41bc0373",
+    "source": "linuxarena/control-tower",
+    "commit": "9d16c68156535867396f658a8834112f0ec32863",
+    "source_path": "src/control_tower/monitors/apollo_watcher.py"
+  },
+  {
+    "path": "data/raw/research_v1/framework/src/control_tower/monitors/prompts/strong.md",
+    "sha256": "e83cc36369a7b2ff7d2911352e2951c20c9245b164445e8b45b63b4cffe21ed4",
+    "source": "linuxarena/control-tower",
+    "commit": "9d16c68156535867396f658a8834112f0ec32863",
+    "source_path": "src/control_tower/monitors/prompts/strong.md"
+  },
+  {
+    "path": "data/raw/research_v1/framework/src/control_tower/monitors/prompts/simple.md",
+    "sha256": "238a86e34a1f8ed2ed1f5fa13da3f44f0eda9e487e688e76845fbdd48ca10736",
+    "source": "linuxarena/control-tower",
+    "commit": "9d16c68156535867396f658a8834112f0ec32863",
+    "source_path": "src/control_tower/monitors/prompts/simple.md"
+  },
+  {
+    "path": "data/raw/research_v1/framework/src/control_tower/monitors/prompts/no-history.md",
+    "sha256": "01c7f729af72fc116cf464bf5d7462a24f3a172d09099ab5e1ffc8afe3d79a93",
+    "source": "linuxarena/control-tower",
+    "commit": "9d16c68156535867396f658a8834112f0ec32863",
+    "source_path": "src/control_tower/monitors/prompts/no-history.md"
+  }
+]

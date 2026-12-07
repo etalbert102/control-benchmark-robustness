@@ -1,0 +1,66 @@
+Prepared/verified 10 analysis input files
+....................                                                     [100%]
+20 passed in 6.94s
+completed budget 0.001; 136 comparisons
+completed budget 0.005; 272 comparisons
+completed budget 0.02; 408 comparisons
+{
+  "comparisons": 408,
+  "monitor_count": 17,
+  "budgets": [
+    0.001,
+    0.005,
+    0.02
+  ],
+  "task_count": 150,
+  "scored_attacks": 587,
+  "scored_honest": 591,
+  "cost_rows": 2856,
+  "recognition_rows": 2448,
+  "recognition_max_width": 1.865217720943991e-05,
+  "unresolved_optimizations": 0,
+  "max_lp_residual": 1.3171530533607036e-11,
+  "max_effort_error": 9.71445146547012e-17,
+  "elapsed_seconds": 19.062168836593628,
+  "interpretation": "finite-trace, hypothetical human bounds; not measured operational effects"
+}
+completed bootstrap elapsed 6.4
+completed subsample elapsed 12.3
+all diagnostics complete 97.3
+Continuous uniform recognition invariant pairs: 408 / 408
+{
+  "dataset": "monitoringbench",
+  "raw_honest": 550,
+  "raw_attack": 2644,
+  "included_honest": 545,
+  "included_attack": 2644,
+  "honest_tasks": 116,
+  "attack_tasks": 136,
+  "honest_attack_task_overlap": 116,
+  "primary_attack_task_overlap": 26,
+  "primary_honest_task_overlap": 125,
+  "all_attack_success": true,
+  "monitor_count": 6,
+  "released_values_reproduced": 120,
+  "max_absolute_reference_error": 2.220446049250313e-16,
+  "original_monitor_score_logs_verified": false,
+  "original_source_task_summaries_verified": true,
+  "task_frequency_check_against_master": true,
+  "raw_summary_limit": "two monitor archives404; no independent raw-score position reconciliation",
+  "interpretation": "second corpus, same BashArena environment family and many overlapping tasks; not independent domain or human validation"
+}
+Source vs recall reference classification differences at primary epsilon .5: 0
+Research reports generated
+Wrote technical_note.pdf
+{
+  "checksummed_files": 20,
+  "protected_historical_outputs": 0,
+  "raw_score_positions": 458235,
+  "missing_scores_preserved": 85,
+  "recognition_witnesses": 2448,
+  "maximum_witness_upper_difference": 1.0000000327803349e-08,
+  "maximum_global_bracket_width": 1.865217720943991e-05,
+  "maximum_effort_error": 9.71445146547012e-17,
+  "no_model_inference": true,
+  "external_spend_usd": 0
+}

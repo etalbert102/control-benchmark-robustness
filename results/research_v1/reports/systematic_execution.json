@@ -1,0 +1,66 @@
+{
+  "config": {
+    "version": "post-feasibility-v1",
+    "seed": 20261206,
+    "dataset": "basharena",
+    "budgets": [
+      0.001,
+      0.005,
+      0.02
+    ],
+    "primary_budget": 0.005,
+    "cost_ratios": [
+      1,
+      1.25,
+      1.5,
+      2,
+      3,
+      4,
+      8
+    ],
+    "recognition_losses": [
+      0,
+      0.1,
+      0.25,
+      0.5,
+      0.75,
+      1
+    ],
+    "mean_failure_cap_alternative": 0.1,
+    "primary_sharing": "main_task",
+    "nominal_tie_tolerance": 1e-08,
+    "substantive_margin": 0.01,
+    "strict_reversal_tolerance": 1e-06,
+    "global_margin_tolerance": 2e-05,
+    "global_max_nodes": 2048,
+    "lp_feasibility_tolerance": 1e-09,
+    "certificate_padding": 1e-08,
+    "cost_inversion_iterations": 38,
+    "stability_resamples": 120,
+    "subsampling_fraction": 0.7,
+    "stability_pairs": "three smallest and three largest nominal gaps at primary budget, excluding ties; plus preobserved Simple/Strong same-model pair",
+    "stability_grid": {
+      "cost_ratio": 2,
+      "recognition_loss": 0.25
+    },
+    "external_selection": "stage12: first alphabetically named established second setting with honest/attack action scores and side-success labels, >=100 complete cases each and >=3 monitors; no outcome-based choice"
+  },
+  "comparisons": 408,
+  "monitor_count": 17,
+  "budgets": [
+    0.001,
+    0.005,
+    0.02
+  ],
+  "task_count": 150,
+  "scored_attacks": 587,
+  "scored_honest": 591,
+  "cost_rows": 2856,
+  "recognition_rows": 2448,
+  "recognition_max_width": 1.865217720943991e-05,
+  "unresolved_optimizations": 0,
+  "max_lp_residual": 1.3171530533607036e-11,
+  "max_effort_error": 9.71445146547012e-17,
+  "elapsed_seconds": 19.02988910675049,
+  "interpretation": "finite-trace, hypothetical human bounds; not measured operational effects"
+}

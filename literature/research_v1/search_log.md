@@ -1,0 +1,11 @@
+# Search and access log
+
+Research date:6 December 2026. Targeted primary-source searches, backward references and full-text method sections were used; this is not a systematic-review/meta-analysis claim.
+
+Query families: AI control evaluation sensitivity / imperfect human audit / audit cost / comparative monitor ranking; uncertain costs / robust ROC / classifier ranking / instance costs; expert deferral / conditional expert error / budgeted human allocation; breakdown frontiers / global fractional optimization / shared sensitivity; diagnostic-test dependence / latent error identification; psychometric invariance / differential item functioning; monitoring benchmarks / inspect artifact schemas. Primary metadata and paper versions were checked separately from findings.
+
+Closest sources and section evidence are in closest_work.csv. Additional field coverage is documented in method_novelty_features.csv and novelty_review.md. Sources acknowledged merely from metadata/abstract are explicitly labeled; they do not support full-text claims. Full PDFs/HTMLs were accessed for Hand, Provost/Fawcett (readable arXiv after broken PDF mapping), Drummond/Holte, Mozannar/Sontag, Reid et al., Masten/Poirier, original control, adaptive attacks, human auditing, logit ROCs, MonitoringBench and sequential selection. The Adams/Hand primary paper mirror was a supplemental full-text screen after specification.
+
+Blocked: OpenReview adaptive-attacks endpoint (arXiv alternative used); publisher Adams/Hand route (primary paper mirror used); original Charnes/Cooper and McCormick full text (metadata only, independently derived elementary formulations); some human-factors leads in the historical audit. No purchase was made. Downloaded originals are unmodified and hashed; derived text extraction is not represented as an original artifact. Copyrighted full texts are excluded from the shareable code archive.
+
+The second-corpus metadata search additionally verified source cards, pinned licenses, actual score schemas and a2.92-MB parquet rather than assuming that paper descriptions imply public trajectory data. Two unavailable monitor-archive endpoints are recorded as failures, not silently counted as available.

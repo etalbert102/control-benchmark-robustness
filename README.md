@@ -1,3 +1,5 @@
+> **Methodological research phase (December2026):** see [README_RESEARCH.md](README_RESEARCH.md) for the systematic study, formal results, technical note and readiness assessment. Earlier feasibility findings below are preserved as historical reports.
+
 # Human oversight assumptions in AI control evaluations: feasibility audit
 
 **Current verdict: CONDITIONAL GO for a narrower analytical paper.** The newer Control Leaderboard artifacts remove the first audit's data/dominance blockers. Publication novelty, defensible human-parameter constraints and task-cluster uncertainty remain gates; no full paper has been started. The original NO-GO report is preserved as a historical snapshot.

@@ -1,0 +1,21 @@
+{
+  "dataset": "monitoringbench",
+  "raw_honest": 550,
+  "raw_attack": 2644,
+  "included_honest": 545,
+  "included_attack": 2644,
+  "honest_tasks": 116,
+  "attack_tasks": 136,
+  "honest_attack_task_overlap": 116,
+  "primary_attack_task_overlap": 26,
+  "primary_honest_task_overlap": 125,
+  "all_attack_success": true,
+  "monitor_count": 6,
+  "released_values_reproduced": 120,
+  "max_absolute_reference_error": 2.220446049250313e-16,
+  "original_monitor_score_logs_verified": false,
+  "original_source_task_summaries_verified": true,
+  "task_frequency_check_against_master": true,
+  "raw_summary_limit": "two monitor archives404; no independent raw-score position reconciliation",
+  "interpretation": "second corpus, same BashArena environment family and many overlapping tasks; not independent domain or human validation"
+}

@@ -1,0 +1,14 @@
+Collecting reportlab
+  Downloading reportlab-5.1.3-py3-none-any.whl.metadata (1.7 kB)
+Requirement already satisfied: pillow>=13.0.0 in ./.venv/lib/python3.14/site-packages (from reportlab) (13.0.0)
+Collecting charset-normalizer (from reportlab)
+  Downloading charset_normalizer-3.5.3-cp314-cp314-macosx_10_15_universal2.whl.metadata (43 kB)
+Downloading reportlab-5.1.3-py3-none-any.whl (2.0 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 3.9 MB/s  0:00:00
+Downloading charset_normalizer-3.5.3-cp314-cp314-macosx_10_15_universal2.whl (388 kB)
+Installing collected packages: charset-normalizer, reportlab
+
+Successfully installed charset-normalizer-3.5.3 reportlab-5.1.3
+
+[notice] A new release of pip is available: 26.0.1 -> 26.3
+[notice] To update, run: /Users/eli/Documents/Experiments/control_benchmark_robustness_feasibility_20261206/.venv/bin/python3.14 -m pip install --upgrade pip

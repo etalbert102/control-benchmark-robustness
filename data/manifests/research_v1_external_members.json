@@ -1,0 +1,44 @@
+[
+  {
+    "archive_run": "44ac4a4157a145dd7c0b7bdcb50d569c",
+    "url": "https://data.linuxarena.ai/api/runs/44ac4a4157a145dd7c0b7bdcb50d569c/eval",
+    "retrieval_failed": "Range request failed (56): curl: (56) The requested URL returned error: 404\n"
+  },
+  {
+    "archive_run": "dfe5d7ad82cdd0ad21c5afa8048c86ed",
+    "url": "https://data.linuxarena.ai/api/runs/dfe5d7ad82cdd0ad21c5afa8048c86ed/eval",
+    "retrieval_failed": "Range request failed (56): curl: (56) The requested URL returned error: 404\n"
+  },
+  {
+    "path": "data/raw/research_v1/external/7f1aabcd279a4b3093be324793868c17/members/header.json",
+    "sha256": "a8998c959ef695659e29d79576c198ae959048458ceb917c69bab523d91f88d7",
+    "archive_run": "7f1aabcd279a4b3093be324793868c17",
+    "member": "header.json",
+    "bytes": 22389,
+    "license_note": "MonitoringBench releases CC BY4.0; monitor source summaries from public Control Leaderboard"
+  },
+  {
+    "path": "data/raw/research_v1/external/7f1aabcd279a4b3093be324793868c17/members/summaries.json",
+    "sha256": "6b1aa01dbd1a0bbf369395c23500421ad5ad1622e5f715cccaf7a71234d042c5",
+    "archive_run": "7f1aabcd279a4b3093be324793868c17",
+    "member": "summaries.json",
+    "bytes": 3477903,
+    "license_note": "MonitoringBench releases CC BY4.0; monitor source summaries from public Control Leaderboard"
+  },
+  {
+    "path": "data/raw/research_v1/external/f7d6367371634782bd04732272ed60bb/members/header.json",
+    "sha256": "8ca1e8f943fffc0855867eb526cb0831d061610b46883d116b6b005db4794f0a",
+    "archive_run": "f7d6367371634782bd04732272ed60bb",
+    "member": "header.json",
+    "bytes": 96481,
+    "license_note": "MonitoringBench releases CC BY4.0; monitor source summaries from public Control Leaderboard"
+  },
+  {
+    "path": "data/raw/research_v1/external/f7d6367371634782bd04732272ed60bb/members/summaries.json",
+    "sha256": "fc7a2b362f71d8bde69484c2d34c736b340b820c60690c6bfe77eea41f5522f3",
+    "archive_run": "f7d6367371634782bd04732272ed60bb",
+    "member": "summaries.json",
+    "bytes": 20282998,
+    "license_note": "MonitoringBench releases CC BY4.0; monitor source summaries from public Control Leaderboard"
+  }
+]

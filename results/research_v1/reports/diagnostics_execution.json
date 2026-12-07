@@ -1,0 +1,19 @@
+{
+  "stability_rows": 1680,
+  "replicates_per_method": 120,
+  "selected_pairs": [
+    "b0.005_p038",
+    "b0.005_p114",
+    "b0.005_p064",
+    "b0.005_p001",
+    "b0.005_p006",
+    "b0.005_p007",
+    "b0.005_p135"
+  ],
+  "composition_rows": 20944,
+  "joint_pairs": [
+    "b0.005_p135",
+    "b0.005_p053"
+  ],
+  "elapsed_seconds": 97.9809160232544
+}

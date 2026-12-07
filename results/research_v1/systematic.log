@@ -1,0 +1,23 @@
+completed budget 0.001; 136 comparisons
+completed budget 0.005; 272 comparisons
+completed budget 0.02; 408 comparisons
+{
+  "comparisons": 408,
+  "monitor_count": 17,
+  "budgets": [
+    0.001,
+    0.005,
+    0.02
+  ],
+  "task_count": 150,
+  "scored_attacks": 587,
+  "scored_honest": 591,
+  "cost_rows": 2856,
+  "recognition_rows": 2448,
+  "recognition_max_width": 1.865217720943991e-05,
+  "unresolved_optimizations": 0,
+  "max_lp_residual": 1.3171530533607036e-11,
+  "max_effort_error": 9.71445146547012e-17,
+  "elapsed_seconds": 18.851526975631714,
+  "interpretation": "finite-trace, hypothetical human bounds; not measured operational effects"
+}

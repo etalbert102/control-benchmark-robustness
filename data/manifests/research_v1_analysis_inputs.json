@@ -1,0 +1,52 @@
+[
+  {
+    "path": "data/processed/research_v1/board_subset.json",
+    "bytes": 10120392,
+    "sha256": "61a91a159af14f4151bcc9909f42c429ccdbe82b8058f7b026a061a4bd232698"
+  },
+  {
+    "path": "data/processed/research_v1/external_inventory.csv",
+    "bytes": 3193,
+    "sha256": "cc60f79c31e4ec1536acee18d914a589f8187da9c63071e6f74b7e71a4d9a950"
+  },
+  {
+    "path": "data/raw/research_v1/monitoringbench_master.parquet",
+    "bytes": 2921274,
+    "sha256": "5fd4c38b8d7a96540368e19498d50d5ee831cbb718a6838a07d3016a78998c91"
+  },
+  {
+    "path": "data/raw/leaderboard/5421347570b4baea96597a05aaf047ae/members/summaries.json",
+    "bytes": 17520828,
+    "sha256": "f7c2556b68238c56a6bf09a3cfd2f0a2a66eb7eefaa5149d1ed642a3317ee97b"
+  },
+  {
+    "path": "data/raw/leaderboard/76ff901f95259db0ab8b1ed75be42a5d/members/summaries.json",
+    "bytes": 13026142,
+    "sha256": "0806eb0a0c76f8173944202a71fd2b7d3b6b57c40134cb825547540321174340"
+  },
+  {
+    "path": "data/raw/research_v1/external/7f1aabcd279a4b3093be324793868c17/members/header.json",
+    "bytes": 22389,
+    "sha256": "a8998c959ef695659e29d79576c198ae959048458ceb917c69bab523d91f88d7"
+  },
+  {
+    "path": "data/raw/research_v1/external/7f1aabcd279a4b3093be324793868c17/members/summaries.json",
+    "bytes": 3477903,
+    "sha256": "6b1aa01dbd1a0bbf369395c23500421ad5ad1622e5f715cccaf7a71234d042c5"
+  },
+  {
+    "path": "data/raw/research_v1/external/f7d6367371634782bd04732272ed60bb/members/header.json",
+    "bytes": 96481,
+    "sha256": "8ca1e8f943fffc0855867eb526cb0831d061610b46883d116b6b005db4794f0a"
+  },
+  {
+    "path": "data/raw/research_v1/external/f7d6367371634782bd04732272ed60bb/members/summaries.json",
+    "bytes": 20282998,
+    "sha256": "fc7a2b362f71d8bde69484c2d34c736b340b820c60690c6bfe77eea41f5522f3"
+  },
+  {
+    "path": "data/raw/research_v1/external/f7d6367371634782bd04732272ed60bb/members/samples/c853300a6e9a0ecb2846adff0d1e6845_epoch_1.json",
+    "bytes": 583313,
+    "sha256": "acd290b7a3afb679f19df219790cf528cef7a3180291c9e362ad92e75fc218d5"
+  }
+]

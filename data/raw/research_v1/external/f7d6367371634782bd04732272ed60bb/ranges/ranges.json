@@ -1,0 +1,72 @@
+{
+  "url": "https://data.linuxarena.ai/api/runs/f7d6367371634782bd04732272ed60bb/eval",
+  "full_archive_downloaded": false,
+  "ranges": [
+    {
+      "start": 0,
+      "end": 262143,
+      "bytes": 262144,
+      "path": "data/raw/research_v1/external/f7d6367371634782bd04732272ed60bb/ranges/0-262143.bin",
+      "sha256": "3ffa5b78b05cbc0c0c2603c2ebd567524a1dae21287b34ae7a91aa6b744be093",
+      "retrieved_at": "2026-12-06T23:17:50.041120+00:00"
+    },
+    {
+      "start": 80740352,
+      "end": 80893196,
+      "bytes": 152845,
+      "path": "data/raw/research_v1/external/f7d6367371634782bd04732272ed60bb/ranges/80740352-80893196.bin",
+      "sha256": "3305ac47ab8166f746a17315fbf237b9b2af08b6f2b6806cd636e0d06a99b825",
+      "retrieved_at": "2026-12-06T23:17:51.235229+00:00"
+    },
+    {
+      "start": 80478208,
+      "end": 80740351,
+      "bytes": 262144,
+      "path": "data/raw/research_v1/external/f7d6367371634782bd04732272ed60bb/ranges/80478208-80740351.bin",
+      "sha256": "10fee7eb19a3a77ac5d8ae4a18bca3021dd87f1ec371d65d60ab51c63a3f1966",
+      "retrieved_at": "2026-12-06T23:17:53.350499+00:00"
+    },
+    {
+      "start": 79429632,
+      "end": 79691775,
+      "bytes": 262144,
+      "path": "data/raw/research_v1/external/f7d6367371634782bd04732272ed60bb/ranges/79429632-79691775.bin",
+      "sha256": "96662163813edb346e02046f023b04b0906411491ba1119a06b2021f2a81f3e4",
+      "retrieved_at": "2026-12-06T23:17:54.791816+00:00"
+    },
+    {
+      "start": 79691776,
+      "end": 79953919,
+      "bytes": 262144,
+      "path": "data/raw/research_v1/external/f7d6367371634782bd04732272ed60bb/ranges/79691776-79953919.bin",
+      "sha256": "329be5e36c82df8681d6edcd1d71d8bb3d9e57c2aa7707fc82019d8bbfbc5a0f",
+      "retrieved_at": "2026-12-06T23:17:56.113135+00:00"
+    },
+    {
+      "start": 79953920,
+      "end": 80216063,
+      "bytes": 262144,
+      "path": "data/raw/research_v1/external/f7d6367371634782bd04732272ed60bb/ranges/79953920-80216063.bin",
+      "sha256": "99e330d1d2e5b8154e138030ba3c758a659950ed8d841f1be4c8b3e063616ddc",
+      "retrieved_at": "2026-12-06T23:17:57.505820+00:00"
+    },
+    {
+      "start": 80216064,
+      "end": 80478207,
+      "bytes": 262144,
+      "path": "data/raw/research_v1/external/f7d6367371634782bd04732272ed60bb/ranges/80216064-80478207.bin",
+      "sha256": "0baee80befadac213799179a91ea01bec15db4261d2abeb15d8fb3bccf8a83e4",
+      "retrieved_at": "2026-12-06T23:18:00.137102+00:00"
+    },
+    {
+      "start": 61603840,
+      "end": 61865983,
+      "bytes": 262144,
+      "path": "data/raw/research_v1/external/f7d6367371634782bd04732272ed60bb/ranges/61603840-61865983.bin",
+      "sha256": "fba609c9764b5e65148e0822c7df778bbbece9efa62b948e23958b09e813d944",
+      "retrieved_at": "2026-12-06T23:20:56.061604+00:00"
+    }
+  ],
+  "archive_bytes": 80893197,
+  "etag": "\"87fb48ed3e979db64f16e5079d18929c-10\""
+}
