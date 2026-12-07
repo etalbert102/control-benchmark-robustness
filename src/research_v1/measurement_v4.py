@@ -59,7 +59,7 @@ def optimal_linear_queries(gradients, prior_width=0.5, reveal_width=0.1):
 
 
 def apply_query_intervals(truth, selected, lower, upper, halfwidth):
-    lo, hi = np.asarray(lower).copy(), np.asarray(upper).copy()
+    lo, hi = np.asarray(lower, float).copy(), np.asarray(upper, float).copy()
     ids = np.asarray(selected, int)
     lo[ids] = np.maximum(lo[ids], np.asarray(truth)[ids] - halfwidth)
     hi[ids] = np.minimum(hi[ids], np.asarray(truth)[ids] + halfwidth)

@@ -6,8 +6,13 @@ from scipy.optimize import linprog
 
 from research_v1.core import Monitor, normalize_cost
 from research_v1.exploration import safety
-from research_v1.measurement_v4 import box_effort_extrema, optimal_linear_queries, policy_envelope
-from research_v1.polytope_v4 import mean_rows, solve
+from research_v1.measurement_v4 import (
+    apply_query_intervals,
+    box_effort_extrema,
+    optimal_linear_queries,
+    policy_envelope,
+)
+from research_v1.polytope_v4 import PolyRecognition, mean_rows, solve
 from research_v1.recognition import solve as old_solve
 from research_v1.targeting_v4 import breakdown, min_square_failure
 
@@ -108,3 +113,27 @@ def test_nested_breakdown_brackets_and_censoring():
     assert r["lower"] <= 0.2002 <= r["upper"]
     censored = breakdown(evaluate, 0.1)
     assert np.isinf(censored["upper"]) and censored["status"] == "no_reversal_certified_in_domain"
+
+
+def test_large_success_mass_tiny_moment_and_fixed_coordinate_scaling():
+    a, f = np.array([100.0, 200.0, 50.0]), np.array([2.0, 3.0, 1.0])
+    b, g = np.array([90.0, 190.0, 55.0]), np.array([1.0, 4.0, 2.0])
+    lower, upper = np.array([0.75, 0.5, 0.75]), np.array([0.75, 1.0, 0.75])
+    A = np.array([[1e-4, -2e-4, 1e-4], [-1e-4, 2e-4, -1e-4]])
+    values = []
+    for scale in [1.0, 1000.0]:
+        p = PolyRecognition(
+            scale * a, scale * f, scale * b, scale * g, scale * 569, lower, upper, A, [0.0, 0.0]
+        )
+        r = p.solve(tol=1e-7)
+        assert r["residual"] < 1e-7
+        assert np.allclose(r["q"], 0.75, atol=1e-8)
+        values.append([r["lower"], r["upper"]])
+    assert np.allclose(values[0], values[1], atol=1e-9)
+
+
+def test_parameter_revelations_preserve_fractional_precision_with_integer_bounds():
+    truth = np.array([1.2, 0.8])
+    lo, hi = apply_query_intervals(truth, [0], np.array([0, 0]), np.array([2, 2]), 0.1)
+    assert lo[0] == pytest.approx(1.1) and hi[0] == pytest.approx(1.3)
+    assert lo[0] <= truth[0] <= hi[0]
