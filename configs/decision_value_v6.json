@@ -1,0 +1,29 @@
+{
+  "version": "conditional-monitor-selection-v6",
+  "seed": 20261211,
+  "budgets": [0.001, 0.005, 0.02],
+  "primary_budget": 0.005,
+  "neighbor_budget_factors": [0.5, 1, 2],
+  "sets": [
+    {"name": "primary", "K": 2, "epsilon": 0.5, "mean_q_floor": null},
+    {"name": "lower_cost", "K": 1.5, "epsilon": 0.5, "mean_q_floor": null},
+    {"name": "higher_recognition", "K": 2, "epsilon": 0.25, "mean_q_floor": null},
+    {"name": "higher_cost", "K": 4, "epsilon": 0.5, "mean_q_floor": null},
+    {"name": "mean_recognition", "K": 2, "epsilon": 0.5, "mean_q_floor": 0.9}
+  ],
+  "untargeted_replicates": 64,
+  "untargeted_families": ["linear", "binary"],
+  "associations": ["independent", "same_driver", "opposed_driver"],
+  "global_tolerance": 0.00002,
+  "global_max_nodes": 2048,
+  "numerical_padding": 1e-8,
+  "tie_tolerance": 1e-8,
+  "order_tolerance": 0.000001,
+  "consequential_regret": 0.01,
+  "secondary_consequence_thresholds": [0.005, 0.02],
+  "untargeted_mean_regret_gain": 0.001,
+  "nominal_sacrifice_limit": 0.01,
+  "leading_pair_refinement_cap_per_setting": 12,
+  "new_model_inference": false,
+  "external_spend_usd": 0
+}
