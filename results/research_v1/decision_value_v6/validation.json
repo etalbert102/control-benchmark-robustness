@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "protected_prior_files_unchanged": 719,
+  "protected_at_start": 719,
+  "saved_common_fields": 19342,
+  "recomputed_field_monitor_budget_scores": 539884,
+  "independent_raw_score_loop_checks": 120,
+  "complete_scenario_regret_rows_checked": 439875,
+  "maximum_errors": {
+    "histogram_replay": 5.551115123125783e-16,
+    "native_replay": 7.771561172376096e-16,
+    "scenario_regret": 0.0,
+    "effort": 2.220446049250313e-16
+  },
+  "all_declared_selection_problems": true,
+  "primary_gate_fails": true,
+  "interpretation": "Finite conditional benchmark selection; no estimated human distribution"
+}

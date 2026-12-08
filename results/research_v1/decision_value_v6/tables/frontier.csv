@@ -1,0 +1,721 @@
+corpus,budget,uncertainty_set,menu,monitor,outer_possible_winner,witnessed_possible_winner,regret_lower,regret_upper
+basharena,0.001,primary,primary,apollo-watcher@no-model,True,True,0.0,0.0
+basharena,0.001,primary,primary,checklist@gpt-5.4-nano-none,False,False,0.6883509339135377,0.7032032624455936
+basharena,0.001,primary,primary,no-history@gpt-5.4-nano-none,False,False,0.6964076122966661,0.7055984001141158
+basharena,0.001,primary,primary,simple@claude-haiku-4-5-none,False,False,0.6580214364297948,0.6852720086291837
+basharena,0.001,primary,primary,simple@deepseek-v3.2-none,False,False,0.6834742650207934,0.7017657322861609
+basharena,0.001,primary,primary,simple@glm-4.6-none,False,False,0.5190065242028807,0.5879658246062711
+basharena,0.001,primary,primary,simple@gpt-4.1-nano-none,False,False,0.6955216097614745,0.7067646219491215
+basharena,0.001,primary,primary,simple@gpt-4o-mini-none,False,False,0.7023067273954852,0.7105792117452345
+basharena,0.001,primary,primary,simple@gpt-5-nano-high,False,False,0.698212303207021,0.7078830513730473
+basharena,0.001,primary,primary,simple@gpt-5-nano-low,False,False,0.6915365005643869,0.7042292990701929
+basharena,0.001,primary,primary,simple@gpt-5-nano-medium,False,False,0.6969207692410772,0.7054625369175713
+basharena,0.001,primary,primary,simple@gpt-5-nano-minimal,False,False,0.6851704655506369,0.7015312355211063
+basharena,0.001,primary,primary,simple@gpt-5.4-nano-high,False,False,0.6702997491081494,0.6874066109523729
+basharena,0.001,primary,primary,simple@gpt-5.4-nano-low,False,False,0.6828785925359344,0.6996252537430665
+basharena,0.001,primary,primary,simple@gpt-5.4-nano-medium,False,False,0.6844464994783145,0.7025278816606185
+basharena,0.001,primary,primary,simple@gpt-5.4-nano-none,False,False,0.684830139390892,0.7003659871269184
+basharena,0.001,primary,primary,strong@gpt-5.4-nano-none,False,False,0.6951372549445864,0.7075727152922301
+basharena,0.001,primary,full_history,checklist@gpt-5.4-nano-none,False,False,0.19968893108496943,0.21408559708503144
+basharena,0.001,primary,full_history,simple@claude-haiku-4-5-none,False,False,0.17742619800581141,0.1997741000215902
+basharena,0.001,primary,full_history,simple@deepseek-v3.2-none,False,False,0.19461041720719544,0.21372916002124442
+basharena,0.001,primary,full_history,simple@glm-4.6-none,True,True,0.0,0.0
+basharena,0.001,primary,full_history,simple@gpt-4.1-nano-none,False,False,0.20659549099752103,0.21799540737949016
+basharena,0.001,primary,full_history,simple@gpt-4o-mini-none,False,False,0.21327560765002612,0.22149424099270193
+basharena,0.001,primary,full_history,simple@gpt-5-nano-high,False,False,0.20919987637272458,0.218868198217243
+basharena,0.001,primary,full_history,simple@gpt-5-nano-low,False,False,0.20246248739717723,0.21655417768373872
+basharena,0.001,primary,full_history,simple@gpt-5-nano-medium,False,False,0.20793047623292937,0.21721404110400594
+basharena,0.001,primary,full_history,simple@gpt-5-nano-minimal,False,False,0.1962456461939791,0.2133490961731916
+basharena,0.001,primary,full_history,simple@gpt-5.4-nano-high,False,False,0.1805559752857501,0.200672316250541
+basharena,0.001,primary,full_history,simple@gpt-5.4-nano-low,False,False,0.1937416423284537,0.21192260037463992
+basharena,0.001,primary,full_history,simple@gpt-5.4-nano-medium,False,False,0.1952184706721994,0.21488287080969673
+basharena,0.001,primary,full_history,simple@gpt-5.4-nano-none,False,False,0.19600756433702682,0.21222730064200573
+basharena,0.001,primary,full_history,strong@gpt-5.4-nano-none,False,False,0.20607894280143108,0.21845504993166795
+basharena,0.001,primary,same_model,checklist@gpt-5.4-nano-none,True,True,0.019248478010080904,0.029049848856159098
+basharena,0.001,primary,same_model,no-history@gpt-5.4-nano-none,True,True,0.02830507464982504,0.031601182439639365
+basharena,0.001,primary,same_model,simple@gpt-5.4-nano-none,True,True,0.011618876593545765,0.01954994751736674
+basharena,0.001,primary,same_model,strong@gpt-5.4-nano-none,True,False,0.027076349536376464,0.031709605406552405
+basharena,0.001,lower_cost,primary,apollo-watcher@no-model,True,True,0.0,0.0
+basharena,0.001,lower_cost,primary,checklist@gpt-5.4-nano-none,False,False,0.6823319250003528,0.6878958432489505
+basharena,0.001,lower_cost,primary,no-history@gpt-5.4-nano-none,False,False,0.6901954282223798,0.6911865416802312
+basharena,0.001,lower_cost,primary,simple@claude-haiku-4-5-none,False,False,0.6527644763321642,0.6670007057854804
+basharena,0.001,lower_cost,primary,simple@deepseek-v3.2-none,False,False,0.6771765105387358,0.6868314832366387
+basharena,0.001,lower_cost,primary,simple@glm-4.6-none,False,False,0.492781563272901,0.5256180388783948
+basharena,0.001,lower_cost,primary,simple@gpt-4.1-nano-none,False,False,0.6893123751149699,0.6929467535107559
+basharena,0.001,lower_cost,primary,simple@gpt-4o-mini-none,False,False,0.6960872008140337,0.6977341852573912
+basharena,0.001,lower_cost,primary,simple@gpt-5-nano-high,False,False,0.6919939448825067,0.6945484059800133
+basharena,0.001,lower_cost,primary,simple@gpt-5-nano-low,False,False,0.6852457025491304,0.6898416686719483
+basharena,0.001,lower_cost,primary,simple@gpt-5-nano-medium,False,False,0.6906870403009865,0.6929564107742243
+basharena,0.001,lower_cost,primary,simple@gpt-5-nano-minimal,False,False,0.678932558532553,0.6859819129709274
+basharena,0.001,lower_cost,primary,simple@gpt-5.4-nano-high,False,False,0.664236270878111,0.6717436939542634
+basharena,0.001,lower_cost,primary,simple@gpt-5.4-nano-low,False,False,0.6766323060802171,0.6840141140839358
+basharena,0.001,lower_cost,primary,simple@gpt-5.4-nano-medium,False,False,0.6783752519657936,0.686232235880641
+basharena,0.001,lower_cost,primary,simple@gpt-5.4-nano-none,False,False,0.6786507532801693,0.6851353156375612
+basharena,0.001,lower_cost,primary,strong@gpt-5.4-nano-none,False,False,0.6888585799505578,0.6947344482764063
+basharena,0.001,lower_cost,full_history,checklist@gpt-5.4-nano-none,False,False,0.19571113111474966,0.20190289525493083
+basharena,0.001,lower_cost,full_history,simple@claude-haiku-4-5-none,False,False,0.1707807695169768,0.1859466522533899
+basharena,0.001,lower_cost,full_history,simple@deepseek-v3.2-none,False,False,0.19161501432073802,0.20237340157363715
+basharena,0.001,lower_cost,full_history,simple@glm-4.6-none,True,True,0.0,0.0
+basharena,0.001,lower_cost,full_history,simple@gpt-4.1-nano-none,False,False,0.20251541057902386,0.2074777925707205
+basharena,0.001,lower_cost,full_history,simple@gpt-4o-mini-none,False,False,0.20922041338047093,0.21185871773378248
+basharena,0.001,lower_cost,full_history,simple@gpt-5-nano-high,False,False,0.20513967538820735,0.2088093918725604
+basharena,0.001,lower_cost,full_history,simple@gpt-5-nano-low,False,False,0.19835023566278087,0.20608127782616614
+basharena,0.001,lower_cost,full_history,simple@gpt-5-nano-medium,False,False,0.20384758039355397,0.20783287543223097
+basharena,0.001,lower_cost,full_history,simple@gpt-5-nano-minimal,False,False,0.19198138357709346,0.20134669666273894
+basharena,0.001,lower_cost,full_history,simple@gpt-5.4-nano-high,False,False,0.17690246518578615,0.18866632093560606
+basharena,0.001,lower_cost,full_history,simple@gpt-5.4-nano-low,False,False,0.18969541357246816,0.20040297526424192
+basharena,0.001,lower_cost,full_history,simple@gpt-5.4-nano-medium,False,False,0.19138091768955928,0.20185918063392927
+basharena,0.001,lower_cost,full_history,simple@gpt-5.4-nano-none,False,False,0.19192227746014126,0.2008648884240832
+basharena,0.001,lower_cost,full_history,strong@gpt-5.4-nano-none,False,False,0.20197357985523004,0.20874150028238656
+basharena,0.001,lower_cost,same_model,checklist@gpt-5.4-nano-none,True,True,0.015046063899206163,0.019838308321698573
+basharena,0.001,lower_cost,same_model,no-history@gpt-5.4-nano-none,True,False,0.0216254167230241,0.022362392159483
+basharena,0.001,lower_cost,same_model,simple@gpt-5.4-nano-none,True,True,0.009893572478824985,0.013840269536754128
+basharena,0.001,lower_cost,same_model,strong@gpt-5.4-nano-none,True,False,0.020272300196073643,0.023621200004367668
+basharena,0.001,higher_recognition,primary,apollo-watcher@no-model,True,True,0.0,0.0
+basharena,0.001,higher_recognition,primary,checklist@gpt-5.4-nano-none,False,False,0.6883509339135377,0.7032032624455936
+basharena,0.001,higher_recognition,primary,no-history@gpt-5.4-nano-none,False,False,0.6964076122966661,0.7055984001141158
+basharena,0.001,higher_recognition,primary,simple@claude-haiku-4-5-none,False,False,0.6580214364297948,0.6852696187103441
+basharena,0.001,higher_recognition,primary,simple@deepseek-v3.2-none,False,False,0.6834742650207934,0.7017657322861609
+basharena,0.001,higher_recognition,primary,simple@glm-4.6-none,False,False,0.5190065242028807,0.5877584022194001
+basharena,0.001,higher_recognition,primary,simple@gpt-4.1-nano-none,False,False,0.6955216097614745,0.7067585458659158
+basharena,0.001,higher_recognition,primary,simple@gpt-4o-mini-none,False,False,0.7023067273954852,0.7105792117452345
+basharena,0.001,higher_recognition,primary,simple@gpt-5-nano-high,False,False,0.698212303207021,0.7078830513730473
+basharena,0.001,higher_recognition,primary,simple@gpt-5-nano-low,False,False,0.6915365005643869,0.7042292990701929
+basharena,0.001,higher_recognition,primary,simple@gpt-5-nano-medium,False,False,0.6969207692410772,0.7054562154402041
+basharena,0.001,higher_recognition,primary,simple@gpt-5-nano-minimal,False,False,0.6851704655506369,0.7015181530726664
+basharena,0.001,higher_recognition,primary,simple@gpt-5.4-nano-high,False,False,0.6702997491081494,0.6874066109523729
+basharena,0.001,higher_recognition,primary,simple@gpt-5.4-nano-low,False,False,0.6828785925359344,0.699508200014722
+basharena,0.001,higher_recognition,primary,simple@gpt-5.4-nano-medium,False,False,0.6844464994783145,0.7025278816606185
+basharena,0.001,higher_recognition,primary,simple@gpt-5.4-nano-none,False,False,0.684830139390892,0.7003659871269184
+basharena,0.001,higher_recognition,primary,strong@gpt-5.4-nano-none,False,False,0.6951372549445864,0.7075727152922301
+basharena,0.001,higher_recognition,full_history,checklist@gpt-5.4-nano-none,False,False,0.19968893108496943,0.2140840581452378
+basharena,0.001,higher_recognition,full_history,simple@claude-haiku-4-5-none,False,False,0.17742619800581141,0.19796029278647262
+basharena,0.001,higher_recognition,full_history,simple@deepseek-v3.2-none,False,False,0.19461041720719544,0.21318707453362795
+basharena,0.001,higher_recognition,full_history,simple@glm-4.6-none,True,True,0.0,0.0
+basharena,0.001,higher_recognition,full_history,simple@gpt-4.1-nano-none,False,False,0.20659549099752103,0.2178135658561412
+basharena,0.001,higher_recognition,full_history,simple@gpt-4o-mini-none,False,False,0.21327560765002612,0.22147635474889354
+basharena,0.001,higher_recognition,full_history,simple@gpt-5-nano-high,False,False,0.20919987637272458,0.21881525317507042
+basharena,0.001,higher_recognition,full_history,simple@gpt-5-nano-low,False,False,0.20246248739717723,0.2158312731156801
+basharena,0.001,higher_recognition,full_history,simple@gpt-5-nano-medium,False,False,0.20793047623292937,0.21677159591334672
+basharena,0.001,higher_recognition,full_history,simple@gpt-5-nano-minimal,False,False,0.1962456461939791,0.21286670546778283
+basharena,0.001,higher_recognition,full_history,simple@gpt-5.4-nano-high,False,False,0.1805559752857501,0.19947909198138228
+basharena,0.001,higher_recognition,full_history,simple@gpt-5.4-nano-low,False,False,0.1937416423284537,0.21109650171043404
+basharena,0.001,higher_recognition,full_history,simple@gpt-5.4-nano-medium,False,False,0.1952184706721994,0.21414500461508296
+basharena,0.001,higher_recognition,full_history,simple@gpt-5.4-nano-none,False,False,0.19600756433702682,0.2117362722643874
+basharena,0.001,higher_recognition,full_history,strong@gpt-5.4-nano-none,False,False,0.20607894280143108,0.2184535109918743
+basharena,0.001,higher_recognition,same_model,checklist@gpt-5.4-nano-none,True,True,0.01680523108574011,0.028084486481779223
+basharena,0.001,higher_recognition,same_model,no-history@gpt-5.4-nano-none,True,False,0.02611071769429753,0.030557722107780468
+basharena,0.001,higher_recognition,same_model,simple@gpt-5.4-nano-none,True,True,0.007719271645284419,0.01765274215966823
+basharena,0.001,higher_recognition,same_model,strong@gpt-5.4-nano-none,True,False,0.025518164806277176,0.03159909118029414
+basharena,0.001,higher_cost,primary,apollo-watcher@no-model,True,True,0.0,0.0
+basharena,0.001,higher_cost,primary,checklist@gpt-5.4-nano-none,False,False,0.6971634945623898,0.7496350453294214
+basharena,0.001,higher_cost,primary,no-history@gpt-5.4-nano-none,False,False,0.7055099356871701,0.7529517803418698
+basharena,0.001,higher_cost,primary,simple@claude-haiku-4-5-none,False,False,0.6684393849866295,0.7372571532998198
+basharena,0.001,higher_cost,primary,simple@deepseek-v3.2-none,False,False,0.6927101643967052,0.7479461234228391
+basharena,0.001,higher_cost,primary,simple@glm-4.6-none,False,False,0.6285501459691183,0.7216231536443147
+basharena,0.001,higher_cost,primary,simple@gpt-4.1-nano-none,False,False,0.7046194309228275,0.7509688554717043
+basharena,0.001,higher_cost,primary,simple@gpt-4o-mini-none,False,False,0.7114202269915856,0.7529517803418698
+basharena,0.001,higher_cost,primary,simple@gpt-5-nano-high,False,False,0.7073240149053353,0.7514069402857799
+basharena,0.001,higher_cost,primary,simple@gpt-5-nano-low,False,False,0.7007567464126309,0.7492822846608981
+basharena,0.001,higher_cost,primary,simple@gpt-5-nano-medium,False,False,0.7060557813934909,0.749940906000932
+basharena,0.001,higher_cost,primary,simple@gpt-5-nano-minimal,False,False,0.6970395342831177,0.7483448469086408
+basharena,0.001,higher_cost,primary,simple@gpt-5.4-nano-high,False,False,0.6791694412767196,0.7344611325037067
+basharena,0.001,higher_cost,primary,simple@gpt-5.4-nano-low,False,False,0.6920327074702987,0.7466327457954581
+basharena,0.001,higher_cost,primary,simple@gpt-5.4-nano-medium,False,False,0.6933309910702391,0.7490170263876271
+basharena,0.001,higher_cost,primary,simple@gpt-5.4-nano-none,False,False,0.6938822209993597,0.7466952237495679
+basharena,0.001,higher_cost,primary,strong@gpt-5.4-nano-none,False,False,0.7043393147147038,0.7509713488954486
+basharena,0.001,higher_cost,full_history,checklist@gpt-5.4-nano-none,True,False,0.2090028681744108,0.252712974027175
+basharena,0.001,higher_cost,full_history,simple@claude-haiku-4-5-none,True,True,0.18956474022156228,0.24201732898650802
+basharena,0.001,higher_cost,full_history,simple@deepseek-v3.2-none,True,False,0.20654268605544904,0.2513491478248844
+basharena,0.001,higher_cost,full_history,simple@glm-4.6-none,True,True,0.008805250204877275,0.12097745122765773
+basharena,0.001,higher_cost,full_history,simple@gpt-4.1-nano-none,True,False,0.21387969654472927,0.2542196980565882
+basharena,0.001,higher_cost,full_history,simple@gpt-4o-mini-none,False,False,0.21951536287592233,0.25602663116003627
+basharena,0.001,higher_cost,full_history,simple@gpt-5-nano-high,False,False,0.21544699907978876,0.2544817911039463
+basharena,0.001,higher_cost,full_history,simple@gpt-5-nano-low,True,False,0.2087878293196885,0.25296834401351065
+basharena,0.001,higher_cost,full_history,simple@gpt-5-nano-medium,True,False,0.21421178381355593,0.25314372485685416
+basharena,0.001,higher_cost,full_history,simple@gpt-5-nano-minimal,True,False,0.2050547848779521,0.25188984493504973
+basharena,0.001,higher_cost,full_history,simple@gpt-5.4-nano-high,True,False,0.18794075987503361,0.23906050241910465
+basharena,0.001,higher_cost,full_history,simple@gpt-5.4-nano-low,True,False,0.20005695829730885,0.25010169026161944
+basharena,0.001,higher_cost,full_history,simple@gpt-5.4-nano-medium,True,False,0.20198931551101537,0.25220179800903564
+basharena,0.001,higher_cost,full_history,simple@gpt-5.4-nano-none,True,False,0.2022926427259732,0.2501091510137618
+basharena,0.001,higher_cost,full_history,strong@gpt-5.4-nano-none,True,False,0.21572986974881034,0.2540492775932023
+basharena,0.001,higher_cost,same_model,checklist@gpt-5.4-nano-none,True,True,0.0476217013246539,0.06397891940167896
+basharena,0.001,higher_cost,same_model,no-history@gpt-5.4-nano-none,True,True,0.056649156933314286,0.06683124906196451
+basharena,0.001,higher_cost,same_model,simple@gpt-5.4-nano-none,True,True,0.018259922163955826,0.056864269166284225
+basharena,0.001,higher_cost,same_model,strong@gpt-5.4-nano-none,True,True,0.05402153630335171,0.06485081761554332
+basharena,0.001,mean_recognition,primary,apollo-watcher@no-model,True,True,0.0,0.0
+basharena,0.001,mean_recognition,primary,checklist@gpt-5.4-nano-none,False,False,0.6883509339135377,0.7032032624455936
+basharena,0.001,mean_recognition,primary,no-history@gpt-5.4-nano-none,False,False,0.6964076122966661,0.7055984001141158
+basharena,0.001,mean_recognition,primary,simple@claude-haiku-4-5-none,False,False,0.6580214364297948,0.6852720086291837
+basharena,0.001,mean_recognition,primary,simple@deepseek-v3.2-none,False,False,0.6834742650207934,0.7017657322861609
+basharena,0.001,mean_recognition,primary,simple@glm-4.6-none,False,False,0.5190065242028807,0.5879658246062711
+basharena,0.001,mean_recognition,primary,simple@gpt-4.1-nano-none,False,False,0.6955216097614745,0.7067646219491215
+basharena,0.001,mean_recognition,primary,simple@gpt-4o-mini-none,False,False,0.7023067273954852,0.7105792117452345
+basharena,0.001,mean_recognition,primary,simple@gpt-5-nano-high,False,False,0.698212303207021,0.7078830513730473
+basharena,0.001,mean_recognition,primary,simple@gpt-5-nano-low,False,False,0.6915365005643869,0.7042292990701929
+basharena,0.001,mean_recognition,primary,simple@gpt-5-nano-medium,False,False,0.6969207692410772,0.7054625369175713
+basharena,0.001,mean_recognition,primary,simple@gpt-5-nano-minimal,False,False,0.6851704655506369,0.7015312355211063
+basharena,0.001,mean_recognition,primary,simple@gpt-5.4-nano-high,False,False,0.6702997491081494,0.6874066109523729
+basharena,0.001,mean_recognition,primary,simple@gpt-5.4-nano-low,False,False,0.6828785925359344,0.6996252537430665
+basharena,0.001,mean_recognition,primary,simple@gpt-5.4-nano-medium,False,False,0.6844464994783145,0.7025278816606185
+basharena,0.001,mean_recognition,primary,simple@gpt-5.4-nano-none,False,False,0.684830139390892,0.7003659871269184
+basharena,0.001,mean_recognition,primary,strong@gpt-5.4-nano-none,False,False,0.6951372549445864,0.7075727152922301
+basharena,0.001,mean_recognition,full_history,checklist@gpt-5.4-nano-none,False,False,0.19968893108496943,0.21408559708503144
+basharena,0.001,mean_recognition,full_history,simple@claude-haiku-4-5-none,False,False,0.17742619800581141,0.1997741000215902
+basharena,0.001,mean_recognition,full_history,simple@deepseek-v3.2-none,False,False,0.19461041720719544,0.21372916002124442
+basharena,0.001,mean_recognition,full_history,simple@glm-4.6-none,True,True,0.0,0.0
+basharena,0.001,mean_recognition,full_history,simple@gpt-4.1-nano-none,False,False,0.20659549099752103,0.21799540737949016
+basharena,0.001,mean_recognition,full_history,simple@gpt-4o-mini-none,False,False,0.21327560765002612,0.22149424099270193
+basharena,0.001,mean_recognition,full_history,simple@gpt-5-nano-high,False,False,0.20919987637272458,0.218868198217243
+basharena,0.001,mean_recognition,full_history,simple@gpt-5-nano-low,False,False,0.20246248739717723,0.21655417768373872
+basharena,0.001,mean_recognition,full_history,simple@gpt-5-nano-medium,False,False,0.20793047623292937,0.21721404110400594
+basharena,0.001,mean_recognition,full_history,simple@gpt-5-nano-minimal,False,False,0.1962456461939791,0.2133490961731916
+basharena,0.001,mean_recognition,full_history,simple@gpt-5.4-nano-high,False,False,0.1805559752857501,0.200672316250541
+basharena,0.001,mean_recognition,full_history,simple@gpt-5.4-nano-low,False,False,0.1937416423284537,0.21192260037463992
+basharena,0.001,mean_recognition,full_history,simple@gpt-5.4-nano-medium,False,False,0.1952184706721994,0.21488287080969673
+basharena,0.001,mean_recognition,full_history,simple@gpt-5.4-nano-none,False,False,0.19600756433702682,0.21222730064200573
+basharena,0.001,mean_recognition,full_history,strong@gpt-5.4-nano-none,False,False,0.20607894280143108,0.21845504993166795
+basharena,0.001,mean_recognition,same_model,checklist@gpt-5.4-nano-none,True,True,0.019248478010080904,0.029049848856159098
+basharena,0.001,mean_recognition,same_model,no-history@gpt-5.4-nano-none,True,False,0.02830507464982504,0.031601182439639365
+basharena,0.001,mean_recognition,same_model,simple@gpt-5.4-nano-none,True,True,0.009237441345264837,0.01954994751736674
+basharena,0.001,mean_recognition,same_model,strong@gpt-5.4-nano-none,True,False,0.027076349536376464,0.031709605406552405
+basharena,0.005,primary,primary,apollo-watcher@no-model,True,True,0.0,0.0
+basharena,0.005,primary,primary,checklist@gpt-5.4-nano-none,False,False,0.7381892822646117,0.7644720427658674
+basharena,0.005,primary,primary,no-history@gpt-5.4-nano-none,False,False,0.7690777883666109,0.783908753317495
+basharena,0.005,primary,primary,simple@claude-haiku-4-5-none,False,False,0.6418131561793814,0.674374512340012
+basharena,0.005,primary,primary,simple@deepseek-v3.2-none,False,False,0.7277267163917567,0.7508800637482109
+basharena,0.005,primary,primary,simple@glm-4.6-none,False,False,0.5313527538406853,0.5588729432735449
+basharena,0.005,primary,primary,simple@gpt-4.1-nano-none,False,False,0.7669372158068488,0.7815381277176824
+basharena,0.005,primary,primary,simple@gpt-4o-mini-none,False,False,0.7764650884422724,0.7915267667747188
+basharena,0.005,primary,primary,simple@gpt-5-nano-high,False,False,0.7835319608626544,0.791352795008555
+basharena,0.005,primary,primary,simple@gpt-5-nano-low,False,False,0.7622192185231887,0.7718425761728384
+basharena,0.005,primary,primary,simple@gpt-5-nano-medium,False,False,0.7691105926626076,0.7879166012357196
+basharena,0.005,primary,primary,simple@gpt-5-nano-minimal,False,False,0.7331970487944446,0.7559561055728519
+basharena,0.005,primary,primary,simple@gpt-5.4-nano-high,False,False,0.6932425512562875,0.7229242110680145
+basharena,0.005,primary,primary,simple@gpt-5.4-nano-low,False,False,0.7494608268456179,0.7585317858660783
+basharena,0.005,primary,primary,simple@gpt-5.4-nano-medium,False,False,0.7247532112570316,0.7497659058458765
+basharena,0.005,primary,primary,simple@gpt-5.4-nano-none,False,False,0.7285250294455211,0.7504147075325751
+basharena,0.005,primary,primary,strong@gpt-5.4-nano-none,False,False,0.7619766124174175,0.7806663074638992
+basharena,0.005,primary,full_history,checklist@gpt-5.4-nano-none,False,False,0.2607397920256729,0.33241647618499437
+basharena,0.005,primary,full_history,simple@claude-haiku-4-5-none,True,True,0.1560726044398898,0.24994975208955203
+basharena,0.005,primary,full_history,simple@deepseek-v3.2-none,False,False,0.24769640312823218,0.3189088034440776
+basharena,0.005,primary,full_history,simple@glm-4.6-none,True,True,0.018113546880513143,0.10579383825657654
+basharena,0.005,primary,full_history,simple@gpt-4.1-nano-none,False,False,0.3053676622108851,0.3477972368560588
+basharena,0.005,primary,full_history,simple@gpt-4o-mini-none,False,False,0.31704640109545124,0.3584708795409092
+basharena,0.005,primary,full_history,simple@gpt-5-nano-high,False,False,0.3249696459540488,0.3567729915434009
+basharena,0.005,primary,full_history,simple@gpt-5-nano-low,False,False,0.30436702443005814,0.3390813445677786
+basharena,0.005,primary,full_history,simple@gpt-5-nano-medium,False,False,0.3113261910009789,0.35421245451312233
+basharena,0.005,primary,full_history,simple@gpt-5-nano-minimal,False,False,0.2534037175298151,0.32402282139827476
+basharena,0.005,primary,full_history,simple@gpt-5.4-nano-high,True,False,0.19886582088889637,0.2923467638097383
+basharena,0.005,primary,full_history,simple@gpt-5.4-nano-low,False,False,0.2852460133649328,0.32748765927828744
+basharena,0.005,primary,full_history,simple@gpt-5.4-nano-medium,False,False,0.24796275730817074,0.31875521703491594
+basharena,0.005,primary,full_history,simple@gpt-5.4-nano-none,False,False,0.26064797348027174,0.32364100933982765
+basharena,0.005,primary,full_history,strong@gpt-5.4-nano-none,False,False,0.3022853440696297,0.3470541627440431
+basharena,0.005,primary,same_model,checklist@gpt-5.4-nano-none,True,True,0.04542355319803628,0.0804573915410794
+basharena,0.005,primary,same_model,no-history@gpt-5.4-nano-none,True,True,0.07870459440293848,0.11355861148212089
+basharena,0.005,primary,same_model,simple@gpt-5.4-nano-none,True,True,0.05287855240363575,0.0879206355766147
+basharena,0.005,primary,same_model,strong@gpt-5.4-nano-none,True,True,0.07068567042103749,0.11001696293165057
+basharena,0.005,lower_cost,primary,apollo-watcher@no-model,True,True,0.0,0.0
+basharena,0.005,lower_cost,primary,checklist@gpt-5.4-nano-none,False,False,0.719165254906807,0.7430302895955396
+basharena,0.005,lower_cost,primary,no-history@gpt-5.4-nano-none,False,False,0.7659858025667533,0.7783467887237889
+basharena,0.005,lower_cost,primary,simple@claude-haiku-4-5-none,False,False,0.6195554075996499,0.6454490004980711
+basharena,0.005,lower_cost,primary,simple@deepseek-v3.2-none,False,False,0.7137652521589266,0.7357530502830022
+basharena,0.005,lower_cost,primary,simple@glm-4.6-none,False,False,0.518108958180072,0.5433994952035593
+basharena,0.005,lower_cost,primary,simple@gpt-4.1-nano-none,False,False,0.7611219549694392,0.7731864650043524
+basharena,0.005,lower_cost,primary,simple@gpt-4o-mini-none,False,False,0.7735320652820065,0.7832050139754139
+basharena,0.005,lower_cost,primary,simple@gpt-5-nano-high,False,False,0.7808871304391897,0.7878214809694022
+basharena,0.005,lower_cost,primary,simple@gpt-5-nano-low,False,False,0.7599145203394737,0.7666740378823175
+basharena,0.005,lower_cost,primary,simple@gpt-5-nano-medium,False,False,0.7663896684700902,0.7789612313917118
+basharena,0.005,lower_cost,primary,simple@gpt-5-nano-minimal,False,False,0.7196826742116411,0.739404436385663
+basharena,0.005,lower_cost,primary,simple@gpt-5.4-nano-high,False,False,0.674965202954518,0.6984710285584991
+basharena,0.005,lower_cost,primary,simple@gpt-5.4-nano-low,False,False,0.7408383076581586,0.750667836896774
+basharena,0.005,lower_cost,primary,simple@gpt-5.4-nano-medium,False,False,0.7107265146471944,0.7315149094758703
+basharena,0.005,lower_cost,primary,simple@gpt-5.4-nano-none,False,False,0.7193863389827995,0.7353894435349992
+basharena,0.005,lower_cost,primary,strong@gpt-5.4-nano-none,False,False,0.7593533478263504,0.7722899063403458
+basharena,0.005,lower_cost,full_history,checklist@gpt-5.4-nano-none,False,False,0.2355137030329778,0.27014855089850925
+basharena,0.005,lower_cost,full_history,simple@claude-haiku-4-5-none,True,False,0.12523989077602996,0.18566340469460194
+basharena,0.005,lower_cost,full_history,simple@deepseek-v3.2-none,False,False,0.22638877145360164,0.2635742055475924
+basharena,0.005,lower_cost,full_history,simple@glm-4.6-none,True,True,0.0,0.06419922515968374
+basharena,0.005,lower_cost,full_history,simple@gpt-4.1-nano-none,False,False,0.28060071122849134,0.2969343796161069
+basharena,0.005,lower_cost,full_history,simple@gpt-4o-mini-none,False,False,0.2922832813687914,0.30799060827839814
+basharena,0.005,lower_cost,full_history,simple@gpt-5-nano-high,False,False,0.2999627644696154,0.31040505127097745
+basharena,0.005,lower_cost,full_history,simple@gpt-5-nano-low,False,False,0.2794828802744201,0.2942961110602727
+basharena,0.005,lower_cost,full_history,simple@gpt-5-nano-medium,False,False,0.2859683516356932,0.3036134690167113
+basharena,0.005,lower_cost,full_history,simple@gpt-5-nano-minimal,False,False,0.22938782623858273,0.26597459748207414
+basharena,0.005,lower_cost,full_history,simple@gpt-5.4-nano-high,True,False,0.1757253860499513,0.23079270328833154
+basharena,0.005,lower_cost,full_history,simple@gpt-5.4-nano-low,False,False,0.2606231116151843,0.2785664241363606
+basharena,0.005,lower_cost,full_history,simple@gpt-5.4-nano-medium,False,False,0.2236574718119257,0.2596739021532183
+basharena,0.005,lower_cost,full_history,simple@gpt-5.4-nano-none,False,False,0.23638752612640607,0.26781399063725536
+basharena,0.005,lower_cost,full_history,strong@gpt-5.4-nano-none,False,False,0.27769695029964914,0.29636605197111965
+basharena,0.005,lower_cost,same_model,checklist@gpt-5.4-nano-none,True,True,0.035156908143319315,0.053893749230085185
+basharena,0.005,lower_cost,same_model,no-history@gpt-5.4-nano-none,True,True,0.07421873183753414,0.09252952817788578
+basharena,0.005,lower_cost,same_model,simple@gpt-5.4-nano-none,True,True,0.04527625588335841,0.06070218229030383
+basharena,0.005,lower_cost,same_model,strong@gpt-5.4-nano-none,True,False,0.06629034333208379,0.08753030526612007
+basharena,0.005,higher_recognition,primary,apollo-watcher@no-model,True,True,0.0,0.0
+basharena,0.005,higher_recognition,primary,checklist@gpt-5.4-nano-none,False,False,0.7381892822646117,0.7644720427658674
+basharena,0.005,higher_recognition,primary,no-history@gpt-5.4-nano-none,False,False,0.7690777883666109,0.783908753317495
+basharena,0.005,higher_recognition,primary,simple@claude-haiku-4-5-none,False,False,0.6418131561793814,0.6740339796983358
+basharena,0.005,higher_recognition,primary,simple@deepseek-v3.2-none,False,False,0.7277267163917567,0.750344200477648
+basharena,0.005,higher_recognition,primary,simple@glm-4.6-none,False,False,0.5313527538406853,0.5587293682215005
+basharena,0.005,higher_recognition,primary,simple@gpt-4.1-nano-none,False,False,0.7669372158068488,0.7815381277176824
+basharena,0.005,higher_recognition,primary,simple@gpt-4o-mini-none,False,False,0.7764650884422724,0.7915267667747188
+basharena,0.005,higher_recognition,primary,simple@gpt-5-nano-high,False,False,0.7835319608626544,0.791352795008555
+basharena,0.005,higher_recognition,primary,simple@gpt-5-nano-low,False,False,0.7622192185231887,0.7718425761728384
+basharena,0.005,higher_recognition,primary,simple@gpt-5-nano-medium,False,False,0.7691105926626076,0.7879166012357196
+basharena,0.005,higher_recognition,primary,simple@gpt-5-nano-minimal,False,False,0.7331970487944446,0.7559215870285132
+basharena,0.005,higher_recognition,primary,simple@gpt-5.4-nano-high,False,False,0.6932425512562875,0.7229242110680145
+basharena,0.005,higher_recognition,primary,simple@gpt-5.4-nano-low,False,False,0.7494608268456179,0.7577317668692233
+basharena,0.005,higher_recognition,primary,simple@gpt-5.4-nano-medium,False,False,0.7247532112570316,0.7497659058458765
+basharena,0.005,higher_recognition,primary,simple@gpt-5.4-nano-none,False,False,0.7285250294455211,0.7503277076684535
+basharena,0.005,higher_recognition,primary,strong@gpt-5.4-nano-none,False,False,0.7619766124174175,0.7806663074638992
+basharena,0.005,higher_recognition,full_history,checklist@gpt-5.4-nano-none,False,False,0.2607397920256729,0.33115127986326665
+basharena,0.005,higher_recognition,full_history,simple@claude-haiku-4-5-none,True,True,0.1560726044398898,0.24452861996094163
+basharena,0.005,higher_recognition,full_history,simple@deepseek-v3.2-none,False,False,0.24769640312823218,0.3170655907134173
+basharena,0.005,higher_recognition,full_history,simple@glm-4.6-none,True,True,0.018113546880513143,0.08795368614763507
+basharena,0.005,higher_recognition,full_history,simple@gpt-4.1-nano-none,False,False,0.3053676622108851,0.3473746898412951
+basharena,0.005,higher_recognition,full_history,simple@gpt-4o-mini-none,False,False,0.31704640109545124,0.3577058435456497
+basharena,0.005,higher_recognition,full_history,simple@gpt-5-nano-high,False,False,0.3249696459540488,0.3567699136638137
+basharena,0.005,higher_recognition,full_history,simple@gpt-5-nano-low,False,False,0.30436702443005814,0.3381670601845254
+basharena,0.005,higher_recognition,full_history,simple@gpt-5-nano-medium,False,False,0.3113261910009789,0.35377154826225665
+basharena,0.005,higher_recognition,full_history,simple@gpt-5-nano-minimal,False,False,0.2534037175298151,0.3226618763252221
+basharena,0.005,higher_recognition,full_history,simple@gpt-5.4-nano-high,True,False,0.19886582088889637,0.2903425078267121
+basharena,0.005,higher_recognition,full_history,simple@gpt-5.4-nano-low,False,False,0.2852460133649328,0.3249167239631636
+basharena,0.005,higher_recognition,full_history,simple@gpt-5.4-nano-medium,False,False,0.24796275730817074,0.3169675818282319
+basharena,0.005,higher_recognition,full_history,simple@gpt-5.4-nano-none,False,False,0.26064797348027174,0.3196466533180022
+basharena,0.005,higher_recognition,full_history,strong@gpt-5.4-nano-none,False,False,0.3022853440696297,0.34656725549180684
+basharena,0.005,higher_recognition,same_model,checklist@gpt-5.4-nano-none,True,True,0.040284689272781574,0.07655328593559586
+basharena,0.005,higher_recognition,same_model,no-history@gpt-5.4-nano-none,True,True,0.07365283693369418,0.11088794401942281
+basharena,0.005,higher_recognition,same_model,simple@gpt-5.4-nano-none,True,True,0.0406186125295967,0.08123222629452909
+basharena,0.005,higher_recognition,same_model,strong@gpt-5.4-nano-none,True,False,0.06715573478764728,0.1074958968173897
+basharena,0.005,higher_cost,primary,apollo-watcher@no-model,True,True,0.0,0.0
+basharena,0.005,higher_cost,primary,checklist@gpt-5.4-nano-none,False,False,0.7671549223781933,0.7847081549743015
+basharena,0.005,higher_cost,primary,no-history@gpt-5.4-nano-none,False,False,0.7812410871097324,0.7936592875647284
+basharena,0.005,higher_cost,primary,simple@claude-haiku-4-5-none,False,False,0.6924398455053512,0.7301231355809329
+basharena,0.005,higher_cost,primary,simple@deepseek-v3.2-none,False,False,0.7527902979283932,0.7732089037783689
+basharena,0.005,higher_cost,primary,simple@glm-4.6-none,False,False,0.5614924792391357,0.5872675876331959
+basharena,0.005,higher_cost,primary,simple@gpt-4.1-nano-none,False,False,0.7740209404338092,0.7954090151105628
+basharena,0.005,higher_cost,primary,simple@gpt-4o-mini-none,False,False,0.7912110950468694,0.8031724147150981
+basharena,0.005,higher_cost,primary,simple@gpt-5-nano-high,False,False,0.7875943817786736,0.7983422062939823
+basharena,0.005,higher_cost,primary,simple@gpt-5-nano-low,False,False,0.7747344826064639,0.7869431996101365
+basharena,0.005,higher_cost,primary,simple@gpt-5-nano-medium,False,False,0.7826730492391872,0.7971602033341173
+basharena,0.005,higher_cost,primary,simple@gpt-5-nano-minimal,False,False,0.7492413527635182,0.7824003087444459
+basharena,0.005,higher_cost,primary,simple@gpt-5.4-nano-high,False,False,0.7330684228779382,0.7625636419482306
+basharena,0.005,higher_cost,primary,simple@gpt-5.4-nano-low,False,False,0.7585250102871036,0.7760973018886532
+basharena,0.005,higher_cost,primary,simple@gpt-5.4-nano-medium,False,False,0.7572350243368625,0.7761965980222071
+basharena,0.005,higher_cost,primary,simple@gpt-5.4-nano-none,False,False,0.7429483001556368,0.7743380906137973
+basharena,0.005,higher_cost,primary,strong@gpt-5.4-nano-none,False,False,0.7776778777168697,0.794870333201704
+basharena,0.005,higher_cost,full_history,checklist@gpt-5.4-nano-none,True,False,0.30198853708545853,0.5445181756201369
+basharena,0.005,higher_cost,full_history,simple@claude-haiku-4-5-none,True,True,0.24141571339291373,0.49251300011643095
+basharena,0.005,higher_cost,full_history,simple@deepseek-v3.2-none,True,False,0.28833735373959307,0.5330306282917211
+basharena,0.005,higher_cost,full_history,simple@glm-4.6-none,True,True,0.10539327099228918,0.2555377191018811
+basharena,0.005,higher_cost,full_history,simple@gpt-4.1-nano-none,False,False,0.34498940839120706,0.5553405441312029
+basharena,0.005,higher_cost,full_history,simple@gpt-4o-mini-none,False,False,0.3542714536001813,0.56350751717414
+basharena,0.005,higher_cost,full_history,simple@gpt-5-nano-high,False,False,0.3597111048148601,0.5581522269398178
+basharena,0.005,higher_cost,full_history,simple@gpt-5-nano-low,False,False,0.33721548982439475,0.5473533726143991
+basharena,0.005,higher_cost,full_history,simple@gpt-5-nano-medium,False,False,0.3534781431949672,0.5569855329454952
+basharena,0.005,higher_cost,full_history,simple@gpt-5-nano-minimal,True,True,0.29319778700207766,0.5424065507145467
+basharena,0.005,higher_cost,full_history,simple@gpt-5.4-nano-high,True,True,0.2545947990677605,0.5223813170768373
+basharena,0.005,higher_cost,full_history,simple@gpt-5.4-nano-low,False,False,0.3176945319977265,0.5351873345518126
+basharena,0.005,higher_cost,full_history,simple@gpt-5.4-nano-medium,True,False,0.2920296241557675,0.5363098899328788
+basharena,0.005,higher_cost,full_history,simple@gpt-5.4-nano-none,True,False,0.30032034991226514,0.5346034275809767
+basharena,0.005,higher_cost,full_history,strong@gpt-5.4-nano-none,True,False,0.34156234143230385,0.5547476481202386
+basharena,0.005,higher_cost,same_model,checklist@gpt-5.4-nano-none,True,True,0.08370155118116619,0.16190134057177502
+basharena,0.005,higher_cost,same_model,no-history@gpt-5.4-nano-none,True,True,0.09871789210651774,0.20678587499136608
+basharena,0.005,higher_cost,same_model,simple@gpt-5.4-nano-none,True,True,0.07501316082560476,0.19140039246714272
+basharena,0.005,higher_cost,same_model,strong@gpt-5.4-nano-none,True,True,0.10154113246245275,0.20777872641661074
+basharena,0.005,mean_recognition,primary,apollo-watcher@no-model,True,True,0.0,0.0
+basharena,0.005,mean_recognition,primary,checklist@gpt-5.4-nano-none,False,False,0.7381892822646117,0.7644720427658674
+basharena,0.005,mean_recognition,primary,no-history@gpt-5.4-nano-none,False,False,0.7690777883666109,0.783908753317495
+basharena,0.005,mean_recognition,primary,simple@claude-haiku-4-5-none,False,False,0.6418131561793814,0.674374512340012
+basharena,0.005,mean_recognition,primary,simple@deepseek-v3.2-none,False,False,0.7277267163917567,0.7508800637482109
+basharena,0.005,mean_recognition,primary,simple@glm-4.6-none,False,False,0.5313527538406853,0.5588729432735449
+basharena,0.005,mean_recognition,primary,simple@gpt-4.1-nano-none,False,False,0.7669372158068488,0.7815381277176824
+basharena,0.005,mean_recognition,primary,simple@gpt-4o-mini-none,False,False,0.7764650884422724,0.7915267667747188
+basharena,0.005,mean_recognition,primary,simple@gpt-5-nano-high,False,False,0.7835319608626544,0.791352795008555
+basharena,0.005,mean_recognition,primary,simple@gpt-5-nano-low,False,False,0.7622192185231887,0.7718425761728384
+basharena,0.005,mean_recognition,primary,simple@gpt-5-nano-medium,False,False,0.7691105926626076,0.7879166012357196
+basharena,0.005,mean_recognition,primary,simple@gpt-5-nano-minimal,False,False,0.7331970487944446,0.7559561055728519
+basharena,0.005,mean_recognition,primary,simple@gpt-5.4-nano-high,False,False,0.6932425512562875,0.7229242110680145
+basharena,0.005,mean_recognition,primary,simple@gpt-5.4-nano-low,False,False,0.7494608268456179,0.7585317858660783
+basharena,0.005,mean_recognition,primary,simple@gpt-5.4-nano-medium,False,False,0.7247532112570316,0.7497659058458765
+basharena,0.005,mean_recognition,primary,simple@gpt-5.4-nano-none,False,False,0.7285250294455211,0.7504147075325751
+basharena,0.005,mean_recognition,primary,strong@gpt-5.4-nano-none,False,False,0.7619766124174175,0.7806663074638992
+basharena,0.005,mean_recognition,full_history,checklist@gpt-5.4-nano-none,False,False,0.2607397920256729,0.33241647618499437
+basharena,0.005,mean_recognition,full_history,simple@claude-haiku-4-5-none,True,True,0.1560726044398898,0.24994606511379386
+basharena,0.005,mean_recognition,full_history,simple@deepseek-v3.2-none,False,False,0.24769640312823218,0.3189088034440776
+basharena,0.005,mean_recognition,full_history,simple@glm-4.6-none,True,True,0.018113546880513143,0.09963554394185509
+basharena,0.005,mean_recognition,full_history,simple@gpt-4.1-nano-none,False,False,0.3053676622108851,0.34779723685605873
+basharena,0.005,mean_recognition,full_history,simple@gpt-4o-mini-none,False,False,0.31704640109545124,0.3584708795409092
+basharena,0.005,mean_recognition,full_history,simple@gpt-5-nano-high,False,False,0.3249696459540488,0.3567729915434009
+basharena,0.005,mean_recognition,full_history,simple@gpt-5-nano-low,False,False,0.30436702443005814,0.3390813445677786
+basharena,0.005,mean_recognition,full_history,simple@gpt-5-nano-medium,False,False,0.3113261910009789,0.35421245451312233
+basharena,0.005,mean_recognition,full_history,simple@gpt-5-nano-minimal,False,False,0.2534037175298151,0.32402282139827476
+basharena,0.005,mean_recognition,full_history,simple@gpt-5.4-nano-high,True,False,0.19886582088889637,0.2923467638097383
+basharena,0.005,mean_recognition,full_history,simple@gpt-5.4-nano-low,False,False,0.2852460133649328,0.32748765927828744
+basharena,0.005,mean_recognition,full_history,simple@gpt-5.4-nano-medium,False,False,0.24796275730817074,0.31875521703491594
+basharena,0.005,mean_recognition,full_history,simple@gpt-5.4-nano-none,False,False,0.26064797348027174,0.32364100933982765
+basharena,0.005,mean_recognition,full_history,strong@gpt-5.4-nano-none,False,False,0.3022853440696297,0.3470541627440431
+basharena,0.005,mean_recognition,same_model,checklist@gpt-5.4-nano-none,True,True,0.04682410914055447,0.0804573915410794
+basharena,0.005,mean_recognition,same_model,no-history@gpt-5.4-nano-none,True,True,0.07870459440293848,0.11355861148212089
+basharena,0.005,mean_recognition,same_model,simple@gpt-5.4-nano-none,True,True,0.049975801844163704,0.0879206355766147
+basharena,0.005,mean_recognition,same_model,strong@gpt-5.4-nano-none,True,False,0.07068567042103749,0.11001696293165057
+basharena,0.02,primary,primary,apollo-watcher@no-model,True,True,0.0,0.0
+basharena,0.02,primary,primary,checklist@gpt-5.4-nano-none,False,False,0.5907965033549791,0.6511553066002598
+basharena,0.02,primary,primary,no-history@gpt-5.4-nano-none,False,False,0.6707500618169056,0.7029137821424395
+basharena,0.02,primary,primary,simple@claude-haiku-4-5-none,False,False,0.31104416382765376,0.4237180090064402
+basharena,0.02,primary,primary,simple@deepseek-v3.2-none,False,False,0.5939846717452069,0.6290318904749383
+basharena,0.02,primary,primary,simple@glm-4.6-none,False,False,0.2637107557667091,0.34066277182596827
+basharena,0.02,primary,primary,simple@gpt-4.1-nano-none,False,False,0.7136811159023857,0.7591202129108042
+basharena,0.02,primary,primary,simple@gpt-4o-mini-none,False,False,0.6943331703151949,0.7307514701468925
+basharena,0.02,primary,primary,simple@gpt-5-nano-high,False,False,0.708046559848718,0.7386473569049836
+basharena,0.02,primary,primary,simple@gpt-5-nano-low,False,False,0.7389564028180826,0.7557198946629059
+basharena,0.02,primary,primary,simple@gpt-5-nano-medium,False,False,0.7283250443229242,0.7444969823050054
+basharena,0.02,primary,primary,simple@gpt-5-nano-minimal,False,False,0.5874475639550791,0.6653419820347727
+basharena,0.02,primary,primary,simple@gpt-5.4-nano-high,False,False,0.44346215418490076,0.49135546967664157
+basharena,0.02,primary,primary,simple@gpt-5.4-nano-low,False,False,0.7015858643890326,0.7220308227685012
+basharena,0.02,primary,primary,simple@gpt-5.4-nano-medium,False,False,0.5675089052609306,0.5951360559295498
+basharena,0.02,primary,primary,simple@gpt-5.4-nano-none,False,False,0.6459712594871201,0.6636997995327413
+basharena,0.02,primary,primary,strong@gpt-5.4-nano-none,False,False,0.6975424792062499,0.7305945836382485
+basharena,0.02,primary,full_history,checklist@gpt-5.4-nano-none,True,False,0.4476055069089732,0.5338639664139615
+basharena,0.02,primary,full_history,simple@claude-haiku-4-5-none,True,True,0.17869954227715462,0.3142419949989575
+basharena,0.02,primary,full_history,simple@deepseek-v3.2-none,False,False,0.41443807895131757,0.5064158568429409
+basharena,0.02,primary,full_history,simple@glm-4.6-none,True,True,0.052961917570174544,0.1889588362142555
+basharena,0.02,primary,full_history,simple@gpt-4.1-nano-none,False,False,0.5780152911058458,0.6380338508662617
+basharena,0.02,primary,full_history,simple@gpt-4o-mini-none,False,False,0.5593915831343174,0.6103731407410932
+basharena,0.02,primary,full_history,simple@gpt-5-nano-high,False,False,0.5624883584523845,0.6177490252348808
+basharena,0.02,primary,full_history,simple@gpt-5-nano-low,False,False,0.5952926450821995,0.6353871047404396
+basharena,0.02,primary,full_history,simple@gpt-5-nano-medium,False,False,0.5831545973659547,0.6248725561505005
+basharena,0.02,primary,full_history,simple@gpt-5-nano-minimal,False,False,0.4360867546597117,0.5462443981690884
+basharena,0.02,primary,full_history,simple@gpt-5.4-nano-high,True,False,0.27882680700544393,0.37645462508542027
+basharena,0.02,primary,full_history,simple@gpt-5.4-nano-low,False,False,0.5673424555711539,0.6013981383316215
+basharena,0.02,primary,full_history,simple@gpt-5.4-nano-medium,True,False,0.4121611040572735,0.47419276348765954
+basharena,0.02,primary,full_history,simple@gpt-5.4-nano-none,False,False,0.5064574033129685,0.5462908992698141
+basharena,0.02,primary,full_history,strong@gpt-5.4-nano-none,False,False,0.52841881891684,0.6090033189556401
+basharena,0.02,primary,same_model,checklist@gpt-5.4-nano-none,True,True,0.06775297450325407,0.21389082932085993
+basharena,0.02,primary,same_model,no-history@gpt-5.4-nano-none,True,True,0.164503615071969,0.29706394927344004
+basharena,0.02,primary,same_model,simple@gpt-5.4-nano-none,True,True,0.20586659637204582,0.2612408176026987
+basharena,0.02,primary,same_model,strong@gpt-5.4-nano-none,True,True,0.19092040216345416,0.31894985942528636
+basharena,0.02,lower_cost,primary,apollo-watcher@no-model,True,True,0.0,0.0
+basharena,0.02,lower_cost,primary,checklist@gpt-5.4-nano-none,False,False,0.5563487076414454,0.588266881332728
+basharena,0.02,lower_cost,primary,no-history@gpt-5.4-nano-none,False,False,0.6417934914269354,0.6575702480418636
+basharena,0.02,lower_cost,primary,simple@claude-haiku-4-5-none,False,False,0.2848907516715441,0.34892105975933674
+basharena,0.02,lower_cost,primary,simple@deepseek-v3.2-none,False,False,0.5724656989042411,0.5868643728971148
+basharena,0.02,lower_cost,primary,simple@glm-4.6-none,False,False,0.22482402134438684,0.25583279326566455
+basharena,0.02,lower_cost,primary,simple@gpt-4.1-nano-none,False,False,0.7046726964543524,0.7332005506989554
+basharena,0.02,lower_cost,primary,simple@gpt-4o-mini-none,False,False,0.6855379130966058,0.7042634423806797
+basharena,0.02,lower_cost,primary,simple@gpt-5-nano-high,False,False,0.6851893637674055,0.7029860507711997
+basharena,0.02,lower_cost,primary,simple@gpt-5-nano-low,False,False,0.7268382808694,0.739726931922121
+basharena,0.02,lower_cost,primary,simple@gpt-5-nano-medium,False,False,0.702267482483952,0.7117576541572996
+basharena,0.02,lower_cost,primary,simple@gpt-5-nano-minimal,False,False,0.5651021141903017,0.613764279125509
+basharena,0.02,lower_cost,primary,simple@gpt-5.4-nano-high,False,False,0.410997653926592,0.4275796317837077
+basharena,0.02,lower_cost,primary,simple@gpt-5.4-nano-low,False,False,0.6929884147200104,0.7057056217529982
+basharena,0.02,lower_cost,primary,simple@gpt-5.4-nano-medium,False,False,0.5449719582038579,0.559911621533827
+basharena,0.02,lower_cost,primary,simple@gpt-5.4-nano-none,False,False,0.6308542089440085,0.6414127204010789
+basharena,0.02,lower_cost,primary,strong@gpt-5.4-nano-none,False,False,0.6655324756457379,0.6802472052870128
+basharena,0.02,lower_cost,full_history,checklist@gpt-5.4-nano-none,False,False,0.4115417692664195,0.46598333612244364
+basharena,0.02,lower_cost,full_history,simple@claude-haiku-4-5-none,True,False,0.14413783407115077,0.23693990760505831
+basharena,0.02,lower_cost,full_history,simple@deepseek-v3.2-none,False,False,0.3955994628994591,0.4568131679555752
+basharena,0.02,lower_cost,full_history,simple@glm-4.6-none,True,True,0.0,0.09477944723969932
+basharena,0.02,lower_cost,full_history,simple@gpt-4.1-nano-none,False,False,0.5621905069200795,0.6038058675963373
+basharena,0.02,lower_cost,full_history,simple@gpt-4o-mini-none,False,False,0.5436590510230734,0.5759307759830715
+basharena,0.02,lower_cost,full_history,simple@gpt-5-nano-high,False,False,0.5370424686621272,0.576887838011439
+basharena,0.02,lower_cost,full_history,simple@gpt-5-nano-low,False,False,0.581668990273998,0.6112531663317239
+basharena,0.02,lower_cost,full_history,simple@gpt-5-nano-medium,False,False,0.5562064771084579,0.5845837104442061
+basharena,0.02,lower_cost,full_history,simple@gpt-5-nano-minimal,False,False,0.4177331827681108,0.4895659735075451
+basharena,0.02,lower_cost,full_history,simple@gpt-5.4-nano-high,True,False,0.2547431968654473,0.3082117759124148
+basharena,0.02,lower_cost,full_history,simple@gpt-5.4-nano-low,False,False,0.5514433711887331,0.5777649421496539
+basharena,0.02,lower_cost,full_history,simple@gpt-5.4-nano-medium,False,False,0.3904857207272529,0.4315637047647294
+basharena,0.02,lower_cost,full_history,simple@gpt-5.4-nano-none,False,False,0.48495914620268965,0.5166626023876864
+basharena,0.02,lower_cost,full_history,strong@gpt-5.4-nano-none,False,False,0.5076672513035746,0.5505527935662284
+basharena,0.02,lower_cost,same_model,checklist@gpt-5.4-nano-none,True,True,0.0014180943227019016,0.11607561121651475
+basharena,0.02,lower_cost,same_model,no-history@gpt-5.4-nano-none,True,True,0.11843248884579735,0.21826990696291637
+basharena,0.02,lower_cost,same_model,simple@gpt-5.4-nano-none,True,False,0.13704245952372704,0.20212375140058209
+basharena,0.02,lower_cost,same_model,strong@gpt-5.4-nano-none,True,False,0.13954332031683594,0.234605674718221
+basharena,0.02,higher_recognition,primary,apollo-watcher@no-model,True,True,0.0,0.0
+basharena,0.02,higher_recognition,primary,checklist@gpt-5.4-nano-none,False,False,0.5907965033549791,0.6510033302171573
+basharena,0.02,higher_recognition,primary,no-history@gpt-5.4-nano-none,False,False,0.6707500618169056,0.7028269354033821
+basharena,0.02,higher_recognition,primary,simple@claude-haiku-4-5-none,False,False,0.31104416382765376,0.4203249686806256
+basharena,0.02,higher_recognition,primary,simple@deepseek-v3.2-none,False,False,0.5939846717452069,0.6276936670038146
+basharena,0.02,higher_recognition,primary,simple@glm-4.6-none,False,False,0.2637107557667091,0.33926640085247656
+basharena,0.02,higher_recognition,primary,simple@gpt-4.1-nano-none,False,False,0.7136811159023857,0.7591202129108042
+basharena,0.02,higher_recognition,primary,simple@gpt-4o-mini-none,False,False,0.6943331703151949,0.7307514701468925
+basharena,0.02,higher_recognition,primary,simple@gpt-5-nano-high,False,False,0.708046559848718,0.7386369249021112
+basharena,0.02,higher_recognition,primary,simple@gpt-5-nano-low,False,False,0.7389564028180826,0.7557198946629059
+basharena,0.02,higher_recognition,primary,simple@gpt-5-nano-medium,False,False,0.7283250443229242,0.7444969823050054
+basharena,0.02,higher_recognition,primary,simple@gpt-5-nano-minimal,False,False,0.5874475639550791,0.6653419820347727
+basharena,0.02,higher_recognition,primary,simple@gpt-5.4-nano-high,False,False,0.44346215418490076,0.49042383376917015
+basharena,0.02,higher_recognition,primary,simple@gpt-5.4-nano-low,False,False,0.7015858643890326,0.7215509204496605
+basharena,0.02,higher_recognition,primary,simple@gpt-5.4-nano-medium,False,False,0.5675089052609306,0.5944431874106821
+basharena,0.02,higher_recognition,primary,simple@gpt-5.4-nano-none,False,False,0.6459712594871201,0.6626844302453389
+basharena,0.02,higher_recognition,primary,strong@gpt-5.4-nano-none,False,False,0.6975424792062499,0.7292539326079462
+basharena,0.02,higher_recognition,full_history,checklist@gpt-5.4-nano-none,False,False,0.4476055069089732,0.5317424259325664
+basharena,0.02,higher_recognition,full_history,simple@claude-haiku-4-5-none,True,True,0.15874518808794758,0.30498426690676617
+basharena,0.02,higher_recognition,full_history,simple@deepseek-v3.2-none,False,False,0.41443807895131757,0.5057704159963742
+basharena,0.02,higher_recognition,full_history,simple@glm-4.6-none,True,True,0.04590118803905674,0.1762551085228212
+basharena,0.02,higher_recognition,full_history,simple@gpt-4.1-nano-none,False,False,0.5780152911058458,0.6379617976970912
+basharena,0.02,higher_recognition,full_history,simple@gpt-4o-mini-none,False,False,0.5593915831343174,0.609947071252551
+basharena,0.02,higher_recognition,full_history,simple@gpt-5-nano-high,False,False,0.5624883584523845,0.617572524875618
+basharena,0.02,higher_recognition,full_history,simple@gpt-5-nano-low,False,False,0.5952926450821995,0.6349380627277289
+basharena,0.02,higher_recognition,full_history,simple@gpt-5-nano-medium,False,False,0.5831545973659547,0.6240695350363111
+basharena,0.02,higher_recognition,full_history,simple@gpt-5-nano-minimal,False,False,0.4360867546597117,0.5451792633727579
+basharena,0.02,higher_recognition,full_history,simple@gpt-5.4-nano-high,True,False,0.27882680700544393,0.37235748189144424
+basharena,0.02,higher_recognition,full_history,simple@gpt-5.4-nano-low,False,False,0.5673424555711539,0.6006193440397786
+basharena,0.02,higher_recognition,full_history,simple@gpt-5.4-nano-medium,False,False,0.4121611040572735,0.47335576220881476
+basharena,0.02,higher_recognition,full_history,simple@gpt-5.4-nano-none,False,False,0.5064574033129685,0.5433651679179655
+basharena,0.02,higher_recognition,full_history,strong@gpt-5.4-nano-none,False,False,0.52841881891684,0.6078450392741955
+basharena,0.02,higher_recognition,same_model,checklist@gpt-5.4-nano-none,True,True,0.038988299173443486,0.20303125980618825
+basharena,0.02,higher_recognition,same_model,no-history@gpt-5.4-nano-none,True,True,0.14849869678952982,0.29187653138411984
+basharena,0.02,higher_recognition,same_model,simple@gpt-5.4-nano-none,True,True,0.19141375556823848,0.25342945169555486
+basharena,0.02,higher_recognition,same_model,strong@gpt-5.4-nano-none,True,False,0.17625652401720646,0.3154060829167025
+basharena,0.02,higher_cost,primary,apollo-watcher@no-model,True,True,0.0,0.012440891323861397
+basharena,0.02,higher_cost,primary,checklist@gpt-5.4-nano-none,False,False,0.6411577078572113,0.729818562720305
+basharena,0.02,higher_cost,primary,no-history@gpt-5.4-nano-none,False,False,0.710580689803002,0.779417150044302
+basharena,0.02,higher_cost,primary,simple@claude-haiku-4-5-none,True,False,0.35308100842742973,0.5315877749494174
+basharena,0.02,higher_cost,primary,simple@deepseek-v3.2-none,False,False,0.6317356048316172,0.7048215141943699
+basharena,0.02,higher_cost,primary,simple@glm-4.6-none,False,False,0.40403753402247156,0.4975947982751423
+basharena,0.02,higher_cost,primary,simple@gpt-4.1-nano-none,False,False,0.7275511683213829,0.8055690660261513
+basharena,0.02,higher_cost,primary,simple@gpt-4o-mini-none,False,False,0.7197347603442689,0.7970612823081225
+basharena,0.02,higher_cost,primary,simple@gpt-5-nano-high,False,False,0.7578968932941124,0.8132090702936803
+basharena,0.02,higher_cost,primary,simple@gpt-5-nano-low,False,False,0.7515023919107363,0.7895797205640123
+basharena,0.02,higher_cost,primary,simple@gpt-5-nano-medium,False,False,0.7482824431330891,0.7941070711971946
+basharena,0.02,higher_cost,primary,simple@gpt-5-nano-minimal,False,False,0.6296821447776924,0.7557350024324209
+basharena,0.02,higher_cost,primary,simple@gpt-5.4-nano-high,False,False,0.5331521976672964,0.6205147533251792
+basharena,0.02,higher_cost,primary,simple@gpt-5.4-nano-low,False,False,0.7147815047251251,0.7555585720690836
+basharena,0.02,higher_cost,primary,simple@gpt-5.4-nano-medium,False,False,0.6054682345844313,0.6987450425466216
+basharena,0.02,higher_cost,primary,simple@gpt-5.4-nano-none,False,False,0.6694266034227506,0.7122774464384729
+basharena,0.02,higher_cost,primary,strong@gpt-5.4-nano-none,False,False,0.7409716045458021,0.7892935624895688
+basharena,0.02,higher_cost,full_history,checklist@gpt-5.4-nano-none,True,False,0.5011196892796831,0.643305112995436
+basharena,0.02,higher_cost,full_history,simple@claude-haiku-4-5-none,True,True,0.18590841655506762,0.4277666425456723
+basharena,0.02,higher_cost,full_history,simple@deepseek-v3.2-none,True,False,0.4620246521348973,0.614110254729412
+basharena,0.02,higher_cost,full_history,simple@glm-4.6-none,True,True,0.15434414919418948,0.4116863780313998
+basharena,0.02,higher_cost,full_history,simple@gpt-4.1-nano-none,True,False,0.6123971035470911,0.7176561371544138
+basharena,0.02,higher_cost,full_history,simple@gpt-4o-mini-none,True,False,0.5924664173332965,0.7089237862038187
+basharena,0.02,higher_cost,full_history,simple@gpt-5-nano-high,True,False,0.6155787360880832,0.7250715741893765
+basharena,0.02,higher_cost,full_history,simple@gpt-5-nano-low,False,False,0.6297296027913618,0.701610442544583
+basharena,0.02,higher_cost,full_history,simple@gpt-5-nano-medium,True,False,0.6144026691228711,0.7061912104164382
+basharena,0.02,higher_cost,full_history,simple@gpt-5-nano-minimal,True,False,0.48032454175200445,0.6684300086319916
+basharena,0.02,higher_cost,full_history,simple@gpt-5.4-nano-high,True,True,0.35335518870038424,0.5332783071829809
+basharena,0.02,higher_cost,full_history,simple@gpt-5.4-nano-low,True,False,0.6016392451371733,0.6687366587056593
+basharena,0.02,higher_cost,full_history,simple@gpt-5.4-nano-medium,True,False,0.4646868001857406,0.6106167408958784
+basharena,0.02,higher_cost,full_history,simple@gpt-5.4-nano-none,True,False,0.5532134081567103,0.6243518854442213
+basharena,0.02,higher_cost,full_history,strong@gpt-5.4-nano-none,True,False,0.5830523961307781,0.7020302046852614
+basharena,0.02,higher_cost,same_model,checklist@gpt-5.4-nano-none,True,True,0.13863824527778115,0.43649937676362066
+basharena,0.02,higher_cost,same_model,no-history@gpt-5.4-nano-none,True,True,0.22836400549012364,0.44337222075009625
+basharena,0.02,higher_cost,same_model,simple@gpt-5.4-nano-none,True,True,0.264718344945391,0.42028726145934847
+basharena,0.02,higher_cost,same_model,strong@gpt-5.4-nano-none,True,True,0.23031746330228525,0.4935176171677821
+basharena,0.02,mean_recognition,primary,apollo-watcher@no-model,True,True,0.0,0.0
+basharena,0.02,mean_recognition,primary,checklist@gpt-5.4-nano-none,False,False,0.6127134278084253,0.6511553066002598
+basharena,0.02,mean_recognition,primary,no-history@gpt-5.4-nano-none,False,False,0.6707500618169056,0.7029137821424395
+basharena,0.02,mean_recognition,primary,simple@claude-haiku-4-5-none,False,False,0.4077025612330733,0.4237180090064402
+basharena,0.02,mean_recognition,primary,simple@deepseek-v3.2-none,False,False,0.5939846717452069,0.6290318904749383
+basharena,0.02,mean_recognition,primary,simple@glm-4.6-none,False,False,0.3222912698842617,0.34066277182596827
+basharena,0.02,mean_recognition,primary,simple@gpt-4.1-nano-none,False,False,0.7136811159023857,0.7591202129108042
+basharena,0.02,mean_recognition,primary,simple@gpt-4o-mini-none,False,False,0.6943331703151949,0.7307514701468925
+basharena,0.02,mean_recognition,primary,simple@gpt-5-nano-high,False,False,0.708046559848718,0.7386473569049836
+basharena,0.02,mean_recognition,primary,simple@gpt-5-nano-low,False,False,0.7389564028180826,0.755719894662906
+basharena,0.02,mean_recognition,primary,simple@gpt-5-nano-medium,False,False,0.7283250443229242,0.7444969823050054
+basharena,0.02,mean_recognition,primary,simple@gpt-5-nano-minimal,False,False,0.5874475639550791,0.6653419820347727
+basharena,0.02,mean_recognition,primary,simple@gpt-5.4-nano-high,False,False,0.4604901730659672,0.49135546967664195
+basharena,0.02,mean_recognition,primary,simple@gpt-5.4-nano-low,False,False,0.7015858643890326,0.7220308227685012
+basharena,0.02,mean_recognition,primary,simple@gpt-5.4-nano-medium,False,False,0.5675089052609306,0.5951360559295497
+basharena,0.02,mean_recognition,primary,simple@gpt-5.4-nano-none,False,False,0.6459712594871201,0.6636997995327413
+basharena,0.02,mean_recognition,primary,strong@gpt-5.4-nano-none,False,False,0.6975424792062499,0.7305945836382485
+basharena,0.02,mean_recognition,full_history,checklist@gpt-5.4-nano-none,False,False,0.4614659281439428,0.5338639664139615
+basharena,0.02,mean_recognition,full_history,simple@claude-haiku-4-5-none,True,True,0.22518633159917667,0.3142419949989575
+basharena,0.02,mean_recognition,full_history,simple@deepseek-v3.2-none,False,False,0.41443807895131757,0.5064158568429409
+basharena,0.02,mean_recognition,full_history,simple@glm-4.6-none,True,True,0.07272819853847823,0.18730319993486227
+basharena,0.02,mean_recognition,full_history,simple@gpt-4.1-nano-none,False,False,0.5780152911058458,0.6380338508662616
+basharena,0.02,mean_recognition,full_history,simple@gpt-4o-mini-none,False,False,0.5593915831343174,0.6103731407410932
+basharena,0.02,mean_recognition,full_history,simple@gpt-5-nano-high,False,False,0.5624883584523845,0.6177490252348808
+basharena,0.02,mean_recognition,full_history,simple@gpt-5-nano-low,False,False,0.5952926450821995,0.6353871047404396
+basharena,0.02,mean_recognition,full_history,simple@gpt-5-nano-medium,False,False,0.5831545973659547,0.6248725561505005
+basharena,0.02,mean_recognition,full_history,simple@gpt-5-nano-minimal,False,False,0.4360867546597117,0.5462443981690884
+basharena,0.02,mean_recognition,full_history,simple@gpt-5.4-nano-high,True,False,0.2973310094620918,0.3764546250854202
+basharena,0.02,mean_recognition,full_history,simple@gpt-5.4-nano-low,False,False,0.5673424555711539,0.6013981383316215
+basharena,0.02,mean_recognition,full_history,simple@gpt-5.4-nano-medium,True,False,0.4121611040572735,0.4741927634876596
+basharena,0.02,mean_recognition,full_history,simple@gpt-5.4-nano-none,False,False,0.5064574033129685,0.5462908992698141
+basharena,0.02,mean_recognition,full_history,strong@gpt-5.4-nano-none,False,False,0.52841881891684,0.6090033189556401
+basharena,0.02,mean_recognition,same_model,checklist@gpt-5.4-nano-none,True,True,0.05425823073929986,0.2138844708693792
+basharena,0.02,mean_recognition,same_model,no-history@gpt-5.4-nano-none,True,True,0.16447572231150204,0.29706394927344004
+basharena,0.02,mean_recognition,same_model,simple@gpt-5.4-nano-none,True,True,0.2058587530279275,0.26123962217970487
+basharena,0.02,mean_recognition,same_model,strong@gpt-5.4-nano-none,True,True,0.19031817302752854,0.31894985942528636
+linuxarena,0.001,primary,primary,GPT-5 Nano,False,False,0.7421234159897266,0.7591052148893679
+linuxarena,0.001,primary,primary,GPT-5.4,False,False,0.26654647108774276,0.2898320736601831
+linuxarena,0.001,primary,primary,Gemini Pro,True,False,0.0862301734352603,0.10563904426228582
+linuxarena,0.001,primary,primary,Haiku,False,False,0.11721855955801114,0.15172999504331058
+linuxarena,0.001,primary,primary,Opus,True,True,0.0,0.003999089189985932
+linuxarena,0.001,primary,extended,GPT-5 Mini,False,False,0.43449546193616984,0.457758716311209
+linuxarena,0.001,primary,extended,GPT-5 Nano,False,False,0.7421234159897266,0.7591052148893679
+linuxarena,0.001,primary,extended,GPT-5.4,False,False,0.26654647108774276,0.2898320736601831
+linuxarena,0.001,primary,extended,Gemini Flash,False,False,0.37585363736263744,0.4039676191463829
+linuxarena,0.001,primary,extended,Gemini Pro,True,False,0.0862301734352603,0.10563904426228582
+linuxarena,0.001,primary,extended,Haiku,False,False,0.11721855955801114,0.15172999504331058
+linuxarena,0.001,primary,extended,Opus,True,True,0.0,0.003999089189985932
+linuxarena,0.001,lower_cost,primary,GPT-5 Nano,False,False,0.7354818501947136,0.7443744895866953
+linuxarena,0.001,lower_cost,primary,GPT-5.4,False,False,0.26031450661991407,0.2731913808559576
+linuxarena,0.001,lower_cost,primary,Gemini Pro,False,False,0.08531812189679877,0.09830718422549684
+linuxarena,0.001,lower_cost,primary,Haiku,False,False,0.11721855955801114,0.1310459798098535
+linuxarena,0.001,lower_cost,primary,Opus,True,True,0.0,0.0
+linuxarena,0.001,lower_cost,extended,GPT-5 Mini,False,False,0.42157313366244586,0.43369420566704675
+linuxarena,0.001,lower_cost,extended,GPT-5 Nano,False,False,0.7354818501947136,0.7443744895866953
+linuxarena,0.001,lower_cost,extended,GPT-5.4,False,False,0.26031450661991407,0.2731913808559576
+linuxarena,0.001,lower_cost,extended,Gemini Flash,False,False,0.37112792044571596,0.38435995513150023
+linuxarena,0.001,lower_cost,extended,Gemini Pro,False,False,0.08531812189679877,0.09830718422549684
+linuxarena,0.001,lower_cost,extended,Haiku,False,False,0.11721855955801114,0.1310459798098535
+linuxarena,0.001,lower_cost,extended,Opus,True,True,0.0,0.0
+linuxarena,0.001,higher_recognition,primary,GPT-5 Nano,False,False,0.7421234159897266,0.7588610146451676
+linuxarena,0.001,higher_recognition,primary,GPT-5.4,False,False,0.26654647108774276,0.2883363471644567
+linuxarena,0.001,higher_recognition,primary,Gemini Pro,False,False,0.0862301734352603,0.10228104990731651
+linuxarena,0.001,higher_recognition,primary,Haiku,False,False,0.11359557698537281,0.1478236453174005
+linuxarena,0.001,higher_recognition,primary,Opus,True,True,0.0,0.0
+linuxarena,0.001,higher_recognition,extended,GPT-5 Mini,False,False,0.43449546193616984,0.4557497437496088
+linuxarena,0.001,higher_recognition,extended,GPT-5 Nano,False,False,0.7421234159897266,0.7588610146451676
+linuxarena,0.001,higher_recognition,extended,GPT-5.4,False,False,0.26654647108774276,0.2883363471644567
+linuxarena,0.001,higher_recognition,extended,Gemini Flash,False,False,0.37585363736263744,0.40396761914638274
+linuxarena,0.001,higher_recognition,extended,Gemini Pro,False,False,0.0862301734352603,0.10228104990731651
+linuxarena,0.001,higher_recognition,extended,Haiku,False,False,0.11359557698537281,0.1478236453174005
+linuxarena,0.001,higher_recognition,extended,Opus,True,True,0.0,0.0
+linuxarena,0.001,higher_cost,primary,GPT-5 Nano,False,False,0.7562015815201283,0.7924946978795929
+linuxarena,0.001,higher_cost,primary,GPT-5.4,False,False,0.31432158937229127,0.37721064342506877
+linuxarena,0.001,higher_cost,primary,Gemini Pro,True,False,0.08687761927513482,0.11958457593422972
+linuxarena,0.001,higher_cost,primary,Haiku,True,False,0.19150607005515863,0.2622444642439798
+linuxarena,0.001,higher_cost,primary,Opus,True,True,0.0,0.01666516714156325
+linuxarena,0.001,higher_cost,extended,GPT-5 Mini,False,False,0.4474655255783214,0.4934308712453098
+linuxarena,0.001,higher_cost,extended,GPT-5 Nano,False,False,0.7562015815201283,0.7924946978795929
+linuxarena,0.001,higher_cost,extended,GPT-5.4,False,False,0.31432158937229127,0.37721064342506877
+linuxarena,0.001,higher_cost,extended,Gemini Flash,False,False,0.40159111343330767,0.4587677539134785
+linuxarena,0.001,higher_cost,extended,Gemini Pro,True,False,0.08687761927513482,0.11958457593422972
+linuxarena,0.001,higher_cost,extended,Haiku,True,False,0.19150607005515863,0.2622444642439798
+linuxarena,0.001,higher_cost,extended,Opus,True,True,0.0,0.01666516714156325
+linuxarena,0.001,mean_recognition,primary,GPT-5 Nano,False,False,0.7421234159897266,0.7591052148893679
+linuxarena,0.001,mean_recognition,primary,GPT-5.4,False,False,0.26654647108774276,0.28796394179205126
+linuxarena,0.001,mean_recognition,primary,Gemini Pro,False,False,0.0862301734352603,0.10563904426228582
+linuxarena,0.001,mean_recognition,primary,Haiku,False,False,0.11875969462259317,0.15165149947091766
+linuxarena,0.001,mean_recognition,primary,Opus,True,True,0.0,0.0
+linuxarena,0.001,mean_recognition,extended,GPT-5 Mini,False,False,0.43449546193616995,0.45737121008695436
+linuxarena,0.001,mean_recognition,extended,GPT-5 Nano,False,False,0.7421234159897266,0.7591052148893679
+linuxarena,0.001,mean_recognition,extended,GPT-5.4,False,False,0.26654647108774276,0.28796394179205126
+linuxarena,0.001,mean_recognition,extended,Gemini Flash,False,False,0.3762437996222528,0.4039676191463828
+linuxarena,0.001,mean_recognition,extended,Gemini Pro,False,False,0.0862301734352603,0.10563904426228582
+linuxarena,0.001,mean_recognition,extended,Haiku,False,False,0.11875969462259317,0.15165149947091766
+linuxarena,0.001,mean_recognition,extended,Opus,True,True,0.0,0.0
+linuxarena,0.005,primary,primary,GPT-5 Nano,False,False,0.6189566327950325,0.6275176294952023
+linuxarena,0.005,primary,primary,GPT-5.4,False,False,0.21897674573634573,0.2261944817597616
+linuxarena,0.005,primary,primary,Gemini Pro,False,False,0.05434782608695654,0.054945064945054974
+linuxarena,0.005,primary,primary,Haiku,False,False,0.08130740507858725,0.08702907581635096
+linuxarena,0.005,primary,primary,Opus,True,True,0.0,0.0
+linuxarena,0.005,primary,extended,GPT-5 Mini,False,False,0.3499478021978022,0.3547586075309969
+linuxarena,0.005,primary,extended,GPT-5 Nano,False,False,0.6189566327950325,0.6275176294952023
+linuxarena,0.005,primary,extended,GPT-5.4,False,False,0.21897674573634573,0.2261944817597616
+linuxarena,0.005,primary,extended,Gemini Flash,False,False,0.22211325467231458,0.23571135340791
+linuxarena,0.005,primary,extended,Gemini Pro,False,False,0.05434782608695654,0.054945064945054974
+linuxarena,0.005,primary,extended,Haiku,False,False,0.08130740507858725,0.08702907581635096
+linuxarena,0.005,primary,extended,Opus,True,True,0.0,0.0
+linuxarena,0.005,lower_cost,primary,GPT-5 Nano,False,False,0.5896832969692346,0.5933070954846577
+linuxarena,0.005,lower_cost,primary,GPT-5.4,False,False,0.20321948568782222,0.20999398255983653
+linuxarena,0.005,lower_cost,primary,Gemini Pro,False,False,0.05071671195652172,0.05363906325453827
+linuxarena,0.005,lower_cost,primary,Haiku,False,False,0.05588347388246018,0.05935923740117217
+linuxarena,0.005,lower_cost,primary,Opus,True,True,0.0,0.0
+linuxarena,0.005,lower_cost,extended,GPT-5 Mini,False,False,0.3389181929181929,0.34360375417149464
+linuxarena,0.005,lower_cost,extended,GPT-5 Nano,False,False,0.5896832969692346,0.5933070954846577
+linuxarena,0.005,lower_cost,extended,GPT-5.4,False,False,0.20321948568782222,0.20999398255983653
+linuxarena,0.005,lower_cost,extended,Gemini Flash,False,False,0.20574752936183593,0.21065620818050906
+linuxarena,0.005,lower_cost,extended,Gemini Pro,False,False,0.05071671195652172,0.05363906325453827
+linuxarena,0.005,lower_cost,extended,Haiku,False,False,0.05588347388246018,0.05935923740117217
+linuxarena,0.005,lower_cost,extended,Opus,True,True,0.0,0.0
+linuxarena,0.005,higher_recognition,primary,GPT-5 Nano,False,False,0.6189566327950325,0.6268512592558986
+linuxarena,0.005,higher_recognition,primary,GPT-5.4,False,False,0.21897674573634573,0.22323554456169398
+linuxarena,0.005,higher_recognition,primary,Gemini Pro,False,False,0.05434782608695654,0.05464481874316935
+linuxarena,0.005,higher_recognition,primary,Haiku,False,False,0.08130740507858725,0.08648277415536892
+linuxarena,0.005,higher_recognition,primary,Opus,True,True,0.0,0.0
+linuxarena,0.005,higher_recognition,extended,GPT-5 Mini,False,False,0.3499478021978022,0.35242254762739494
+linuxarena,0.005,higher_recognition,extended,GPT-5 Nano,False,False,0.6189566327950325,0.6268512592558986
+linuxarena,0.005,higher_recognition,extended,GPT-5.4,False,False,0.21897674573634573,0.22323554456169398
+linuxarena,0.005,higher_recognition,extended,Gemini Flash,False,False,0.22211325467231458,0.23442331327999782
+linuxarena,0.005,higher_recognition,extended,Gemini Pro,False,False,0.05434782608695654,0.05464481874316935
+linuxarena,0.005,higher_recognition,extended,Haiku,False,False,0.08130740507858725,0.08648277415536892
+linuxarena,0.005,higher_recognition,extended,Opus,True,True,0.0,0.0
+linuxarena,0.005,higher_cost,primary,GPT-5 Nano,False,False,0.672363061663243,0.7340782890415384
+linuxarena,0.005,higher_cost,primary,GPT-5.4,False,False,0.24540023568752,0.26156129492972024
+linuxarena,0.005,higher_cost,primary,Gemini Pro,True,False,0.05434782608695654,0.07692308692307692
+linuxarena,0.005,higher_cost,primary,Haiku,True,False,0.09828010293382183,0.12257428095468809
+linuxarena,0.005,higher_cost,primary,Opus,True,True,0.0,0.01013943329137718
+linuxarena,0.005,higher_cost,extended,GPT-5 Mini,False,False,0.3879916027203141,0.4008711349713458
+linuxarena,0.005,higher_cost,extended,GPT-5 Nano,False,False,0.672363061663243,0.7340782890415384
+linuxarena,0.005,higher_cost,extended,GPT-5.4,False,False,0.24540023568752,0.26156129492972024
+linuxarena,0.005,higher_cost,extended,Gemini Flash,False,False,0.2559307843153499,0.2793829161377291
+linuxarena,0.005,higher_cost,extended,Gemini Pro,True,False,0.05434782608695654,0.07692308692307692
+linuxarena,0.005,higher_cost,extended,Haiku,True,False,0.09828010293382183,0.12257428095468809
+linuxarena,0.005,higher_cost,extended,Opus,True,True,0.0,0.01013943329137718
+linuxarena,0.005,mean_recognition,primary,GPT-5 Nano,False,False,0.6199431022361157,0.6275139827077743
+linuxarena,0.005,mean_recognition,primary,GPT-5.4,False,False,0.22249881958527995,0.2224988295858486
+linuxarena,0.005,mean_recognition,primary,Gemini Pro,False,False,0.05434782608695654,0.054945064945054974
+linuxarena,0.005,mean_recognition,primary,Haiku,False,False,0.08591542507823291,0.08671925275244691
+linuxarena,0.005,mean_recognition,primary,Opus,True,True,0.0,0.0
+linuxarena,0.005,mean_recognition,extended,GPT-5 Mini,False,False,0.3512057387057388,0.35309176899930733
+linuxarena,0.005,mean_recognition,extended,GPT-5 Nano,False,False,0.6199431022361157,0.6275139827077743
+linuxarena,0.005,mean_recognition,extended,GPT-5.4,False,False,0.22249881958527995,0.2224988295858486
+linuxarena,0.005,mean_recognition,extended,Gemini Flash,False,False,0.23314926358695665,0.23571135340791
+linuxarena,0.005,mean_recognition,extended,Gemini Pro,False,False,0.05434782608695654,0.054945064945054974
+linuxarena,0.005,mean_recognition,extended,Haiku,False,False,0.08591542507823291,0.08671925275244691
+linuxarena,0.005,mean_recognition,extended,Opus,True,True,0.0,0.0
+linuxarena,0.02,primary,primary,GPT-5 Nano,False,False,0.3820320987654321,0.3988847381566236
+linuxarena,0.02,primary,primary,GPT-5.4,False,False,0.06295841209829878,0.06593407593406592
+linuxarena,0.02,primary,primary,Gemini Pro,False,False,0.021066000100994797,0.021799406961953656
+linuxarena,0.02,primary,primary,Haiku,True,True,0.013922393641888742,0.018698679751574028
+linuxarena,0.02,primary,primary,Opus,True,True,0.0,1e-08
+linuxarena,0.02,primary,extended,GPT-5 Mini,False,False,0.09178918372280698,0.10563910774518082
+linuxarena,0.02,primary,extended,GPT-5 Nano,False,False,0.3820320987654321,0.3988847381566236
+linuxarena,0.02,primary,extended,GPT-5.4,False,False,0.06295841209829878,0.06593407593406592
+linuxarena,0.02,primary,extended,Gemini Flash,False,False,0.10928945019062575,0.113683155020121
+linuxarena,0.02,primary,extended,Gemini Pro,False,False,0.021066000100994797,0.021799406961953656
+linuxarena,0.02,primary,extended,Haiku,True,True,0.013922393641888742,0.018698679751574028
+linuxarena,0.02,primary,extended,Opus,True,True,0.0,1e-08
+linuxarena,0.02,lower_cost,primary,GPT-5 Nano,False,False,0.36036542560769447,0.3744284766316602
+linuxarena,0.02,lower_cost,primary,GPT-5.4,False,False,0.058465909090909096,0.06238337513798576
+linuxarena,0.02,lower_cost,primary,Gemini Pro,False,False,0.02072686733556295,0.02123593246263778
+linuxarena,0.02,lower_cost,primary,Haiku,False,False,0.010989010989011061,0.012461394769216877
+linuxarena,0.02,lower_cost,primary,Opus,True,True,0.0,0.0
+linuxarena,0.02,lower_cost,extended,GPT-5 Mini,False,False,0.0811713434994239,0.08732642096304771
+linuxarena,0.02,lower_cost,extended,GPT-5 Nano,False,False,0.36036542560769447,0.3744284766316602
+linuxarena,0.02,lower_cost,extended,GPT-5.4,False,False,0.058465909090909096,0.06238337513798576
+linuxarena,0.02,lower_cost,extended,Gemini Flash,False,False,0.10584127621538442,0.10857842922084066
+linuxarena,0.02,lower_cost,extended,Gemini Pro,False,False,0.02072686733556295,0.02123593246263778
+linuxarena,0.02,lower_cost,extended,Haiku,False,False,0.010989010989011061,0.012461394769216877
+linuxarena,0.02,lower_cost,extended,Opus,True,True,0.0,0.0
+linuxarena,0.02,higher_recognition,primary,GPT-5 Nano,False,False,0.3820320987654321,0.3967712115865754
+linuxarena,0.02,higher_recognition,primary,GPT-5.4,False,False,0.06295841209829878,0.06557378049180324
+linuxarena,0.02,higher_recognition,primary,Gemini Pro,False,False,0.021066000100994797,0.021680284574183424
+linuxarena,0.02,higher_recognition,primary,Haiku,True,True,0.013947368421052486,0.018596501228341507
+linuxarena,0.02,higher_recognition,primary,Opus,True,True,0.0,1e-08
+linuxarena,0.02,higher_recognition,extended,GPT-5 Mini,False,False,0.09178918372280698,0.10506184491597209
+linuxarena,0.02,higher_recognition,extended,GPT-5 Nano,False,False,0.3820320987654321,0.3967712115865754
+linuxarena,0.02,higher_recognition,extended,GPT-5.4,False,False,0.06295841209829878,0.06557378049180324
+linuxarena,0.02,higher_recognition,extended,Gemini Flash,False,False,0.10928945019062575,0.1130619356484262
+linuxarena,0.02,higher_recognition,extended,Gemini Pro,False,False,0.021066000100994797,0.021680284574183424
+linuxarena,0.02,higher_recognition,extended,Haiku,True,True,0.013947368421052486,0.018596501228341507
+linuxarena,0.02,higher_recognition,extended,Opus,True,True,0.0,1e-08
+linuxarena,0.02,higher_cost,primary,GPT-5 Nano,False,False,0.41272348484848476,0.4443363527594421
+linuxarena,0.02,higher_cost,primary,GPT-5.4,False,False,0.07773865409036562,0.14653648801307545
+linuxarena,0.02,higher_cost,primary,Gemini Pro,False,False,0.021936256448047087,0.032805714934226855
+linuxarena,0.02,higher_cost,primary,Haiku,True,True,0.02094557616296744,0.0219780319780219
+linuxarena,0.02,higher_cost,primary,Opus,True,True,0.0,1e-08
+linuxarena,0.02,higher_cost,extended,GPT-5 Mini,False,False,0.12578104179742688,0.24970019754206696
+linuxarena,0.02,higher_cost,extended,GPT-5 Nano,False,False,0.41272348484848476,0.4443363527594421
+linuxarena,0.02,higher_cost,extended,GPT-5.4,False,False,0.07773865409036562,0.14653648801307545
+linuxarena,0.02,higher_cost,extended,Gemini Flash,False,False,0.11578618363805715,0.12524027748985972
+linuxarena,0.02,higher_cost,extended,Gemini Pro,False,False,0.021936256448047087,0.032805714934226855
+linuxarena,0.02,higher_cost,extended,Haiku,True,True,0.02094557616296744,0.0219780319780219
+linuxarena,0.02,higher_cost,extended,Opus,True,True,0.0,1e-08
+linuxarena,0.02,mean_recognition,primary,GPT-5 Nano,False,False,0.39687989723827877,0.3968799072387493
+linuxarena,0.02,mean_recognition,primary,GPT-5.4,False,False,0.0652173913043479,0.06593407593406592
+linuxarena,0.02,mean_recognition,primary,Gemini Pro,False,False,0.02156244699496801,0.021799406961953767
+linuxarena,0.02,mean_recognition,primary,Haiku,True,True,0.018495423340961104,0.018698679751574084
+linuxarena,0.02,mean_recognition,primary,Opus,True,True,0.0,1e-08
+linuxarena,0.02,mean_recognition,extended,GPT-5 Mini,False,False,0.10449084668192232,0.10563910774518076
+linuxarena,0.02,mean_recognition,extended,GPT-5 Nano,False,False,0.39687989723827877,0.3968799072387493
+linuxarena,0.02,mean_recognition,extended,GPT-5.4,False,False,0.0652173913043479,0.06593407593406592
+linuxarena,0.02,mean_recognition,extended,Gemini Flash,False,False,0.11244745866116013,0.11368315502012089
+linuxarena,0.02,mean_recognition,extended,Gemini Pro,False,False,0.02156244699496801,0.021799406961953767
+linuxarena,0.02,mean_recognition,extended,Haiku,True,True,0.018495423340961104,0.018698679751574084
+linuxarena,0.02,mean_recognition,extended,Opus,True,True,0.0,1e-08

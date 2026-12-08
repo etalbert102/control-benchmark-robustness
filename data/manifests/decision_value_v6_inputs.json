@@ -1,0 +1,13 @@
+{
+  "specification_commit": "567e87f",
+  "files": [
+    {
+      "path": "data/processed/research_v1/decision_value_v6/basharena.json.gz",
+      "sha256": "ce68b28d7a842741603d5b079edf46cf118f04a698ae1be92acaf2091a819dc1"
+    },
+    {
+      "path": "data/processed/research_v1/linuxarena_v5/score_panel.json.gz",
+      "sha256": "3e2d4cac3846e1ac85a66005f1bdfaf02b5c3959c8d34c0ba786e02856cb683c"
+    }
+  ]
+}

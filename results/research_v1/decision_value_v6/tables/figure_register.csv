@@ -1,0 +1,3 @@
+figure,question,data,claim
+decision_regret,Can any selection rule improve worst-case regret?,tables/decisions.csv,Primary nominal winners have certified zero regret at the primary budget.
+pairwise_vs_selection,Do pairwise reversals change the selected leading monitor?,tables/pairwise_vs_selection.csv; tables/selection_changes.csv,Reversals among lower-ranked monitors coexist with unchanged primary selections.

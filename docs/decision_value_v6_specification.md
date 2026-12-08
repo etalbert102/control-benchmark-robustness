@@ -48,11 +48,20 @@ Report every gate component, including falsifying results. One certified zero-re
 
 | Slice | Evidence | State |
 |---|---|---|
-| 1 | Commit specification/config and immutable prior snapshot; source-compatible input adapter | Specifying |
-| 2 | Formal selection identities, single-monitor minima, pairwise regret bounds and feasible fields | Pending |
-| 3 | All menus/sets/budgets, independent scenario families, frontiers and gate evaluation | Pending |
-| 4 | Synthetic analytical/exhaustive tests, full regression suite, witness replay, figures, readable report and integrity audit | Pending |
+| 1 | Commit specification/config and immutable prior snapshot; source-compatible input adapter | Complete: `567e87f`; 719 earlier tracked files protected |
+| 2 | Formal selection identities, single-monitor minima, pairwise regret bounds and feasible fields | Complete: floor monotonicity, finite max/sup identity, LP residuals and shared fields |
+| 3 | All menus/sets/budgets, independent scenario families, frontiers and gate evaluation | Complete: 375 rule outputs; 4,710 directed margin bounds; 439,875 scenario-regret rows; gate fails |
+| 4 | Synthetic analytical/exhaustive tests, full regression suite, witness replay, figures, readable report and integrity audit | Complete: 90 tests; all 19,342 fields replayed; 120 independent raw-score checks; two figures visually checked |
 
 Source adapters own case identity/scores/task groups. Optimization tables own bounds/witnesses. Scenario generator owns finite catalogue membership and constraints. Decision tables own choices; reports/figures consume them without reselecting examples. New code/config/data/results/docs use `decision_value_v6` names. Immutable snapshot excludes only README_RESEARCH.md and append-only docs/decision_log.md. Do not overwrite earlier studies or PDFs.
 
 Verification: regret identity versus exhaustive shared-scenario toy examples; dominated/uniform/identical monitors; nominal ties and input-order invariance; single-monitor floor minimum; mean-q feasibility; costs/effort and common fields; outer versus inner frontier counterexample; all saved witness replay; offline launcher; complete result counts and gate arithmetic; protected hashes. Synthetic results validate code, never serve as empirical evidence. No population inference or p-values. Any baseline discrepancy, unsupported identification requirement or paid/new-inference need triggers the original user stop rule.
+
+## Completion decisions
+
+- All five implemented selection rules return the nominal primary-menu winner throughout the declared grids. At b=.005/K=2/q≥.5, both primary nominal winners have certified regret zero. The specified stronger practical-value gate fails at all three declared consequence thresholds; no untargeted primary selection gain is possible when choices coincide.
+- Secondary same-model BashArena maximin changes are retained, including the fact that the budget-robust baseline makes the same primary-budget switch. Minimax-regret output there is provisional: four candidates remain compatible with the bounds. Do not promote it to a certified preference or claim better regret from a maximin switch.
+- Report inner witnessed winners separately from the non-dominated outer set. Do not infer potential optimality merely from pairwise non-domination. Keep source safety and inference-cost limitations explicit.
+- Implementation validation: exclude a selected objective's comparison with itself when bounding choice suboptimality; its self-gap is exactly zero even when its objective level is uncertain. A synthetic test guards this. Exposure-tie ordering uses task IDs, verified under input permutations; binary driver cutoffs apply to union-task ranks, so cohort high-cost fractions need not be exactly one half. These are implementation clarifications, not outcome-based parameter choices.
+- All recalibrated effort errors are measured, not populated with the tolerance value. Maximum release discrepancy is at floating-point roundoff. Fixed-threshold overspending is a diagnostic only; those policies are not treated as equal-budget alternatives.
+- Stop further empirical expansion and recommend a narrowed technical note/tool. Earlier scientific tables, reports and PDFs remain unchanged. The final readable report is `docs/decision_value_v6_findings.md`; no manuscript, outreach, human observations, paid services, new inference or new benchmark trajectories were produced.

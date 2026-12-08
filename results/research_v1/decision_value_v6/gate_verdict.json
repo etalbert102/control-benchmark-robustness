@@ -1,0 +1,9 @@
+{
+  "primary_gate_passes": false,
+  "primary_menu_selection_changes": 0,
+  "all_non_nominal_rows": 300,
+  "all_selection_changes": 12,
+  "recommendation": "NARROW TO TECHNICAL NOTE AND TOOL",
+  "stop_computational_expansion": true,
+  "human_parameters_measured": false
+}

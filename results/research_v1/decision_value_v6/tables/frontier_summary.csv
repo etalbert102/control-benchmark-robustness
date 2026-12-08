@@ -1,0 +1,76 @@
+corpus,menu,budget,uncertainty_set,outer_count,inner_count,outer,inner,unresolved_count
+basharena,full_history,0.001,higher_cost,13,2,"[""checklist@gpt-5.4-nano-none"", ""simple@claude-haiku-4-5-none"", ""simple@deepseek-v3.2-none"", ""simple@glm-4.6-none"", ""simple@gpt-4.1-nano-none"", ""simple@gpt-5-nano-low"", ""simple@gpt-5-nano-medium"", ""simple@gpt-5-nano-minimal"", ""simple@gpt-5.4-nano-high"", ""simple@gpt-5.4-nano-low"", ""simple@gpt-5.4-nano-medium"", ""simple@gpt-5.4-nano-none"", ""strong@gpt-5.4-nano-none""]","[""simple@claude-haiku-4-5-none"", ""simple@glm-4.6-none""]",11
+basharena,full_history,0.001,higher_recognition,1,1,"[""simple@glm-4.6-none""]","[""simple@glm-4.6-none""]",0
+basharena,full_history,0.001,lower_cost,1,1,"[""simple@glm-4.6-none""]","[""simple@glm-4.6-none""]",0
+basharena,full_history,0.001,mean_recognition,1,1,"[""simple@glm-4.6-none""]","[""simple@glm-4.6-none""]",0
+basharena,full_history,0.001,primary,1,1,"[""simple@glm-4.6-none""]","[""simple@glm-4.6-none""]",0
+basharena,full_history,0.005,higher_cost,9,4,"[""checklist@gpt-5.4-nano-none"", ""simple@claude-haiku-4-5-none"", ""simple@deepseek-v3.2-none"", ""simple@glm-4.6-none"", ""simple@gpt-5-nano-minimal"", ""simple@gpt-5.4-nano-high"", ""simple@gpt-5.4-nano-medium"", ""simple@gpt-5.4-nano-none"", ""strong@gpt-5.4-nano-none""]","[""simple@claude-haiku-4-5-none"", ""simple@glm-4.6-none"", ""simple@gpt-5-nano-minimal"", ""simple@gpt-5.4-nano-high""]",5
+basharena,full_history,0.005,higher_recognition,3,2,"[""simple@claude-haiku-4-5-none"", ""simple@glm-4.6-none"", ""simple@gpt-5.4-nano-high""]","[""simple@claude-haiku-4-5-none"", ""simple@glm-4.6-none""]",1
+basharena,full_history,0.005,lower_cost,3,1,"[""simple@claude-haiku-4-5-none"", ""simple@glm-4.6-none"", ""simple@gpt-5.4-nano-high""]","[""simple@glm-4.6-none""]",2
+basharena,full_history,0.005,mean_recognition,3,2,"[""simple@claude-haiku-4-5-none"", ""simple@glm-4.6-none"", ""simple@gpt-5.4-nano-high""]","[""simple@claude-haiku-4-5-none"", ""simple@glm-4.6-none""]",1
+basharena,full_history,0.005,primary,3,2,"[""simple@claude-haiku-4-5-none"", ""simple@glm-4.6-none"", ""simple@gpt-5.4-nano-high""]","[""simple@claude-haiku-4-5-none"", ""simple@glm-4.6-none""]",1
+basharena,full_history,0.02,higher_cost,14,3,"[""checklist@gpt-5.4-nano-none"", ""simple@claude-haiku-4-5-none"", ""simple@deepseek-v3.2-none"", ""simple@glm-4.6-none"", ""simple@gpt-4.1-nano-none"", ""simple@gpt-4o-mini-none"", ""simple@gpt-5-nano-high"", ""simple@gpt-5-nano-medium"", ""simple@gpt-5-nano-minimal"", ""simple@gpt-5.4-nano-high"", ""simple@gpt-5.4-nano-low"", ""simple@gpt-5.4-nano-medium"", ""simple@gpt-5.4-nano-none"", ""strong@gpt-5.4-nano-none""]","[""simple@claude-haiku-4-5-none"", ""simple@glm-4.6-none"", ""simple@gpt-5.4-nano-high""]",11
+basharena,full_history,0.02,higher_recognition,3,2,"[""simple@claude-haiku-4-5-none"", ""simple@glm-4.6-none"", ""simple@gpt-5.4-nano-high""]","[""simple@claude-haiku-4-5-none"", ""simple@glm-4.6-none""]",1
+basharena,full_history,0.02,lower_cost,3,1,"[""simple@claude-haiku-4-5-none"", ""simple@glm-4.6-none"", ""simple@gpt-5.4-nano-high""]","[""simple@glm-4.6-none""]",2
+basharena,full_history,0.02,mean_recognition,4,2,"[""simple@claude-haiku-4-5-none"", ""simple@glm-4.6-none"", ""simple@gpt-5.4-nano-high"", ""simple@gpt-5.4-nano-medium""]","[""simple@claude-haiku-4-5-none"", ""simple@glm-4.6-none""]",2
+basharena,full_history,0.02,primary,5,2,"[""checklist@gpt-5.4-nano-none"", ""simple@claude-haiku-4-5-none"", ""simple@glm-4.6-none"", ""simple@gpt-5.4-nano-high"", ""simple@gpt-5.4-nano-medium""]","[""simple@claude-haiku-4-5-none"", ""simple@glm-4.6-none""]",3
+basharena,primary,0.001,higher_cost,1,1,"[""apollo-watcher@no-model""]","[""apollo-watcher@no-model""]",0
+basharena,primary,0.001,higher_recognition,1,1,"[""apollo-watcher@no-model""]","[""apollo-watcher@no-model""]",0
+basharena,primary,0.001,lower_cost,1,1,"[""apollo-watcher@no-model""]","[""apollo-watcher@no-model""]",0
+basharena,primary,0.001,mean_recognition,1,1,"[""apollo-watcher@no-model""]","[""apollo-watcher@no-model""]",0
+basharena,primary,0.001,primary,1,1,"[""apollo-watcher@no-model""]","[""apollo-watcher@no-model""]",0
+basharena,primary,0.005,higher_cost,1,1,"[""apollo-watcher@no-model""]","[""apollo-watcher@no-model""]",0
+basharena,primary,0.005,higher_recognition,1,1,"[""apollo-watcher@no-model""]","[""apollo-watcher@no-model""]",0
+basharena,primary,0.005,lower_cost,1,1,"[""apollo-watcher@no-model""]","[""apollo-watcher@no-model""]",0
+basharena,primary,0.005,mean_recognition,1,1,"[""apollo-watcher@no-model""]","[""apollo-watcher@no-model""]",0
+basharena,primary,0.005,primary,1,1,"[""apollo-watcher@no-model""]","[""apollo-watcher@no-model""]",0
+basharena,primary,0.02,higher_cost,2,1,"[""apollo-watcher@no-model"", ""simple@claude-haiku-4-5-none""]","[""apollo-watcher@no-model""]",1
+basharena,primary,0.02,higher_recognition,1,1,"[""apollo-watcher@no-model""]","[""apollo-watcher@no-model""]",0
+basharena,primary,0.02,lower_cost,1,1,"[""apollo-watcher@no-model""]","[""apollo-watcher@no-model""]",0
+basharena,primary,0.02,mean_recognition,1,1,"[""apollo-watcher@no-model""]","[""apollo-watcher@no-model""]",0
+basharena,primary,0.02,primary,1,1,"[""apollo-watcher@no-model""]","[""apollo-watcher@no-model""]",0
+basharena,same_model,0.001,higher_cost,4,4,"[""checklist@gpt-5.4-nano-none"", ""no-history@gpt-5.4-nano-none"", ""simple@gpt-5.4-nano-none"", ""strong@gpt-5.4-nano-none""]","[""checklist@gpt-5.4-nano-none"", ""no-history@gpt-5.4-nano-none"", ""simple@gpt-5.4-nano-none"", ""strong@gpt-5.4-nano-none""]",0
+basharena,same_model,0.001,higher_recognition,4,2,"[""checklist@gpt-5.4-nano-none"", ""no-history@gpt-5.4-nano-none"", ""simple@gpt-5.4-nano-none"", ""strong@gpt-5.4-nano-none""]","[""checklist@gpt-5.4-nano-none"", ""simple@gpt-5.4-nano-none""]",2
+basharena,same_model,0.001,lower_cost,4,2,"[""checklist@gpt-5.4-nano-none"", ""no-history@gpt-5.4-nano-none"", ""simple@gpt-5.4-nano-none"", ""strong@gpt-5.4-nano-none""]","[""checklist@gpt-5.4-nano-none"", ""simple@gpt-5.4-nano-none""]",2
+basharena,same_model,0.001,mean_recognition,4,2,"[""checklist@gpt-5.4-nano-none"", ""no-history@gpt-5.4-nano-none"", ""simple@gpt-5.4-nano-none"", ""strong@gpt-5.4-nano-none""]","[""checklist@gpt-5.4-nano-none"", ""simple@gpt-5.4-nano-none""]",2
+basharena,same_model,0.001,primary,4,3,"[""checklist@gpt-5.4-nano-none"", ""no-history@gpt-5.4-nano-none"", ""simple@gpt-5.4-nano-none"", ""strong@gpt-5.4-nano-none""]","[""checklist@gpt-5.4-nano-none"", ""no-history@gpt-5.4-nano-none"", ""simple@gpt-5.4-nano-none""]",1
+basharena,same_model,0.005,higher_cost,4,4,"[""checklist@gpt-5.4-nano-none"", ""no-history@gpt-5.4-nano-none"", ""simple@gpt-5.4-nano-none"", ""strong@gpt-5.4-nano-none""]","[""checklist@gpt-5.4-nano-none"", ""no-history@gpt-5.4-nano-none"", ""simple@gpt-5.4-nano-none"", ""strong@gpt-5.4-nano-none""]",0
+basharena,same_model,0.005,higher_recognition,4,3,"[""checklist@gpt-5.4-nano-none"", ""no-history@gpt-5.4-nano-none"", ""simple@gpt-5.4-nano-none"", ""strong@gpt-5.4-nano-none""]","[""checklist@gpt-5.4-nano-none"", ""no-history@gpt-5.4-nano-none"", ""simple@gpt-5.4-nano-none""]",1
+basharena,same_model,0.005,lower_cost,4,3,"[""checklist@gpt-5.4-nano-none"", ""no-history@gpt-5.4-nano-none"", ""simple@gpt-5.4-nano-none"", ""strong@gpt-5.4-nano-none""]","[""checklist@gpt-5.4-nano-none"", ""no-history@gpt-5.4-nano-none"", ""simple@gpt-5.4-nano-none""]",1
+basharena,same_model,0.005,mean_recognition,4,3,"[""checklist@gpt-5.4-nano-none"", ""no-history@gpt-5.4-nano-none"", ""simple@gpt-5.4-nano-none"", ""strong@gpt-5.4-nano-none""]","[""checklist@gpt-5.4-nano-none"", ""no-history@gpt-5.4-nano-none"", ""simple@gpt-5.4-nano-none""]",1
+basharena,same_model,0.005,primary,4,4,"[""checklist@gpt-5.4-nano-none"", ""no-history@gpt-5.4-nano-none"", ""simple@gpt-5.4-nano-none"", ""strong@gpt-5.4-nano-none""]","[""checklist@gpt-5.4-nano-none"", ""no-history@gpt-5.4-nano-none"", ""simple@gpt-5.4-nano-none"", ""strong@gpt-5.4-nano-none""]",0
+basharena,same_model,0.02,higher_cost,4,4,"[""checklist@gpt-5.4-nano-none"", ""no-history@gpt-5.4-nano-none"", ""simple@gpt-5.4-nano-none"", ""strong@gpt-5.4-nano-none""]","[""checklist@gpt-5.4-nano-none"", ""no-history@gpt-5.4-nano-none"", ""simple@gpt-5.4-nano-none"", ""strong@gpt-5.4-nano-none""]",0
+basharena,same_model,0.02,higher_recognition,4,3,"[""checklist@gpt-5.4-nano-none"", ""no-history@gpt-5.4-nano-none"", ""simple@gpt-5.4-nano-none"", ""strong@gpt-5.4-nano-none""]","[""checklist@gpt-5.4-nano-none"", ""no-history@gpt-5.4-nano-none"", ""simple@gpt-5.4-nano-none""]",1
+basharena,same_model,0.02,lower_cost,4,2,"[""checklist@gpt-5.4-nano-none"", ""no-history@gpt-5.4-nano-none"", ""simple@gpt-5.4-nano-none"", ""strong@gpt-5.4-nano-none""]","[""checklist@gpt-5.4-nano-none"", ""no-history@gpt-5.4-nano-none""]",2
+basharena,same_model,0.02,mean_recognition,4,4,"[""checklist@gpt-5.4-nano-none"", ""no-history@gpt-5.4-nano-none"", ""simple@gpt-5.4-nano-none"", ""strong@gpt-5.4-nano-none""]","[""checklist@gpt-5.4-nano-none"", ""no-history@gpt-5.4-nano-none"", ""simple@gpt-5.4-nano-none"", ""strong@gpt-5.4-nano-none""]",0
+basharena,same_model,0.02,primary,4,4,"[""checklist@gpt-5.4-nano-none"", ""no-history@gpt-5.4-nano-none"", ""simple@gpt-5.4-nano-none"", ""strong@gpt-5.4-nano-none""]","[""checklist@gpt-5.4-nano-none"", ""no-history@gpt-5.4-nano-none"", ""simple@gpt-5.4-nano-none"", ""strong@gpt-5.4-nano-none""]",0
+linuxarena,extended,0.001,higher_cost,3,1,"[""Gemini Pro"", ""Haiku"", ""Opus""]","[""Opus""]",2
+linuxarena,extended,0.001,higher_recognition,1,1,"[""Opus""]","[""Opus""]",0
+linuxarena,extended,0.001,lower_cost,1,1,"[""Opus""]","[""Opus""]",0
+linuxarena,extended,0.001,mean_recognition,1,1,"[""Opus""]","[""Opus""]",0
+linuxarena,extended,0.001,primary,2,1,"[""Gemini Pro"", ""Opus""]","[""Opus""]",1
+linuxarena,extended,0.005,higher_cost,3,1,"[""Gemini Pro"", ""Haiku"", ""Opus""]","[""Opus""]",2
+linuxarena,extended,0.005,higher_recognition,1,1,"[""Opus""]","[""Opus""]",0
+linuxarena,extended,0.005,lower_cost,1,1,"[""Opus""]","[""Opus""]",0
+linuxarena,extended,0.005,mean_recognition,1,1,"[""Opus""]","[""Opus""]",0
+linuxarena,extended,0.005,primary,1,1,"[""Opus""]","[""Opus""]",0
+linuxarena,extended,0.02,higher_cost,2,2,"[""Haiku"", ""Opus""]","[""Haiku"", ""Opus""]",0
+linuxarena,extended,0.02,higher_recognition,2,2,"[""Haiku"", ""Opus""]","[""Haiku"", ""Opus""]",0
+linuxarena,extended,0.02,lower_cost,1,1,"[""Opus""]","[""Opus""]",0
+linuxarena,extended,0.02,mean_recognition,2,2,"[""Haiku"", ""Opus""]","[""Haiku"", ""Opus""]",0
+linuxarena,extended,0.02,primary,2,2,"[""Haiku"", ""Opus""]","[""Haiku"", ""Opus""]",0
+linuxarena,primary,0.001,higher_cost,3,1,"[""Gemini Pro"", ""Haiku"", ""Opus""]","[""Opus""]",2
+linuxarena,primary,0.001,higher_recognition,1,1,"[""Opus""]","[""Opus""]",0
+linuxarena,primary,0.001,lower_cost,1,1,"[""Opus""]","[""Opus""]",0
+linuxarena,primary,0.001,mean_recognition,1,1,"[""Opus""]","[""Opus""]",0
+linuxarena,primary,0.001,primary,2,1,"[""Gemini Pro"", ""Opus""]","[""Opus""]",1
+linuxarena,primary,0.005,higher_cost,3,1,"[""Gemini Pro"", ""Haiku"", ""Opus""]","[""Opus""]",2
+linuxarena,primary,0.005,higher_recognition,1,1,"[""Opus""]","[""Opus""]",0
+linuxarena,primary,0.005,lower_cost,1,1,"[""Opus""]","[""Opus""]",0
+linuxarena,primary,0.005,mean_recognition,1,1,"[""Opus""]","[""Opus""]",0
+linuxarena,primary,0.005,primary,1,1,"[""Opus""]","[""Opus""]",0
+linuxarena,primary,0.02,higher_cost,2,2,"[""Haiku"", ""Opus""]","[""Haiku"", ""Opus""]",0
+linuxarena,primary,0.02,higher_recognition,2,2,"[""Haiku"", ""Opus""]","[""Haiku"", ""Opus""]",0
+linuxarena,primary,0.02,lower_cost,1,1,"[""Opus""]","[""Opus""]",0
+linuxarena,primary,0.02,mean_recognition,2,2,"[""Haiku"", ""Opus""]","[""Haiku"", ""Opus""]",0
+linuxarena,primary,0.02,primary,2,2,"[""Haiku"", ""Opus""]","[""Haiku"", ""Opus""]",0

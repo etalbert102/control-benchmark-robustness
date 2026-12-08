@@ -1,0 +1,21 @@
+{
+  "protected_files": 719,
+  "protected_files_at_end": 719,
+  "tables": {
+    "single_bounds": 360,
+    "pair_bounds": 4710,
+    "decisions": 375,
+    "frontier": 720,
+    "scenario_regret": 439875,
+    "scenarios": 11730,
+    "refinements": 218,
+    "budget_compliance": 60
+  },
+  "maximum_witness_replay_error": 1.5543122344752192e-15,
+  "maximum_lp_residual": 3.6348701826227625e-12,
+  "contrast_optimizations": 7754,
+  "elapsed_seconds": 76.4269392490387,
+  "new_inference": false,
+  "external_spend_usd": 0,
+  "specification_commit": "567e87f"
+}
